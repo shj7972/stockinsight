@@ -1,41 +1,83 @@
 [
   {
+    "title": "5% 안팎 대출금리 더 뛴다…올 3번째 기준금리 인상에 가계·기업 ‘비상’ - 한겨레",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4zVG9IWkxIZTJWeHRZRVFzTFhPN2VCZkVhYW8zV3hNd1NoYWhQbFFUM2Y2RFJuMUEyUTI2SnVKcFNMenZCVzhlMFNHc2UxQUNnS0lFemV1eWMwVkhHWXhRNWRraW1SUUk?oc=5",
+    "publisher": "한겨레",
+    "summary": [
+      "올해 세 번째 기준금리가 인상되었습니다.",
+      "대출금리가 5% 안팎으로 더 오를 전망입니다.",
+      "가계와 기업의 이자 부담이 커지고 있습니다."
+    ],
+    "sentiment": "NEGATIVE",
+    "sentiment_score": -0.8,
+    "type": "국내"
+  },
+  {
     "title": "증안펀드 덩치 키울까…산은, 금융회사에 ‘추가 출자 여력’ 문의 - 한겨레",
     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE55bWx2c182WHA2YXVDd3BCemZpVnpIekNVLW9tN1AxekRWemFxckR3WVNfTlhNLXVPb056SzUxVmdjeHMxUzcyZG9DQnZVYklwVzJ1MzZhUE5fTVRnZk9TeGc0N0hvcVk?oc=5",
     "publisher": "한겨레",
     "summary": [
-      "증안펀드 규모 확대 가능성 제기",
-      "산업은행, 금융사에 추가 출자 여력 문의",
-      "시장 안정화 조치 선제적 대응 차원"
+      "산업은행이 증안펀드 추가 출자 여력을 금융사에 문의함",
+      "증권시장 안정 펀드의 규모를 확대하려는 움직임임",
+      "시장 불안에 대응하기 위한 선제적 조치로 해석됨"
     ],
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.5,
     "type": "국내"
   },
   {
-    "title": "Korea·China·Japan finance ministers speak with one voice on “downward economic pressure risks stemming from the Middle East war” - 경향신문",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9nVlRUM2JxUzQ4c1VlWjJFdlhhOTdEMmtielowTU44UHAzWXZzOG9femliRjNEd3Ixek9DeEUtZkdYNFBtUXVxa21acl9wTnlBSmRiSHg2WjZpbmVWWFE?oc=5",
-    "publisher": "경향신문",
+    "title": "[속보] 한국은행 기준금리 3.00% 결정…‘백투백’ 인상 현실화 - 서울신문",
+    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5OV0tOQVFlMFQxRm8yUVZLekFVc0lMbThiMHgyNTl0UFNBV1B5RVoybXR5dHVMQUk4ejE0TkVzSXFBMjRkSkU3ZHFTM0I3WVdEQ0VTVVZiV1R6QXo1UDN5MUtiNkZDSXZjdTh1YWNRUDRJcXVOQnBrYlZR?oc=5",
+    "publisher": "서울신문",
     "summary": [
-      "한중일 재무장관이 한목소리를 냈습니다.",
-      "중동 전쟁으로 인한 경제 하방 압력을 우려했습니다.",
-      "경제 리스크에 대한 공동 대응을 논의했습니다."
+      "한국은행 기준금리 3.00%로 인상 결정",
+      "연속 금리 인사인 '백투백' 인상 현실화",
+      "통화 긴축 기조 지속에 대한 시장 반응"
     ],
     "sentiment": "NEGATIVE",
-    "sentiment_score": 0.2,
+    "sentiment_score": -0.6,
     "type": "국내"
   },
   {
-    "title": "“위험 피할 곳 현금뿐”…주식 이어 비트코인, 금·은 가격 모두 폭락 - 한겨레",
-    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9icEdPTEYxT1REZmRfQ0dLRVNOOHdzLUdRSjZPeF9Wd0xNRWx4TzQ0OE0zN0NsTjAyQVN5Q3dsTW5Sd1pVVENjUER1VnM5QXVYNUVtcUoxbGFaakRVTnhoaHZYXzlaVzg?oc=5",
-    "publisher": "한겨레",
+    "title": "2027 economic and market outlook - Fidelity Investments",
+    "original_title": "2027 economic and market outlook - Fidelity Investments",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNazk1SWlkR0kxVUJrdThCMmhUVi12eXJ4ZS1haHNtbmdMelRQN3RwQkd4RlRlaVhxOEhjcUtYMVdMZU5KeEFiMFlPVVVCaUtJdVlXS2N2NGVMSEFxSml5djNGbnlXQVMwVnBZV3lDMmRuZDcyVUxRQ1F2VkVHZGFGX18xNDI3clQ2N011ZjlaOEs?oc=5",
+    "publisher": "Fidelity Investments",
     "summary": [
-      "주식에 이어 비트코인 가격이 급락했습니다.",
-      "안전자산으로 꼽히던 금과 은 가격도 폭락했습니다.",
-      "시장 불안으로 현금만이 유일한 피난처로 부상했습니다."
+      "피델리티의 2027년 경제 및 시장 전망",
+      "글로벌 거시경제 동향 분석 예정",
+      "투자 시장의 향후 방향성 제시"
+    ],
+    "sentiment": "NEUTRAL",
+    "sentiment_score": 0.5,
+    "type": "해외"
+  },
+  {
+    "title": "Nvidia is crucial to the economy. An AI wipeout could unleash unexpected consequences - CNN",
+    "original_title": "Nvidia is crucial to the economy. An AI wipeout could unleash unexpected consequences - CNN",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE52c3JDajhQZ1R2d0RKejhxZDhrZ0QyXzBvWDVNSHFaMzFiV2dGZGZKbjdvZHNUZ3N2U3RGOVV3NHg2bm1CZUpkaEgwUkI4cHlhNmMwa3VDV0liSVluaVZZMnNpbnFRQTNaenc?oc=5",
+    "publisher": "CNN",
+    "summary": [
+      "엔비디아는 현재 경제에서 매우 중요한 위치를 차지합니다.",
+      "인공지능(AI) 시장의 붕괴는 예상치 못한 결과를 초래할 수 있습니다.",
+      "AI 관련주 하락이 전체 경제에 미칠 위험성이 제기됩니다."
     ],
     "sentiment": "NEGATIVE",
-    "sentiment_score": -0.9,
-    "type": "국내"
+    "sentiment_score": -0.6,
+    "type": "해외"
+  },
+  {
+    "title": "Here is BofA’s 2027 outlook for the U.S. economy - Yahoo Finance",
+    "original_title": "Here is BofA’s 2027 outlook for the U.S. economy - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcG4xSnltMmlwTmdKYllTbFFoUWNQZzhscE12N2RsUHhRT2N5R3M2ZUhBS05rdjdjdGY3MFFRQV9CNFQ5U2Fqb0NfZk1wN01Bb19GLWR1VXNELVc2blpvR1h5RGxnRzJBZ0pZZUdjVUNGVGFfeWs0U29GZnFHNVJYZXpWSGI4bW5ualZDSlpR?oc=5",
+    "publisher": "Yahoo Finance",
+    "summary": [
+      "뱅크오브아메리카의 미국 경제 전망 발표",
+      "2027년까지의 거시경제 트렌드 분석",
+      "야후 파이낸스를 통한 시장 전망 공유"
+    ],
+    "sentiment": "NEUTRAL",
+    "sentiment_score": 0.5,
+    "type": "해외"
   }
 ]
