@@ -4,9 +4,9 @@
     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4zVG9IWkxIZTJWeHRZRVFzTFhPN2VCZkVhYW8zV3hNd1NoYWhQbFFUM2Y2RFJuMUEyUTI2SnVKcFNMenZCVzhlMFNHc2UxQUNnS0lFemV1eWMwVkhHWXhRNWRraW1SUUk?oc=5",
     "publisher": "한겨레",
     "summary": [
-      "올해 세 번째 기준금리가 인상되었습니다.",
-      "대출금리가 5% 안팎으로 더 오를 전망입니다.",
-      "가계와 기업의 이자 부담이 커지고 있습니다."
+      "올해 세 번째 기준금리 인상 단행",
+      "대출금리 5% 안팎으로 추가 상승 전망",
+      "가계와 기업의 재정적 부담 비상"
     ],
     "sentiment": "NEGATIVE",
     "sentiment_score": -0.8,
@@ -17,67 +17,67 @@
     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE55bWx2c182WHA2YXVDd3BCemZpVnpIekNVLW9tN1AxekRWemFxckR3WVNfTlhNLXVPb056SzUxVmdjeHMxUzcyZG9DQnZVYklwVzJ1MzZhUE5fTVRnZk9TeGc0N0hvcVk?oc=5",
     "publisher": "한겨레",
     "summary": [
-      "산업은행이 증안펀드 추가 출자 여력을 금융사에 문의함",
-      "증권시장 안정 펀드의 규모를 확대하려는 움직임임",
-      "시장 불안에 대응하기 위한 선제적 조치로 해석됨"
+      "산업은행, 증안펀드 추가 출자 여력 금융사에 문의",
+      "증권시장 안정 펀드의 규모 확대 가능성 대두",
+      "금융시장의 변동성 대응을 위한 선제적 조치 분석"
     ],
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.5,
     "type": "국내"
   },
   {
-    "title": "[속보] 한국은행 기준금리 3.00% 결정…‘백투백’ 인상 현실화 - 서울신문",
-    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5OV0tOQVFlMFQxRm8yUVZLekFVc0lMbThiMHgyNTl0UFNBV1B5RVoybXR5dHVMQUk4ejE0TkVzSXFBMjRkSkU3ZHFTM0I3WVdEQ0VTVVZiV1R6QXo1UDN5MUtiNkZDSXZjdTh1YWNRUDRJcXVOQnBrYlZR?oc=5",
-    "publisher": "서울신문",
+    "title": "‘3000 고지’ 바라보는 주가…‘이유 있는 강세’인가 - 한겨레",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5rVWdaZjMzT1h0eEo2UjRYekVkM01samtBNThIZWJWZlJfTDdpaXZZQ0xvRzRxODRSaHdRVnFERW9KNTZTOTNHQ256X2RzSnVraFdzQ0ZfMlVFei1id2tlSzUtV0M0QQ?oc=5",
+    "publisher": "한겨레",
     "summary": [
-      "한국은행 기준금리 3.00%로 인상 결정",
-      "연속 금리 인사인 '백투백' 인상 현실화",
-      "통화 긴축 기조 지속에 대한 시장 반응"
+      "주가가 3000 고지를 바라보며 상승세를 보이고 있음",
+      "현재의 강세장이 타당한 이유가 있는지 분석이 필요함",
+      "한겨레를 통해 증시 상승세와 배경에 대한 관심이 집중됨"
     ],
-    "sentiment": "NEGATIVE",
-    "sentiment_score": -0.6,
+    "sentiment": "POSITIVE",
+    "sentiment_score": 0.7,
     "type": "국내"
   },
   {
-    "title": "2027 economic and market outlook - Fidelity Investments",
-    "original_title": "2027 economic and market outlook - Fidelity Investments",
-    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNazk1SWlkR0kxVUJrdThCMmhUVi12eXJ4ZS1haHNtbmdMelRQN3RwQkd4RlRlaVhxOEhjcUtYMVdMZU5KeEFiMFlPVVVCaUtJdVlXS2N2NGVMSEFxSml5djNGbnlXQVMwVnBZV3lDMmRuZDcyVUxRQ1F2VkVHZGFGX18xNDI3clQ2N011ZjlaOEs?oc=5",
-    "publisher": "Fidelity Investments",
+    "title": "Weekly market wrap - Edward Jones",
+    "original_title": "Weekly market wrap - Edward Jones",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPeVcxcmtaeVJRVm9kQ2VyWmVQNG9GNDZzWkJpT01xTUFJbVhYdGF6dG1qZndCb2hFaHhCM0I5NFk2RGxhY1drcWRHVnhyNzc0RWJvTU50S0dnWENrRk1UYVQ4S25xVHBtYzJsU1dabkhWeVBCckxzTHRpS3M2dklsOF84LTJRV1RJLVFRVUdGbHh2SE5CbFVPQVpROGtRa2M?oc=5",
+    "publisher": "Edward Jones",
     "summary": [
-      "피델리티의 2027년 경제 및 시장 전망",
-      "글로벌 거시경제 동향 분석 예정",
-      "투자 시장의 향후 방향성 제시"
+      "에드워드 존스의 주간 시장 동향 보고서입니다.",
+      "한 주간의 주요 금융 시장 흐름을 요약했습니다.",
+      "글로벌 증권 및 경제 지표 변화를 다룹니다."
     ],
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.5,
     "type": "해외"
   },
   {
-    "title": "Nvidia is crucial to the economy. An AI wipeout could unleash unexpected consequences - CNN",
-    "original_title": "Nvidia is crucial to the economy. An AI wipeout could unleash unexpected consequences - CNN",
-    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE52c3JDajhQZ1R2d0RKejhxZDhrZ0QyXzBvWDVNSHFaMzFiV2dGZGZKbjdvZHNUZ3N2U3RGOVV3NHg2bm1CZUpkaEgwUkI4cHlhNmMwa3VDV0liSVluaVZZMnNpbnFRQTNaenc?oc=5",
-    "publisher": "CNN",
+    "title": "Worse Than the Dot-Com Crash: What an AI Bust Could Mean for the Economy - WSJ",
+    "original_title": "Worse Than the Dot-Com Crash: What an AI Bust Could Mean for the Economy - WSJ",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPblNwWDM3MlF0WmxWbGJCZFR5RDN1R29oOUdmRkFURTZqdTQ5VnpnVUU1bTNWRi0yMGJ6NFRkcnJmb1Mzc2FiZTd2YlJkeXBYQ1RlNDZZNG1GaWFOa3Z1MWJ0c085TDExQTd2VmVZd28zX3FPRllMa29GS2h4ZFdjSmcyemx2Vm1BNE5IbXBBVDY4TldqQTl1bUw5TFVnaERQVjZUX19zV2JnQzFm?oc=5",
+    "publisher": "WSJ",
     "summary": [
-      "엔비디아는 현재 경제에서 매우 중요한 위치를 차지합니다.",
-      "인공지능(AI) 시장의 붕괴는 예상치 못한 결과를 초래할 수 있습니다.",
-      "AI 관련주 하락이 전체 경제에 미칠 위험성이 제기됩니다."
+      "AI 거품 붕괴가 닷컴버블보다 악화될 우려 제기",
+      "인공지능 투자 열풍이 경제에 미칠 위험 분석",
+      "월스트리트저널(WSJ), AI 시장의 경제적 타격 경고"
     ],
     "sentiment": "NEGATIVE",
-    "sentiment_score": -0.6,
+    "sentiment_score": -0.85,
     "type": "해외"
   },
   {
-    "title": "Here is BofA’s 2027 outlook for the U.S. economy - Yahoo Finance",
-    "original_title": "Here is BofA’s 2027 outlook for the U.S. economy - Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcG4xSnltMmlwTmdKYllTbFFoUWNQZzhscE12N2RsUHhRT2N5R3M2ZUhBS05rdjdjdGY3MFFRQV9CNFQ5U2Fqb0NfZk1wN01Bb19GLWR1VXNELVc2blpvR1h5RGxnRzJBZ0pZZUdjVUNGVGFfeWs0U29GZnFHNVJYZXpWSGI4bW5ualZDSlpR?oc=5",
-    "publisher": "Yahoo Finance",
+    "title": "New Inflation Data Brings Worrisome News to President Donald Trump's Economy and the AI-Fueled Stock Market - The Motley Fool",
+    "original_title": "New Inflation Data Brings Worrisome News to President Donald Trump's Economy and the AI-Fueled Stock Market - The Motley Fool",
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZUk5MUlGV0lzbjRxYUVPYkZzTzRHTFh0enUtSHRjRlRXM0EzdV9mWGE2MS1sTjZtWDdBNWR2TWZkUVo0OEhKay1PRFN2dTZHT0xYTXJvMy1pTEdac3lFZlZiOW5SVXgyMWZoc1I1WGhaUFZ1RUNla2JjSmJ4Z2xQTUd6cl9DNkZZMVhObFl3YmFiZXJ5LVJ3Zzc3cTZWbjRlQmJUVmw2VmpuazVUd0VWRG53UUVYdXZqcVNPMmNIQ2pCdw?oc=5",
+    "publisher": "The Motley Fool",
     "summary": [
-      "뱅크오브아메리카의 미국 경제 전망 발표",
-      "2027년까지의 거시경제 트렌드 분석",
-      "야후 파이낸스를 통한 시장 전망 공유"
+      "새로운 인플레이션 지표가 발표됨",
+      "트럼프 경제에 우려스러운 소식 전달",
+      "AI 주도 주식 시장에도 부정적 영향"
     ],
-    "sentiment": "NEUTRAL",
-    "sentiment_score": 0.5,
+    "sentiment": "NEGATIVE",
+    "sentiment_score": 0.2,
     "type": "해외"
   }
 ]
