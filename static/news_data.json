@@ -1,44 +1,83 @@
 [
   {
-    "title": "Weekly market wrap - Edward Jones",
-    "original_title": "Weekly market wrap - Edward Jones",
-    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPeVcxcmtaeVJRVm9kQ2VyWmVQNG9GNDZzWkJpT01xTUFJbVhYdGF6dG1qZndCb2hFaHhCM0I5NFk2RGxhY1drcWRHVnhyNzc0RWJvTU50S0dnWENrRk1UYVQ4S25xVHBtYzJsU1dabkhWeVBCckxzTHRpS3M2dklsOF84LTJRV1RJLVFRVUdGbHh2SE5CbFVPQVpROGtRa2M?oc=5",
-    "publisher": "Edward Jones",
+    "title": "‘3000 고지’ 바라보는 주가…‘이유 있는 강세’인가 - 한겨레",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5rVWdaZjMzT1h0eEo2UjRYekVkM01samtBNThIZWJWZlJfTDdpaXZZQ0xvRzRxODRSaHdRVnFERW9KNTZTOTNHQ256X2RzSnVraFdzQ0ZfMlVFei1id2tlSzUtV0M0QQ?oc=5",
+    "publisher": "한겨레",
     "summary": [
-      "에드워드 존스의 주간 시장 동향 보고서입니다.",
-      "한 주간의 주요 금융 시장 흐름을 정리했습니다.",
-      "경제 및 자산 시장의 전반적인 움직임을 다룹니다."
+      "주가지수가 3000 고지를 향해 상승세를 보이고 있음",
+      "현재의 주가 상승세가 타당한 이유가 있는지 분석 중",
+      "한겨레를 통해 증시의 강세 배경에 대한 관심이 집중됨"
+    ],
+    "sentiment": "POSITIVE",
+    "sentiment_score": 0.7,
+    "type": "국내"
+  },
+  {
+    "title": "“2028년까지 한국 경상 흑자, GDP 대비 20% 넘을 것” - 한겨레",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE53NGp5eWNUZGxCWGR3aElFUnZMZDFrazRiYmNSSmp0YXZCS05fT251MGl3b2prdTA3VVZMM2llNnhPTS1rUFU0QU1uRGNVdWc1LVU2SWNjZEl3elBzVGgySkV2Sm5jSFU?oc=5",
+    "publisher": "한겨레",
+    "summary": [
+      "2028년까지 한국 경상 흑자 지속 전망",
+      "경상 흑자 규모 GDP 대비 20% 상회할 것",
+      "국내 경제 및 대외 건전성 긍정적 신호"
+    ],
+    "sentiment": "POSITIVE",
+    "sentiment_score": 0.85,
+    "type": "국내"
+  },
+  {
+    "title": "‘빚투’ 단 사흘 만에 신용대출 1조 증가…주담대 금리는 최고 7.3%까지 - 한겨레",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE85STV5V2UtU0tOV2VTU0d0SHlPNDFwblVsZWxWeTZlanBzcDBYMWlFaTE4bUtKWFlLTm96Z2hmV2M5WDFpTWtKR2hKRlRPV1JVa0tJa29Td1gxMVlMd1BMbnZOdk5Rb1k?oc=5",
+    "publisher": "한겨레",
+    "summary": [
+      "사흘 만에 신용대출 1조원 급증",
+      "투자자들의 빚투 현상 심화",
+      "주택담보대출 금리 최고 7.3% 기록"
+    ],
+    "sentiment": "NEGATIVE",
+    "sentiment_score": -0.7,
+    "type": "국내"
+  },
+  {
+    "title": "Why Has the US Stock Market Gotten so Volatile? - Morningstar",
+    "original_title": "Why Has the US Stock Market Gotten so Volatile? - Morningstar",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMDNma1ZNZE1BS2gzTlVsVVN4QVZITURrNmtUZDVLbEg2X3RLdElRUjlfVzdwVmd3bDFJbUwyRWVBUER5WVhwMl9FdzlWek9xUVp4UmFEZ3JSWHBCdzVHdTVnWl9jTDhDcExFWE5SZTRFbU5KMUpSd3N6b3pPZ1MwenlkN0ZSUzZmTDJDdjhiV3U?oc=5",
+    "publisher": "Morningstar",
+    "summary": [
+      "미국 주식 시장의 변동성 증가 원인 분석",
+      "최근 시장 불안정성에 대한 투자자들의 관심",
+      "모닝스타가 진단한 증시 불안 요인"
+    ],
+    "sentiment": "NEUTRAL",
+    "sentiment_score": 0.0,
+    "type": "해외"
+  },
+  {
+    "title": "What a wobbling stock market means for Fed rate hikes - Axios",
+    "original_title": "What a wobbling stock market means for Fed rate hikes - Axios",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE93LXpIZXNsclZ1UlpwN251b1FzdDZuMHZrWXV0ZUlzV0hWU0c4ZUFGamhVWW5nczREM2lvbWp5U1dXM2M5MUFhaVVnWnNBamc4Q2V4VkFQMkdOTVRhNEoyYzBxb0lpRW0zYjliMEJn?oc=5",
+    "publisher": "Axios",
+    "summary": [
+      "주식시장 변동성이 연준의 금리 인상에 미치는 영향 분석",
+      "불안정한 증시 상황이 통화 정책 방향성에 주는 시사점",
+      "시장 불안과 연준의 향후 금리 결정 관계 조명"
     ],
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.5,
     "type": "해외"
   },
   {
-    "title": "Worse Than the Dot-Com Crash: What an AI Bust Could Mean for the Economy - WSJ",
-    "original_title": "Worse Than the Dot-Com Crash: What an AI Bust Could Mean for the Economy - WSJ",
-    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPblNwWDM3MlF0WmxWbGJCZFR5RDN1R29oOUdmRkFURTZqdTQ5VnpnVUU1bTNWRi0yMGJ6NFRkcnJmb1Mzc2FiZTd2YlJkeXBYQ1RlNDZZNG1GaWFOa3Z1MWJ0c085TDExQTd2VmVZd28zX3FPRllMa29GS2h4ZFdjSmcyemx2Vm1BNE5IbXBBVDY4TldqQTl1bUw5TFVnaERQVjZUX19zV2JnQzFm?oc=5",
-    "publisher": "WSJ",
+    "title": "Consumers Can Handle a Stock Crash - Peterson Institute for International Economics",
+    "original_title": "Consumers Can Handle a Stock Crash - Peterson Institute for International Economics",
+    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxObFBsQ3JHSGhKRzdqZjJVbDJ5YUZydXc0d0d6ZVBUanEwRTVkUDdmbk1tazRkNTJhVUNVNG5xaHlUMXc1OXRSQlZUT1F0cnVodUNFTkpPdWNNVmdRdVAzUk9HMXA2M3U0TFItQXNaeHlEQzBUN3BxQnhSY09vQzRDbXE0YTRnZzlaMmVZ?oc=5",
+    "publisher": "Peterson Institute for International Economics",
     "summary": [
-      "AI 거품 붕괴 위험성 제기",
-      "닷컴 버블보다 심각할 가능성",
-      "경제 전반에 미칠 파장 우려"
+      "소비자는 주식시장 폭락을 견딜 수 있음",
+      "피터슨국제경제연구소의 분석 내용임",
+      "증시 하락에 따른 충격이 제한적임"
     ],
-    "sentiment": "NEGATIVE",
-    "sentiment_score": -0.85,
-    "type": "해외"
-  },
-  {
-    "title": "New Inflation Data Brings Worrisome News to President Donald Trump's Economy and the AI-Fueled Stock Market - The Motley Fool",
-    "original_title": "New Inflation Data Brings Worrisome News to President Donald Trump's Economy and the AI-Fueled Stock Market - The Motley Fool",
-    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZUk5MUlGV0lzbjRxYUVPYkZzTzRHTFh0enUtSHRjRlRXM0EzdV9mWGE2MS1sTjZtWDdBNWR2TWZkUVo0OEhKay1PRFN2dTZHT0xYTXJvMy1pTEdac3lFZlZiOW5SVXgyMWZoc1I1WGhaUFZ1RUNla2JjSmJ4Z2xQTUd6cl9DNkZZMVhObFl3YmFiZXJ5LVJ3Zzc3cTZWbjRlQmJUVmw2VmpuazVUd0VWRG53UUVYdXZqcVNPMmNIQ2pCdw?oc=5",
-    "publisher": "The Motley Fool",
-    "summary": [
-      "새로운 인플레이션 지표가 발표됨",
-      "트럼프 경제와 AI 증시에 우려 제기",
-      "경제적 불확실성이 커지는 상황"
-    ],
-    "sentiment": "NEGATIVE",
-    "sentiment_score": 0.2,
+    "sentiment": "POSITIVE",
+    "sentiment_score": 0.75,
     "type": "해외"
   }
 ]
