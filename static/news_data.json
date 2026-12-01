@@ -1,15 +1,15 @@
 [
   {
-    "title": "‘3000 고지’ 바라보는 주가…‘이유 있는 강세’인가 - 한겨레",
-    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5rVWdaZjMzT1h0eEo2UjRYekVkM01samtBNThIZWJWZlJfTDdpaXZZQ0xvRzRxODRSaHdRVnFERW9KNTZTOTNHQ256X2RzSnVraFdzQ0ZfMlVFei1id2tlSzUtV0M0QQ?oc=5",
+    "title": "“위험 피할 곳 현금뿐”…주식 이어 비트코인, 금·은 가격 모두 폭락 - 한겨레",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9icEdPTEYxT1REZmRfQ0dLRVNOOHdzLUdRSjZPeF9Wd0xNRWx4TzQ0OE0zN0NsTjAyQVN5Q3dsTW5Sd1pVVENjUER1VnM5QXVYNUVtcUoxbGFaakRVTnhoaHZYXzlaVzg?oc=5",
     "publisher": "한겨레",
     "summary": [
-      "주가지수가 3000 고지를 향해 상승세를 보이고 있음",
-      "현재의 주가 상승세가 타당한 이유가 있는지 분석 중",
-      "한겨레를 통해 증시의 강세 배경에 대한 관심이 집중됨"
+      "주식에 이어 비트코인 가격도 폭락세 기록",
+      "안전자산으로 꼽히던 금과 은 가격도 동반 하락",
+      "시장 위험 회피 심리 확산으로 현금만 선호"
     ],
-    "sentiment": "POSITIVE",
-    "sentiment_score": 0.7,
+    "sentiment": "NEGATIVE",
+    "sentiment_score": -0.9,
     "type": "국내"
   },
   {
@@ -18,49 +18,49 @@
     "publisher": "한겨레",
     "summary": [
       "2028년까지 한국 경상 흑자 지속 전망",
-      "경상 흑자 규모 GDP 대비 20% 상회할 것",
-      "국내 경제 및 대외 건전성 긍정적 신호"
+      "경상수지 흑자 규모 GDP 대비 20% 상회",
+      "한겨레 보도를 통해 경제 성장 기대감 반영"
     ],
     "sentiment": "POSITIVE",
     "sentiment_score": 0.85,
     "type": "국내"
   },
   {
-    "title": "‘빚투’ 단 사흘 만에 신용대출 1조 증가…주담대 금리는 최고 7.3%까지 - 한겨레",
-    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE85STV5V2UtU0tOV2VTU0d0SHlPNDFwblVsZWxWeTZlanBzcDBYMWlFaTE4bUtKWFlLTm96Z2hmV2M5WDFpTWtKR2hKRlRPV1JVa0tJa29Td1gxMVlMd1BMbnZOdk5Rb1k?oc=5",
+    "title": "“빚 갚으려면 이것 말고는”…‘고소득의 덫’ 배달노동자의 역설 - 한겨레",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1udDBTSEwwTjJTNDVwenhIeldmcjZsMkliQjhyNVc0cDFLVmVHNEtZNy1YS1ZpSGY2UjA2elFpUFRKM1A1bHUzcWFJRzlUV0VTNlA4TG5UM1Mtb2tGTEhTdDdIUDFxX0U?oc=5",
     "publisher": "한겨레",
     "summary": [
-      "사흘 만에 신용대출 1조원 급증",
-      "투자자들의 빚투 현상 심화",
-      "주택담보대출 금리 최고 7.3% 기록"
+      "배달노동자 고소득의 이면에 숨겨진 부채 문제",
+      "빚을 갚기 위해 고소득 배달업에 매달리는 현실",
+      "고소득의 덫에 빠진 배달노동자들의 경제적 역설"
     ],
     "sentiment": "NEGATIVE",
     "sentiment_score": -0.7,
     "type": "국내"
   },
   {
-    "title": "Why Has the US Stock Market Gotten so Volatile? - Morningstar",
-    "original_title": "Why Has the US Stock Market Gotten so Volatile? - Morningstar",
-    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMDNma1ZNZE1BS2gzTlVsVVN4QVZITURrNmtUZDVLbEg2X3RLdElRUjlfVzdwVmd3bDFJbUwyRWVBUER5WVhwMl9FdzlWek9xUVp4UmFEZ3JSWHBCdzVHdTVnWl9jTDhDcExFWE5SZTRFbU5KMUpSd3N6b3pPZ1MwenlkN0ZSUzZmTDJDdjhiV3U?oc=5",
-    "publisher": "Morningstar",
+    "title": "The Stock Market Sounds an Alarm as Investors Get More Bad News About President Trump's Economy - The Motley Fool",
+    "original_title": "The Stock Market Sounds an Alarm as Investors Get More Bad News About President Trump's Economy - The Motley Fool",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWWxuYlM2SzIxeDQ1R1VLcG50MWc3dWp3dXBsY2UxM21jdUFiSGxrOFZjSXJScjBBX0s2UzRXb1ZNVHJTal9tbHV1RklCVlVmNnBHV1k4bUtsRjF3RFZITHZJaDBzMlh1LVcwVl9YeW1adnN3RS1VQ0lXTDhXZ2w4c2ZET1pNWEtaWDdWSFJaRU5TVnlRaFROV1Y1cw?oc=5",
+    "publisher": "The Motley Fool",
     "summary": [
-      "미국 주식 시장의 변동성 증가 원인 분석",
-      "최근 시장 불안정성에 대한 투자자들의 관심",
-      "모닝스타가 진단한 증시 불안 요인"
+      "증권 시장이 트럼프 경제에 대한 경고음을 울림",
+      "투자자들에게 부정적인 경제 소식이 전해짐",
+      "모틀 풀이 트럼프 경제 상황에 대해 보도함"
     ],
-    "sentiment": "NEUTRAL",
-    "sentiment_score": 0.0,
+    "sentiment": "NEGATIVE",
+    "sentiment_score": -0.8,
     "type": "해외"
   },
   {
-    "title": "What a wobbling stock market means for Fed rate hikes - Axios",
-    "original_title": "What a wobbling stock market means for Fed rate hikes - Axios",
-    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE93LXpIZXNsclZ1UlpwN251b1FzdDZuMHZrWXV0ZUlzV0hWU0c4ZUFGamhVWW5nczREM2lvbWp5U1dXM2M5MUFhaVVnWnNBamc4Q2V4VkFQMkdOTVRhNEoyYzBxb0lpRW0zYjliMEJn?oc=5",
-    "publisher": "Axios",
+    "title": "Why Has the US Stock Market Gotten so Volatile? - Morningstar",
+    "original_title": "Why Has the US Stock Market Gotten so Volatile? - Morningstar",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOR0JxSVl5X3RVXzZGTDhJVEN0Tmh6VHF2T0NWQnlUb0EybU9WQlhfSHEyMjNNdEhGS1FrN1hLSW1NczJWZWthUFhLN3pqRTVsTjUzWXFWZVBfS0x1Rm91UUpPM2k0eXV2NDZnQzYxcjFYTVU3SE9WT1gyOUFwRFItQ1RtbHl5ZjI0WXE1VHNiU1Q?oc=5",
+    "publisher": "Morningstar",
     "summary": [
-      "주식시장 변동성이 연준의 금리 인상에 미치는 영향 분석",
-      "불안정한 증시 상황이 통화 정책 방향성에 주는 시사점",
-      "시장 불안과 연준의 향후 금리 결정 관계 조명"
+      "미국 주식 시장의 변동성이 커진 원인을 분석함",
+      "모닝스타에서 보도한 시장 변동성 관련 리포트",
+      "투자자들이 주목해야 할 최근 시장의 불안 요인"
     ],
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.5,
@@ -74,10 +74,10 @@
     "summary": [
       "소비자는 주식시장 폭락을 견딜 수 있음",
       "피터슨국제경제연구소의 분석 내용임",
-      "증시 하락에 따른 충격이 제한적임"
+      "경제적 충격에 대한 소비자 회복력 시사"
     ],
     "sentiment": "POSITIVE",
-    "sentiment_score": 0.75,
+    "sentiment_score": 0.6,
     "type": "해외"
   }
 ]
