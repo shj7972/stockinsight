@@ -1,15 +1,15 @@
 [
   {
-    "title": "“위험 피할 곳 현금뿐”…주식 이어 비트코인, 금·은 가격 모두 폭락 - 한겨레",
-    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9icEdPTEYxT1REZmRfQ0dLRVNOOHdzLUdRSjZPeF9Wd0xNRWx4TzQ0OE0zN0NsTjAyQVN5Q3dsTW5Sd1pVVENjUER1VnM5QXVYNUVtcUoxbGFaakRVTnhoaHZYXzlaVzg?oc=5",
+    "title": "증안펀드, 증액 합의…금융사 자금 납입 개시 - 한겨레",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0zTWo4RDllMzBib3lhM3VGMEpiSXlsSVgzelZfRUE3Z2JhN0s4UHlxWnFTSThhNjQtc3FFQ2xtOWtIczZ6LUVVc3JUSGh1enh3LVd3ZEJCMFU4WF81ekhyNVM2R2VoZW8?oc=5",
     "publisher": "한겨레",
     "summary": [
-      "주식과 비트코인 가격이 동반 폭락했습니다.",
-      "금과 은 등 안전자산 가격도 급락세를 보였습니다.",
-      "위험을 피할 유일한 자산으로 현금이 꼽힙니다."
+      "증안펀드 증액에 최종 합의함",
+      "참여 금융사들의 자금 납입 개시",
+      "시장 안정화 조치 본격 가동"
     ],
-    "sentiment": "NEGATIVE",
-    "sentiment_score": 0.9,
+    "sentiment": "POSITIVE",
+    "sentiment_score": 0.75,
     "type": "국내"
   },
   {
@@ -17,12 +17,12 @@
     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9nVlRUM2JxUzQ4c1VlWjJFdlhhOTdEMmtielowTU44UHAzWXZzOG9femliRjNEd3Ixek9DeEUtZkdYNFBtUXVxa21acl9wTnlBSmRiSHg2WjZpbmVWWFE?oc=5",
     "publisher": "경향신문",
     "summary": [
-      "한중일 재무장관이 한목소리를 냄",
+      "한·중·일 재무장관 회의 개최",
       "중동 전쟁으로 인한 경제 하방 압력 우려",
-      "경제 리스크에 대한 공동 대응 시사"
+      "경제 리스크에 한목소리로 공동 대응"
     ],
     "sentiment": "NEGATIVE",
-    "sentiment_score": 0.2,
+    "sentiment_score": 0.3,
     "type": "국내"
   },
   {
@@ -32,24 +32,38 @@
     "summary": [
       "한 달 새 은행 가계대출 5조 원 증가",
       "집단대출과 빚투 재개가 주요 원인",
-      "전체 은행 가계대출 1200조 원 돌파"
+      "전체 은행 가계대출 잔액 1200조 원 돌파"
     ],
     "sentiment": "NEGATIVE",
     "sentiment_score": -0.7,
     "type": "국내"
   },
   {
-    "title": "Why the housing slump hasn’t broken the U.S. economy: the stock market has replaced the American dream - MarketWatch",
-    "original_title": "Why the housing slump hasn’t broken the U.S. economy: the stock market has replaced the American dream - MarketWatch",
-    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPbWhMRHRfdW5sWHFjRFRtclpNTEY1MDZqbno2aHdBUHZDdHItN0tWZTVveVZsYmVrSXZpbjUwSnktZGRUU0NCZEV0dDFocy1PdHR2UmtFWU1LS0NOeUNyam1XZU8wLXBlWGVFamtZenhENzBwUmhBb2JsUTdwWkVSd3JqWjdHcEJvNDNyVzFEeWNucEtKRXJWZld2ZUlmamNtRXBHdTB3UXNURmIxRWhxMzBkdGpiM2t4OGlfcHdENGZvbVA5eGRPb3FpZEFCc2hfT0RXWjdxQXJZdw?oc=5",
-    "publisher": "MarketWatch",
+    "title": "Robert Reich, former US labor secretary: 'Trump put the stock market and, presumably, his own wealth ahead of national security' - Le Monde.fr",
+    "original_title": "Robert Reich, former US labor secretary: 'Trump put the stock market and, presumably, his own wealth ahead of national security' - Le Monde.fr",
+    "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPM2V2dzI3d05VaHluQ0NfZFhnWU85OFl6b0ZMRnQyX3FNM1YyTVNOSmFMUkFBN29PcWlXaDJMUFVoOWdTcjNKQTdFSzdKblU4SGl1R2s2Tlh3bjlXNHdtWDFCZW5jakhwLTRnU010UWwwdDRxanpoTzNmemNhTHQxQmxOZzdlWmxqRlNILVdoMFk4dTBQdDhSZ1RDVnVpMmFoWDNYanJRdDhrRm9CMWttYkpORkpfOFNQR09yN3NaUERDQ0xGQXljTGRoakZIZjVHekxkQ0dYM3E1VFhmQ2o2TWd1VHRkQUFSY3Z2Y0VmaDA4MVRYN3ZQQmQwYnU3REdta0U2eURCOFNTS2FwZDZ4TEZDT3BldFFNa05N?oc=5",
+    "publisher": "Le Monde.fr",
     "summary": [
-      "주택시장 침체에도 미국 경제가 견조한 이유 분석",
-      "주식시장이 전통적인 아메리칸 드림을 대체함",
-      "증시 호조가 주택 침체의 충격을 완화하는 중"
+      "로버트 라이히 전 노동장관의 트럼프 비판 보도",
+      "트럼프가 증시와 자산을 국가 안보보다 우선시함",
+      "국가 안보보다 경제적 이익을 좇았다는 주장"
     ],
-    "sentiment": "POSITIVE",
-    "sentiment_score": 0.75,
+    "sentiment": "NEGATIVE",
+    "sentiment_score": -0.7,
+    "type": "해외"
+  },
+  {
+    "title": "Has the market selloff gone too far? - Invesco",
+    "original_title": "Has the market selloff gone too far? - Invesco",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOd2h6STdSdVJ6Y0ZOaENNUFdNa1p5OUdBX0FyYWdSVGVmQ3Y5MTBYMFhCNmRnQzZxX1U4YXQtM1ZyS3lIeGZYYW1FY3ZhLWpuV0pnWEI4RlgwRDYtNzA0Wi1TZDY3OXF3cjJ0RFY4MEtCLWNETDNpQ3ZmWExIUW9zVHVjNmNsMlRiUU5Hanpn?oc=5",
+    "publisher": "Invesco",
+    "summary": [
+      "시장 매도세가 과도한지에 대한 분석 제기",
+      "인베스코가 최근 시장 상황을 진단함",
+      "주가 하락의 적정성에 대한 투자자 관심 집중"
+    ],
+    "sentiment": "NEUTRAL",
+    "sentiment_score": 0.5,
     "type": "해외"
   },
   {
@@ -58,26 +72,12 @@
     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOR0JxSVl5X3RVXzZGTDhJVEN0Tmh6VHF2T0NWQnlUb0EybU9WQlhfSHEyMjNNdEhGS1FrN1hLSW1NczJWZWthUFhLN3pqRTVsTjUzWXFWZVBfS0x1Rm91UUpPM2k0eXV2NDZnQzYxcjFYTVU3SE9WT1gyOUFwRFItQ1RtbHl5ZjI0WXE1VHNiU1Q?oc=5",
     "publisher": "Morningstar",
     "summary": [
-      "미국 주식시장의 변동성 확대 원인 분석",
-      "최근 시장의 불확실성과 투자자들의 우려 증가",
-      "모닝스타가 진단한 증시 불안정 요인들"
+      "미국 주식 시장의 변동성이 급증했습니다.",
+      "변동성 증가의 원인을 분석하고 있습니다.",
+      "투자자들의 불안감이 커지고 있습니다."
     ],
-    "sentiment": "NEUTRAL",
-    "sentiment_score": 0.5,
-    "type": "해외"
-  },
-  {
-    "title": "Boom or Bubble? Understanding AI and the U.S. Economy - Council on Foreign Relations",
-    "original_title": "Boom or Bubble? Understanding AI and the U.S. Economy - Council on Foreign Relations",
-    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPSHdwemMwTHVoTXF6OGM3d21tZ0Yzc1g3dXl6VkcwN2kyeHNsMWxKVXFaTUpfQ1k1QTNfMkhhRVhxVkNTMi1tTVpZS1ZNTjJUZHpZUjU1bzJjSzY0UGFjd1F6dVNTdThCcHBZS0dQNGcwSk1vcVk3Q1hnVmtsLUlIc2tDZXR6ejQ?oc=5",
-    "publisher": "Council on Foreign Relations",
-    "summary": [
-      "AI와 미국 경제의 호황 및 거품 가능성 진단",
-      "인공지능 기술이 미치는 경제적 영향 분석",
-      "미국 경제 내 AI 관련 리스크와 기회 평가"
-    ],
-    "sentiment": "NEUTRAL",
-    "sentiment_score": 0.5,
+    "sentiment": "NEGATIVE",
+    "sentiment_score": -0.5,
     "type": "해외"
   }
 ]
