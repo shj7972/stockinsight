@@ -1,55 +1,69 @@
 [
   {
+    "title": "“2028년까지 한국 경상 흑자, GDP 대비 20% 넘을 것” - 한겨레",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE53NGp5eWNUZGxCWGR3aElFUnZMZDFrazRiYmNSSmp0YXZCS05fT251MGl3b2prdTA3VVZMM2llNnhPTS1rUFU0QU1uRGNVdWc1LVU2SWNjZEl3elBzVGgySkV2Sm5jSFU?oc=5",
+    "publisher": "한겨레",
+    "summary": [
+      "2028년까지 한국 경상 흑자 지속 전망",
+      "GDP 대비 경상 흑자 비율 20% 상회 예상",
+      "한겨레 보도를 통해 경제 성장성 주목"
+    ],
+    "sentiment": "POSITIVE",
+    "sentiment_score": 0.85,
+    "type": "국내"
+  },
+  {
+    "title": "한은 “10월 소비자물가 상승률 3% 내외 높은 수준 예상” - 서울신문",
+    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5xVDJwdm0wbUpobEpjaVNxUlNNaVBwM0VHMXRQQ0k2Y1l3WHVpWVNNU21CYkRpWVFUYTFudGlRdjY0TnFxMElxXy1OMnp3dVdGNjVUSk1TbkVYRFktUmhpNWw1N2JXWHdKWVJTOTMwd204MDZTSXBiY3hR?oc=5",
+    "publisher": "서울신문",
+    "summary": [
+      "한국은행이 10월 소비자물가 상승률 발표",
+      "상승률이 3% 내외의 높은 수준일 것으로 예상",
+      "물가 안정을 위한 지속적인 모니터링 필요"
+    ],
+    "sentiment": "NEGATIVE",
+    "sentiment_score": -0.6,
+    "type": "국내"
+  },
+  {
     "title": "‘3000 고지’ 바라보는 주가…‘이유 있는 강세’인가 - 한겨레",
     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5rVWdaZjMzT1h0eEo2UjRYekVkM01samtBNThIZWJWZlJfTDdpaXZZQ0xvRzRxODRSaHdRVnFERW9KNTZTOTNHQ256X2RzSnVraFdzQ0ZfMlVFei1id2tlSzUtV0M0QQ?oc=5",
     "publisher": "한겨레",
     "summary": [
-      "주가지수 3000선 돌파 기대감 확산",
-      "현재의 주가 상승세가 타당한지 분석",
-      "시장 강세의 배경과 지속 가능성 주목"
+      "주가가 3000 고지를 향해 상승세를 보이고 있음",
+      "현재의 강세장이 타당한 이유가 있는지 분석 중",
+      "한겨레를 통해 관련 시장 동향이 보도됨"
     ],
     "sentiment": "POSITIVE",
-    "sentiment_score": 0.75,
+    "sentiment_score": 0.6,
     "type": "국내"
   },
   {
-    "title": "1분기 한국 경제 1.7% 급반등…반도체가 중동 악재 눌렀다 - 한겨레",
-    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE54Y2xDcThmd2hnam80SHQ3VlIzNjQ3Rmw3N29CSmx3SUQ4SnlrbklqYmNMUk1peUNZdUN0LVVPdU9IM0xZU01rNVNBeFc2bjJGc2FHZlNZQUlseE9tMkUwR0FyOWxqcjA?oc=5",
-    "publisher": "한겨레",
+    "title": "Bitcoin falls sharply while U.S. stocks swing in the wake of Nvidia's moves - PBS",
+    "original_title": "Bitcoin falls sharply while U.S. stocks swing in the wake of Nvidia's moves - PBS",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSnRfUS1PSVBEWW94U3BQNk0zNF84UnZnMHhVRlF2TEtLQ3dOaWhETG01Smh2MlRkR244NzNvQXlGWXR4Y1VwTVJSeWJIVWhMMVI5bDFUMVYycTFKa2VCalU0dllHSG1OZFZsWVJyQ0NzYlMwV1E4OGs0N0txVEhrR1ptS1RkalVaZDJBNHVhZHRuVUNVQU9qZFZiR0lwU1RzWlBKbXVlSjhEWVkzSk440gG0AUFVX3lxTE9iZ0Q5dVZrNDJRU1NOVWNhRGpsOVlIeDVidlpEYlJ6OWZNREJHamlvNmNsR2FsNFBQNEl0bUl5UlNyMG5NbUJUUW5fckh1WDRYU3A0dUl0dzMtOHoza3B3bThhelBobV9hWEpuU29oRkFFNUZIZ1dfOExhR2VYdGd6Z3YtcG1KQnVXRU42VzgwY3RTZUE1STFiU29sRy1GMHZxclNad2k5NGF4RlZZWnExZ2JoMA?oc=5",
+    "publisher": "PBS",
     "summary": [
-      "1분기 한국 경제 1.7% 급반등 기록",
-      "반도체 산업이 중동 악재를 극복함",
-      "수출 호조로 경제 회복세 나타남"
-    ],
-    "sentiment": "POSITIVE",
-    "sentiment_score": 0.8,
-    "type": "국내"
-  },
-  {
-    "title": "When regulators become masters of the market - Korea JoongAng Daily",
-    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMUllcU85RllMMUd6a1d5NktvTk1fM3FHVEJKZkhqX29NWUFaaTBpNWlJcDV0emtSNVllTDFBZHBzVUt3cmJoWklGYkJuRW1GaVgxOU9aZ0Q4OThlYWw2c2s1bkpRQU50dmtpamdQTUl4ajQyOXNUUHJpLUp0NlZMbGtTM1BEYTQ0MDN1UnhFMG1reWotV0k5dXRWSnJKSW0xeDFjUnlEd1JrNklDMWNMSFVROHNfemdDTlQ5eXEzcw?oc=5",
-    "publisher": "Korea JoongAng Daily",
-    "summary": [
-      "규제 당국이 시장의 지배자로 군림하는 상황 조명",
-      "시장 경제에 미치는 정부 규제의 영향력 분석",
-      "한국 시장의 규제 중심 구조에 대한 비판적 시각"
+      "비트코인이 큰 폭으로 하락했습니다.",
+      "엔비디아의 움직임에 미국 증시가 요동쳤습니다.",
+      "가상화폐와 주식 시장이 불안정한 양상을 보였습니다."
     ],
     "sentiment": "NEGATIVE",
     "sentiment_score": -0.6,
-    "type": "국내"
+    "type": "해외"
   },
   {
-    "title": "Robert Reich, former US labor secretary: 'Trump put the stock market and, presumably, his own wealth ahead of national security' - Le Monde.fr",
-    "original_title": "Robert Reich, former US labor secretary: 'Trump put the stock market and, presumably, his own wealth ahead of national security' - Le Monde.fr",
-    "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPM2V2dzI3d05VaHluQ0NfZFhnWU85OFl6b0ZMRnQyX3FNM1YyTVNOSmFMUkFBN29PcWlXaDJMUFVoOWdTcjNKQTdFSzdKblU4SGl1R2s2Tlh3bjlXNHdtWDFCZW5jakhwLTRnU010UWwwdDRxanpoTzNmemNhTHQxQmxOZzdlWmxqRlNILVdoMFk4dTBQdDhSZ1RDVnVpMmFoWDNYanJRdDhrRm9CMWttYkpORkpfOFNQR09yN3NaUERDQ0xGQXljTGRoakZIZjVHekxkQ0dYM3E1VFhmQ2o2TWd1VHRkQUFSY3Z2Y0VmaDA4MVRYN3ZQQmQwYnU3REdta0U2eURCOFNTS2FwZDZ4TEZDT3BldFFNa05N?oc=5",
-    "publisher": "Le Monde.fr",
+    "title": "Why Has the US Stock Market Gotten so Volatile? - Morningstar",
+    "original_title": "Why Has the US Stock Market Gotten so Volatile? - Morningstar",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQ0FWS2VBa1owdUhqMDJmTjc3YlhMTHdTbU9Dd0VLX0lLSjRHMGlOZkEyMGsxZnUxcmpiQmJIdVcxdm01ZFJsR3pPVmpROEt5R3M2bElFTDU5WDRpamMzT21Xam8tWHFXVEZnTjljNjVqY195RWhLbnEzeHB3VmRPREk0WE42Z0xQQlpfOA?oc=5",
+    "publisher": "Morningstar",
     "summary": [
-      "로버트 라이시 전 노동장관의 트럼프 비판 보도",
-      "트럼프가 증시와 자산을 국가 안보보다 우선시함",
-      "Le Monde.fr을 통해 관련 내용이 보도됨"
+      "미국 주식 시장의 변동성 증가 원인 분석",
+      "최근 시장 불안정성에 대한 투자자들의 관심 집중",
+      "모닝스타가 진단한 미국 증시의 변동성 배경"
     ],
-    "sentiment": "NEGATIVE",
-    "sentiment_score": -0.6,
+    "sentiment": "NEUTRAL",
+    "sentiment_score": 0.5,
     "type": "해외"
   },
   {
@@ -58,23 +72,9 @@
     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOd2h6STdSdVJ6Y0ZOaENNUFdNa1p5OUdBX0FyYWdSVGVmQ3Y5MTBYMFhCNmRnQzZxX1U4YXQtM1ZyS3lIeGZYYW1FY3ZhLWpuV0pnWEI4RlgwRDYtNzA0Wi1TZDY3OXF3cjJ0RFY4MEtCLWNETDNpQ3ZmWExIUW9zVHVjNmNsMlRiUU5Hanpn?oc=5",
     "publisher": "Invesco",
     "summary": [
-      "최근 시장 매도세가 과도했는지 분석",
-      "인베스코가 제시하는 시장 하락세 진단",
-      "투자자들의 향후 대응 방향성 주목"
-    ],
-    "sentiment": "NEUTRAL",
-    "sentiment_score": 0.5,
-    "type": "해외"
-  },
-  {
-    "title": "Why Has the US Stock Market Gotten so Volatile? - Morningstar",
-    "original_title": "Why Has the US Stock Market Gotten so Volatile? - Morningstar",
-    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOR0JxSVl5X3RVXzZGTDhJVEN0Tmh6VHF2T0NWQnlUb0EybU9WQlhfSHEyMjNNdEhGS1FrN1hLSW1NczJWZWthUFhLN3pqRTVsTjUzWXFWZVBfS0x1Rm91UUpPM2k0eXV2NDZnQzYxcjFYTVU3SE9WT1gyOUFwRFItQ1RtbHl5ZjI0WXE1VHNiU1Q?oc=5",
-    "publisher": "Morningstar",
-    "summary": [
-      "미국 주식시장의 변동성 확대 원인 분석",
-      "최근 시장 불안정성에 대한 전문가 진단",
-      "투자자들의 변동성 장세 대응 전략 제시"
+      "시장 매도세가 과도했는지에 대한 의문 제기",
+      "인베스코(Invesco)의 시장 상황 분석",
+      "현재 금융 시장의 하락세 진단"
     ],
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.5,
