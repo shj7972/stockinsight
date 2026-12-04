@@ -1,41 +1,41 @@
 [
   {
-    "title": "‘빚투’ 단 사흘 만에 신용대출 1조 증가…주담대 금리는 최고 7.3%까지 - 한겨레",
-    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE85STV5V2UtU0tOV2VTU0d0SHlPNDFwblVsZWxWeTZlanBzcDBYMWlFaTE4bUtKWFlLTm96Z2hmV2M5WDFpTWtKR2hKRlRPV1JVa0tJa29Td1gxMVlMd1BMbnZOdk5Rb1k?oc=5",
-    "publisher": "한겨레",
-    "summary": [
-      "사흘 만에 신용대출 1조원 급증",
-      "투자자들의 빚투 현상 심화",
-      "주택담보대출 금리 최고 7.3% 기록"
-    ],
-    "sentiment": "NEGATIVE",
-    "sentiment_score": -0.7,
-    "type": "국내"
-  },
-  {
-    "title": "[속보] 한국은행 기준금리 3.00% 결정…‘백투백’ 인상 현실화 - 서울신문",
-    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5OV0tOQVFlMFQxRm8yUVZLekFVc0lMbThiMHgyNTl0UFNBV1B5RVoybXR5dHVMQUk4ejE0TkVzSXFBMjRkSkU3ZHFTM0I3WVdEQ0VTVVZiV1R6QXo1UDN5MUtiNkZDSXZjdTh1YWNRUDRJcXVOQnBrYlZR?oc=5",
+    "title": "코스피 5% 급락…‘산타랠리 기대감’ 찬물 - 서울신문",
+    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1fZ1U5VFh5ZGVTR25lWjg1Qi1panpKUVB0NlZpVGpXeTNLdTQyb01NSi1aeXFlaXoxUVkxWDNsV1FlS1dGaTBtbkR1MDZMbVNDRzktZmlFLTFvRmpJaE00RHhIMWRiOU5DT2xvRlhtU0ZpVFByTXVSNmhn?oc=5",
     "publisher": "서울신문",
     "summary": [
-      "한국은행 기준금리 3.00%로 결정",
-      "연속 금리 인상인 백투백 인상 현실화",
-      "통화 긴축 기조 지속에 따른 시장 영향 주목"
+      "코스피가 5% 급락하는 큰 하락세를 기록했습니다.",
+      "연말 '산타랠리'에 대한 시장의 기대감이 꺾였습니다.",
+      "투자자들의 불안감이 커지며 증시에 찬물이 끼얹어졌습니다."
     ],
     "sentiment": "NEGATIVE",
-    "sentiment_score": -0.6,
+    "sentiment_score": -0.9,
     "type": "국내"
   },
   {
-    "title": "다시 직면한 ‘고유가-고금리’ 위험 - 한겨레",
-    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1xdC1GNjVmZk5aZ0x6RlhGREVoT3ZoWGpnR093NEZwdXFPMWZ5aHpGMGdZTnVCQmQ2RGYzRkY5TVIwWksxaWU1VDdJM2t3d19pQmxQTHJvV1BsZlppbk50YWtMbjhqbEk?oc=5",
+    "title": "‘3000 고지’ 바라보는 주가…‘이유 있는 강세’인가 - 한겨레",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5rVWdaZjMzT1h0eEo2UjRYekVkM01samtBNThIZWJWZlJfTDdpaXZZQ0xvRzRxODRSaHdRVnFERW9KNTZTOTNHQ256X2RzSnVraFdzQ0ZfMlVFei1id2tlSzUtV0M0QQ?oc=5",
     "publisher": "한겨레",
     "summary": [
-      "한국 경제가 고유가와 고금리 위험에 직면함",
-      "에너지 가격 상승으로 인플레이션 압박 증가",
-      "고금리 기조 지속으로 시장 불확실성 확대"
+      "주가가 3000 고지를 바라보며 상승세를 보이고 있음",
+      "현재의 시장 강세가 합리적인 이유가 있는지 분석 중",
+      "투자자들 사이에서 증시 상승세의 지속 가능성에 주목"
     ],
-    "sentiment": "NEGATIVE",
-    "sentiment_score": -0.8,
+    "sentiment": "POSITIVE",
+    "sentiment_score": 0.7,
+    "type": "국내"
+  },
+  {
+    "title": "1분기 한국 경제 1.7% 급반등…반도체가 중동 악재 눌렀다 - 한겨레",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE54Y2xDcThmd2hnam80SHQ3VlIzNjQ3Rmw3N29CSmx3SUQ4SnlrbklqYmNMUk1peUNZdUN0LVVPdU9IM0xZU01rNVNBeFc2bjJGc2FHZlNZQUlseE9tMkUwR0FyOWxqcjA?oc=5",
+    "publisher": "한겨레",
+    "summary": [
+      "1분기 한국 경제 1.7% 급반등",
+      "반도체 산업이 성장을 주도함",
+      "중동 리스크 등의 악재를 극복함"
+    ],
+    "sentiment": "POSITIVE",
+    "sentiment_score": 0.85,
     "type": "국내"
   },
   {
@@ -45,18 +45,18 @@
     "publisher": "The Guardian",
     "summary": [
       "OECD, AI로 인한 시장 붕괴 위험 경고",
-      "중동 전쟁의 여파가 세계 경제를 위협함",
-      "글로벌 경제가 복합적인 리스크에 직면함"
+      "중동 전쟁의 여파가 세계 경제를 위협",
+      "글로벌 경제에 복합적인 악재가 겹침"
     ],
     "sentiment": "NEGATIVE",
     "sentiment_score": -0.85,
     "type": "해외"
   },
   {
-    "title": "Bitcoin falls sharply while U.S. stocks swing in the wake of Nvidia's moves - PBS",
-    "original_title": "Bitcoin falls sharply while U.S. stocks swing in the wake of Nvidia's moves - PBS",
-    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSnRfUS1PSVBEWW94U3BQNk0zNF84UnZnMHhVRlF2TEtLQ3dOaWhETG01Smh2MlRkR244NzNvQXlGWXR4Y1VwTVJSeWJIVWhMMVI5bDFUMVYycTFKa2VCalU0dllHSG1OZFZsWVJyQ0NzYlMwV1E4OGs0N0txVEhrR1ptS1RkalVaZDJBNHVhZHRuVUNVQU9qZFZiR0lwU1RzWlBKbXVlSjhEWVkzSk440gG0AUFVX3lxTE9iZ0Q5dVZrNDJRU1NOVWNhRGpsOVlIeDVidlpEYlJ6OWZNREJHamlvNmNsR2FsNFBQNEl0bUl5UlNyMG5NbUJUUW5fckh1WDRYU3A0dUl0dzMtOHoza3B3bThhelBobV9hWEpuU29oRkFFNUZIZ1dfOExhR2VYdGd6Z3YtcG1KQnVXRU42VzgwY3RTZUE1STFiU29sRy1GMHZxclNad2k5NGF4RlZZWnExZ2JoMA?oc=5",
-    "publisher": "PBS",
+    "title": "The Buffett indicator is flashing a massive warning - Axios",
+    "original_title": "The Buffett indicator is flashing a massive warning - Axios",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5TQWo5NW5uOFFnRXowVGF3TmxlRGIyZnN5NFc0Tl90SjZoc2JLbV9iVXpGcHloMGVUQVlQNVptMEhmeDNnWXgxSkQ5VUtwZzh5RlY3VWRYZ0p5alJHcmRRdENydG1jUHg4TXdFbm9nYzc?oc=5",
+    "publisher": "Axios",
     "summary": [
       "AI 요약 생성 중 오류 발생.",
       "잠시 후 다시 시도해주세요.",
@@ -72,12 +72,12 @@
     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQ0FWS2VBa1owdUhqMDJmTjc3YlhMTHdTbU9Dd0VLX0lLSjRHMGlOZkEyMGsxZnUxcmpiQmJIdVcxdm01ZFJsR3pPVmpROEt5R3M2bElFTDU5WDRpamMzT21Xam8tWHFXVEZnTjljNjVqY195RWhLbnEzeHB3VmRPREk0WE42Z0xQQlpfOA?oc=5",
     "publisher": "Morningstar",
     "summary": [
-      "미국 주식 시장의 변동성 증가 원인 분석",
-      "최근 시장 불안정성에 대한 모닝스타의 진단",
-      "투자자들이 주목해야 할 시장 변동 요인"
+      "AI 요약 생성 중 오류 발생.",
+      "잠시 후 다시 시도해주세요.",
+      "원문을 확인하세요."
     ],
-    "sentiment": "NEUTRAL",
-    "sentiment_score": 0.5,
+    "sentiment": "Neutral",
+    "sentiment_score": 0,
     "type": "해외"
   }
 ]
