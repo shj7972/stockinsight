@@ -1,28 +1,28 @@
 [
   {
-    "title": "코스피 5% 급락…‘산타랠리 기대감’ 찬물 - 서울신문",
-    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1fZ1U5VFh5ZGVTR25lWjg1Qi1panpKUVB0NlZpVGpXeTNLdTQyb01NSi1aeXFlaXoxUVkxWDNsV1FlS1dGaTBtbkR1MDZMbVNDRzktZmlFLTFvRmpJaE00RHhIMWRiOU5DT2xvRlhtU0ZpVFByTXVSNmhn?oc=5",
-    "publisher": "서울신문",
+    "title": "코스피 5% 급락 마감…삼성전자 6%↓ 하이닉스 6.2%↓ - 한겨레",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE41MkFDYmFBaHF4TUdycnFSWHQ0ZEpEam0wVk9sNEFCYkJZd0lZRVR3N1ItSUFPSWZLaEdpTnhvclhhZTE2Rk5qQnVYSkxDSG50UVE3STJHYjZBb1ZWS3I2c2R6eUtDd1k?oc=5",
+    "publisher": "한겨레",
     "summary": [
-      "코스피 지수가 5% 급락을 기록했습니다.",
-      "산타랠리에 대한 기대감이 크게 꺾였습니다.",
-      "증시 침체로 투자 심리가 위축되었습니다."
+      "코스피가 5% 급락하며 장을 마감했습니다.",
+      "삼성전자 주가가 6% 하락했습니다.",
+      "SK하이닉스 주가도 6.2% 급락했습니다."
     ],
     "sentiment": "NEGATIVE",
     "sentiment_score": 0.1,
     "type": "국내"
   },
   {
-    "title": "증안펀드 덩치 키울까…산은, 금융회사에 ‘추가 출자 여력’ 문의 - 한겨레",
-    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE55bWx2c182WHA2YXVDd3BCemZpVnpIekNVLW9tN1AxekRWemFxckR3WVNfTlhNLXVPb056SzUxVmdjeHMxUzcyZG9DQnZVYklwVzJ1MzZhUE5fTVRnZk9TeGc0N0hvcVk?oc=5",
-    "publisher": "한겨레",
+    "title": "코스피 5% 급락…‘산타랠리 기대감’ 찬물 - 서울신문",
+    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1fZ1U5VFh5ZGVTR25lWjg1Qi1panpKUVB0NlZpVGpXeTNLdTQyb01NSi1aeXFlaXoxUVkxWDNsV1FlS1dGaTBtbkR1MDZMbVNDRzktZmlFLTFvRmpJaE00RHhIMWRiOU5DT2xvRlhtU0ZpVFByTXVSNmhn?oc=5",
+    "publisher": "서울신문",
     "summary": [
-      "증안펀드 규모 확대 가능성 제기",
-      "산업은행, 금융사에 추가 출자 여력 문의",
-      "시장 안정화 조치 선제적 검토 중"
+      "코스피 지수가 5% 급락했습니다.",
+      "산타랠리 기대감에 찬물을 끼얹었습니다.",
+      "증시 침체 우려가 커지고 있습니다."
     ],
-    "sentiment": "NEUTRAL",
-    "sentiment_score": 0.5,
+    "sentiment": "NEGATIVE",
+    "sentiment_score": -0.9,
     "type": "국내"
   },
   {
@@ -35,7 +35,7 @@
       "경제 리스크에 대한 공동 대응을 논의했습니다."
     ],
     "sentiment": "NEGATIVE",
-    "sentiment_score": -0.7,
+    "sentiment_score": 0.2,
     "type": "국내"
   },
   {
@@ -46,24 +46,10 @@
     "summary": [
       "워런 버핏 지표가 거대한 경고를 보내고 있음",
       "현재 주식 시장의 고평가 위험을 시사함",
-      "경제 및 시장에 대한 경계감 확산 중"
+      "경제 및 시장에 대한 신중한 접근 필요"
     ],
     "sentiment": "NEGATIVE",
-    "sentiment_score": -0.7,
-    "type": "해외"
-  },
-  {
-    "title": "World’s economy faces threat of AI-driven market crash and fallout from Middle East war, OECD warns - The Guardian",
-    "original_title": "World’s economy faces threat of AI-driven market crash and fallout from Middle East war, OECD warns - The Guardian",
-    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSEhVRVhaYy12YjNwakljZGRDNVNGNXE5ekxRRGNrRGh4TkZvUHc0Nk05X2ROZXFTUllRcEIwY3VWLWtvTk1vVjZ6UUloanVQc1lfenRYOTBSUzZVeE9SMDJva0pVa3VMS0NSQU5qaXhrTFluU1VlX1hHYUNHZHU5Z3dsTDNfS01zTmYwMVRKeFBfczN3TklFUEdIOA?oc=5",
-    "publisher": "The Guardian",
-    "summary": [
-      "OECD, AI로 인한 시장 붕괴 위험 경고",
-      "중동 전쟁의 여파가 세계 경제를 위협",
-      "글로벌 경제의 복합적 리스크 증가"
-    ],
-    "sentiment": "NEGATIVE",
-    "sentiment_score": -0.8,
+    "sentiment_score": 0.2,
     "type": "해외"
   },
   {
@@ -74,10 +60,24 @@
     "summary": [
       "미국 주식 시장의 변동성 확대 원인 분석",
       "최근 시장 불안정성에 대한 투자자들의 우려",
-      "모닝스타가 진단한 증시 변동성 배경"
+      "모닝스타가 진단한 증시 변동성 요인들"
     ],
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.5,
+    "type": "해외"
+  },
+  {
+    "title": "World’s economy faces threat of AI-driven market crash and fallout from Middle East war, OECD warns - The Guardian",
+    "original_title": "World’s economy faces threat of AI-driven market crash and fallout from Middle East war, OECD warns - The Guardian",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSEhVRVhaYy12YjNwakljZGRDNVNGNXE5ekxRRGNrRGh4TkZvUHc0Nk05X2ROZXFTUllRcEIwY3VWLWtvTk1vVjZ6UUloanVQc1lfenRYOTBSUzZVeE9SMDJva0pVa3VMS0NSQU5qaXhrTFluU1VlX1hHYUNHZHU5Z3dsTDNfS01zTmYwMVRKeFBfczN3TklFUEdIOA?oc=5",
+    "publisher": "The Guardian",
+    "summary": [
+      "OECD, AI 기반 시장 붕괴 위험 경고",
+      "중동 전쟁 여파로 세계 경제 위협 증대",
+      "글로벌 경제의 복합적 리스크 경계 필요"
+    ],
+    "sentiment": "NEGATIVE",
+    "sentiment_score": -0.85,
     "type": "해외"
   }
 ]
