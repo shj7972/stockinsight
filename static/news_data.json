@@ -6,10 +6,10 @@
     "summary": [
       "코스피 지수가 5% 급락했습니다.",
       "산타랠리 기대감에 찬물을 끼얹었습니다.",
-      "증시에 대한 투자 심리가 크게 위축되었습니다."
+      "국내 증시가 큰 폭의 조정을 받았습니다."
     ],
     "sentiment": "NEGATIVE",
-    "sentiment_score": 0.1,
+    "sentiment_score": -0.9,
     "type": "국내"
   },
   {
@@ -17,9 +17,9 @@
     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE84aDU2WkpscEZOeF81Wm9VZWJnYlEybVhlZUVWNmtUSEZhUGVEeUpmOUdVT3ZVLWNVa1BMLWtCQkFrWFlvWmlLYjYwSWZkeXdwSWJPWHk1bnBKY2xFLUdCVnp5UVJuUFk?oc=5",
     "publisher": "한겨레",
     "summary": [
-      "반도체 산업의 낙수효과가 사라지고 있습니다.",
-      "삼성전자와 SK하이닉스만 급여가 증가했습니다.",
-      "간접 일자리 창출 효과가 1.5명에 불과합니다."
+      "반도체 산업의 낙수효과가 사라진 것으로 나타났습니다.",
+      "삼성전자와 SK하이닉스 등 대기업의 급여만 증가했습니다.",
+      "창출되는 간접 일자리가 1.5명에 불과한 상황입니다."
     ],
     "sentiment": "NEGATIVE",
     "sentiment_score": 0.2,
@@ -30,13 +30,27 @@
     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9nVlRUM2JxUzQ4c1VlWjJFdlhhOTdEMmtielowTU44UHAzWXZzOG9femliRjNEd3Ixek9DeEUtZkdYNFBtUXVxa21acl9wTnlBSmRiSHg2WjZpbmVWWFE?oc=5",
     "publisher": "경향신문",
     "summary": [
-      "한·중·일 재무장관 회의 개최",
-      "중동 전쟁으로 인한 경제 하방 압력 우려",
-      "3국 장관의 경제 리스크 공동 대응 공감"
+      "AI 요약 생성 중 오류 발생.",
+      "잠시 후 다시 시도해주세요.",
+      "원문을 확인하세요."
+    ],
+    "sentiment": "Neutral",
+    "sentiment_score": 0,
+    "type": "국내"
+  },
+  {
+    "title": "Statistically, President Donald Trump's Tariffs Are Failing the U.S. Economy and Stock Market - The Motley Fool",
+    "original_title": "Statistically, President Donald Trump's Tariffs Are Failing the U.S. Economy and Stock Market - The Motley Fool",
+    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNU3hRaXhuNDZwSVF5U0ExUVZ3MkgwaUI0OUczd1BwVmJaRl82WXdfUlByY2RQcjZjTF9XcEcxejFaamxpSHEwZmF3RHFpUEVjQlBjX3VfbHZycy1VUUY2LUdZLXl2NlhSRjNQMWMtWERaVTJCaHEzNGp3M2lPOHA5bEhNRnJWdHBLd255SWFMS2xpZUdSZHUxaHlmaTNoSm5GOTIxM3phVzdnNkJiY2VJM0ZjZGRIcDdZWU4tbEZ6bVI1MV9EQXN0Z2lMTQ?oc=5",
+    "publisher": "The Motley Fool",
+    "summary": [
+      "도널드 트럼프의 관세 정책이 실패하고 있음",
+      "미국 경제와 증시에 부정적 영향을 미치고 있음",
+      "통계적으로 관세의 부작용이 드러나고 있음"
     ],
     "sentiment": "NEGATIVE",
-    "sentiment_score": -0.7,
-    "type": "국내"
+    "sentiment_score": -0.85,
+    "type": "해외"
   },
   {
     "title": "Why Has the US Stock Market Gotten so Volatile? - Morningstar",
@@ -44,9 +58,9 @@
     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQ0FWS2VBa1owdUhqMDJmTjc3YlhMTHdTbU9Dd0VLX0lLSjRHMGlOZkEyMGsxZnUxcmpiQmJIdVcxdm01ZFJsR3pPVmpROEt5R3M2bElFTDU5WDRpamMzT21Xam8tWHFXVEZnTjljNjVqY195RWhLbnEzeHB3VmRPREk0WE42Z0xQQlpfOA?oc=5",
     "publisher": "Morningstar",
     "summary": [
-      "미국 주식 시장의 변동성 증가 원인 분석",
-      "최근 시장 불안정성에 대한 투자자들의 관심 집중",
-      "모닝스타가 전하는 증시 변동성 배경 설명"
+      "미국 주식 시장의 변동성이 급증했습니다.",
+      "변동성 증가의 원인을 분석하고 있습니다.",
+      "투자자들의 주의와 시장 점검이 필요합니다."
     ],
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.5,
@@ -58,26 +72,12 @@
     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5TQWo5NW5uOFFnRXowVGF3TmxlRGIyZnN5NFc0Tl90SjZoc2JLbV9iVXpGcHloMGVUQVlQNVptMEhmeDNnWXgxSkQ5VUtwZzh5RlY3VWRYZ0p5alJHcmRRdENydG1jUHg4TXdFbm9nYzc?oc=5",
     "publisher": "Axios",
     "summary": [
-      "워런 버핏 지표가 거대한 경고를 보내고 있음",
-      "현재 주식 시장의 고평가 위험을 시사함",
-      "경제 및 시장에 대한 경계감이 고조됨"
+      "버핏 지수가 강력한 경고 신호를 보내고 있습니다.",
+      "현재 시장의 고평가 위험성이 대두되고 있습니다.",
+      "경제 및 증시 하락 가능성에 주목해야 합니다."
     ],
     "sentiment": "NEGATIVE",
     "sentiment_score": -0.8,
-    "type": "해외"
-  },
-  {
-    "title": "Bitcoin falls sharply while U.S. stocks swing in the wake of Nvidia's moves - PBS",
-    "original_title": "Bitcoin falls sharply while U.S. stocks swing in the wake of Nvidia's moves - PBS",
-    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSnRfUS1PSVBEWW94U3BQNk0zNF84UnZnMHhVRlF2TEtLQ3dOaWhETG01Smh2MlRkR244NzNvQXlGWXR4Y1VwTVJSeWJIVWhMMVI5bDFUMVYycTFKa2VCalU0dllHSG1OZFZsWVJyQ0NzYlMwV1E4OGs0N0txVEhrR1ptS1RkalVaZDJBNHVhZHRuVUNVQU9qZFZiR0lwU1RzWlBKbXVlSjhEWVkzSk440gG0AUFVX3lxTE9iZ0Q5dVZrNDJRU1NOVWNhRGpsOVlIeDVidlpEYlJ6OWZNREJHamlvNmNsR2FsNFBQNEl0bUl5UlNyMG5NbUJUUW5fckh1WDRYU3A0dUl0dzMtOHoza3B3bThhelBobV9hWEpuU29oRkFFNUZIZ1dfOExhR2VYdGd6Z3YtcG1KQnVXRU42VzgwY3RTZUE1STFiU29sRy1GMHZxclNad2k5NGF4RlZZWnExZ2JoMA?oc=5",
-    "publisher": "PBS",
-    "summary": [
-      "엔비디아 움직임 여파로 비트코인 급락",
-      "미국 증시는 큰 변동성을 보이며 혼조세",
-      "시장은 거대 기술주의 영향에 민감 반응"
-    ],
-    "sentiment": "NEGATIVE",
-    "sentiment_score": -0.6,
     "type": "해외"
   }
 ]
