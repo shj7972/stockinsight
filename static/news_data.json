@@ -4,25 +4,25 @@
     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1fZ1U5VFh5ZGVTR25lWjg1Qi1panpKUVB0NlZpVGpXeTNLdTQyb01NSi1aeXFlaXoxUVkxWDNsV1FlS1dGaTBtbkR1MDZMbVNDRzktZmlFLTFvRmpJaE00RHhIMWRiOU5DT2xvRlhtU0ZpVFByTXVSNmhn?oc=5",
     "publisher": "서울신문",
     "summary": [
-      "코스피 지수가 5% 급락했습니다.",
-      "산타랠리 기대감에 찬물을 끼얹었습니다.",
-      "국내 증시가 큰 폭의 조정을 받았습니다."
+      "코스피가 5% 급락하는 큰 하락세를 기록했습니다.",
+      "연말 '산타랠리 기대감'에 찬물을 끼얹었습니다.",
+      "국내 증시 투자 심리가 크게 위축되었습니다."
     ],
     "sentiment": "NEGATIVE",
-    "sentiment_score": -0.9,
+    "sentiment_score": 0.1,
     "type": "국내"
   },
   {
-    "title": "사라진 ‘반도체 낙수효과’, 삼전·닉스 급여만 늘었다…‘간접 일자리’ 1.5명뿐 - 한겨레",
-    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE84aDU2WkpscEZOeF81Wm9VZWJnYlEybVhlZUVWNmtUSEZhUGVEeUpmOUdVT3ZVLWNVa1BMLWtCQkFrWFlvWmlLYjYwSWZkeXdwSWJPWHk1bnBKY2xFLUdCVnp5UVJuUFk?oc=5",
+    "title": "증안펀드 덩치 키울까…산은, 금융회사에 ‘추가 출자 여력’ 문의 - 한겨레",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE55bWx2c182WHA2YXVDd3BCemZpVnpIekNVLW9tN1AxekRWemFxckR3WVNfTlhNLXVPb056SzUxVmdjeHMxUzcyZG9DQnZVYklwVzJ1MzZhUE5fTVRnZk9TeGc0N0hvcVk?oc=5",
     "publisher": "한겨레",
     "summary": [
-      "반도체 산업의 낙수효과가 사라진 것으로 나타났습니다.",
-      "삼성전자와 SK하이닉스 등 대기업의 급여만 증가했습니다.",
-      "창출되는 간접 일자리가 1.5명에 불과한 상황입니다."
+      "산업은행, 증안펀드 추가 출자 여력 금융사에 문의",
+      "증권시장 안정 펀드의 규모 확대 가능성 대두",
+      "금융당국의 선제적인 시장 안정화 조치 준비 중"
     ],
-    "sentiment": "NEGATIVE",
-    "sentiment_score": 0.2,
+    "sentiment": "NEUTRAL",
+    "sentiment_score": 0.5,
     "type": "국내"
   },
   {
@@ -30,27 +30,13 @@
     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9nVlRUM2JxUzQ4c1VlWjJFdlhhOTdEMmtielowTU44UHAzWXZzOG9femliRjNEd3Ixek9DeEUtZkdYNFBtUXVxa21acl9wTnlBSmRiSHg2WjZpbmVWWFE?oc=5",
     "publisher": "경향신문",
     "summary": [
-      "AI 요약 생성 중 오류 발생.",
-      "잠시 후 다시 시도해주세요.",
-      "원문을 확인하세요."
-    ],
-    "sentiment": "Neutral",
-    "sentiment_score": 0,
-    "type": "국내"
-  },
-  {
-    "title": "Statistically, President Donald Trump's Tariffs Are Failing the U.S. Economy and Stock Market - The Motley Fool",
-    "original_title": "Statistically, President Donald Trump's Tariffs Are Failing the U.S. Economy and Stock Market - The Motley Fool",
-    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNU3hRaXhuNDZwSVF5U0ExUVZ3MkgwaUI0OUczd1BwVmJaRl82WXdfUlByY2RQcjZjTF9XcEcxejFaamxpSHEwZmF3RHFpUEVjQlBjX3VfbHZycy1VUUY2LUdZLXl2NlhSRjNQMWMtWERaVTJCaHEzNGp3M2lPOHA5bEhNRnJWdHBLd255SWFMS2xpZUdSZHUxaHlmaTNoSm5GOTIxM3phVzdnNkJiY2VJM0ZjZGRIcDdZWU4tbEZ6bVI1MV9EQXN0Z2lMTQ?oc=5",
-    "publisher": "The Motley Fool",
-    "summary": [
-      "도널드 트럼프의 관세 정책이 실패하고 있음",
-      "미국 경제와 증시에 부정적 영향을 미치고 있음",
-      "통계적으로 관세의 부작용이 드러나고 있음"
+      "한중일 재무장관이 한목소리로 경제 우려 표명",
+      "중동 전쟁으로 인한 경제 하방 압력 리스크 지적",
+      "3국 간 경제 협력과 공동 대응 필요성 강조"
     ],
     "sentiment": "NEGATIVE",
-    "sentiment_score": -0.85,
-    "type": "해외"
+    "sentiment_score": 0.2,
+    "type": "국내"
   },
   {
     "title": "Why Has the US Stock Market Gotten so Volatile? - Morningstar",
@@ -58,12 +44,26 @@
     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQ0FWS2VBa1owdUhqMDJmTjc3YlhMTHdTbU9Dd0VLX0lLSjRHMGlOZkEyMGsxZnUxcmpiQmJIdVcxdm01ZFJsR3pPVmpROEt5R3M2bElFTDU5WDRpamMzT21Xam8tWHFXVEZnTjljNjVqY195RWhLbnEzeHB3VmRPREk0WE42Z0xQQlpfOA?oc=5",
     "publisher": "Morningstar",
     "summary": [
-      "미국 주식 시장의 변동성이 급증했습니다.",
-      "변동성 증가의 원인을 분석하고 있습니다.",
-      "투자자들의 주의와 시장 점검이 필요합니다."
+      "미국 주식 시장의 변동성 확대 원인 분석",
+      "최근 시장 불안정성에 대한 투자자들의 우려",
+      "모닝스타가 진단한 미국 증시 현황과 배경"
     ],
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.5,
+    "type": "해외"
+  },
+  {
+    "title": "Statistically, President Donald Trump's Tariffs Are Failing the U.S. Economy and Stock Market - The Motley Fool",
+    "original_title": "Statistically, President Donald Trump's Tariffs Are Failing the U.S. Economy and Stock Market - The Motley Fool",
+    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNU3hRaXhuNDZwSVF5U0ExUVZ3MkgwaUI0OUczd1BwVmJaRl82WXdfUlByY2RQcjZjTF9XcEcxejFaamxpSHEwZmF3RHFpUEVjQlBjX3VfbHZycy1VUUY2LUdZLXl2NlhSRjNQMWMtWERaVTJCaHEzNGp3M2lPOHA5bEhNRnJWdHBLd255SWFMS2xpZUdSZHUxaHlmaTNoSm5GOTIxM3phVzdnNkJiY2VJM0ZjZGRIcDdZWU4tbEZ6bVI1MV9EQXN0Z2lMTQ?oc=5",
+    "publisher": "The Motley Fool",
+    "summary": [
+      "트럼프 대통령의 관세가 경제에 악영향을 미침",
+      "통계적으로 미국 경제와 주식시장에 실패를 초래",
+      "모틀풀이 분석한 관세 정책의 부정적 결과"
+    ],
+    "sentiment": "NEGATIVE",
+    "sentiment_score": -0.85,
     "type": "해외"
   },
   {
@@ -72,12 +72,12 @@
     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5TQWo5NW5uOFFnRXowVGF3TmxlRGIyZnN5NFc0Tl90SjZoc2JLbV9iVXpGcHloMGVUQVlQNVptMEhmeDNnWXgxSkQ5VUtwZzh5RlY3VWRYZ0p5alJHcmRRdENydG1jUHg4TXdFbm9nYzc?oc=5",
     "publisher": "Axios",
     "summary": [
-      "버핏 지수가 강력한 경고 신호를 보내고 있습니다.",
-      "현재 시장의 고평가 위험성이 대두되고 있습니다.",
-      "경제 및 증시 하락 가능성에 주목해야 합니다."
+      "워런 버핏 지표가 거대한 경고를 보내고 있음",
+      "현재 시장 상황이 과열되었음을 시사함",
+      "향후 경제 및 증시 하락 가능성 제기"
     ],
     "sentiment": "NEGATIVE",
-    "sentiment_score": -0.8,
+    "sentiment_score": -0.7,
     "type": "해외"
   }
 ]
