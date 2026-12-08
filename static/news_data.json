@@ -4,66 +4,52 @@
     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1fZ1U5VFh5ZGVTR25lWjg1Qi1panpKUVB0NlZpVGpXeTNLdTQyb01NSi1aeXFlaXoxUVkxWDNsV1FlS1dGaTBtbkR1MDZMbVNDRzktZmlFLTFvRmpJaE00RHhIMWRiOU5DT2xvRlhtU0ZpVFByTXVSNmhn?oc=5",
     "publisher": "서울신문",
     "summary": [
-      "코스피 지수가 5% 급락을 기록했습니다.",
-      "산타랠리에 대한 기대감이 크게 꺾였습니다.",
-      "증시 침체로 투자 심리가 위축되었습니다."
+      "코스피 지수가 5% 급락했습니다.",
+      "산타랠리 기대감에 찬물을 끼얹었습니다.",
+      "국내 증시가 큰 폭의 하락세를 보였습니다."
     ],
     "sentiment": "NEGATIVE",
-    "sentiment_score": 0.1,
+    "sentiment_score": -0.9,
     "type": "국내"
   },
   {
-    "title": "증안펀드 덩치 키울까…산은, 금융회사에 ‘추가 출자 여력’ 문의 - 한겨레",
-    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE55bWx2c182WHA2YXVDd3BCemZpVnpIekNVLW9tN1AxekRWemFxckR3WVNfTlhNLXVPb056SzUxVmdjeHMxUzcyZG9DQnZVYklwVzJ1MzZhUE5fTVRnZk9TeGc0N0hvcVk?oc=5",
+    "title": "“2028년까지 한국 경상 흑자, GDP 대비 20% 넘을 것” - 한겨레",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE53NGp5eWNUZGxCWGR3aElFUnZMZDFrazRiYmNSSmp0YXZCS05fT251MGl3b2prdTA3VVZMM2llNnhPTS1rUFU0QU1uRGNVdWc1LVU2SWNjZEl3elBzVGgySkV2Sm5jSFU?oc=5",
     "publisher": "한겨레",
     "summary": [
-      "산업은행, 금융사에 증안펀드 추가 출자 여력 문의",
-      "증권시장 안정 펀드(증안펀드) 규모 확대 추진",
-      "시장 변동성 대응을 위한 선제적 조치 검토"
+      "2028년까지 한국 경상 흑자 지속 전망",
+      "경상 흑자 규모 GDP 대비 20% 상회할 것",
+      "한겨레 보도를 통한 경제 전망 분석 내용"
     ],
-    "sentiment": "NEUTRAL",
-    "sentiment_score": 0.5,
+    "sentiment": "POSITIVE",
+    "sentiment_score": 0.8,
     "type": "국내"
   },
   {
-    "title": "Korea·China·Japan finance ministers speak with one voice on “downward economic pressure risks stemming from the Middle East war” - 경향신문",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9nVlRUM2JxUzQ4c1VlWjJFdlhhOTdEMmtielowTU44UHAzWXZzOG9femliRjNEd3Ixek9DeEUtZkdYNFBtUXVxa21acl9wTnlBSmRiSHg2WjZpbmVWWFE?oc=5",
-    "publisher": "경향신문",
+    "title": "블록체인은 멀쩡한데 8.4조 털렸다… 바이낸스 해킹 5대 궁금증 - 서울신문",
+    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5KcnQzRzdxbm1lSWNGOVlIRVAxb3h1RkdsMVk5TWxYMU15aGloSnBXZVZJeDAwOGJqQmNLY2tqNTVfSVlJUG1MUGVZdC1ZSG5XbG9ZLUtRUmZ2Ui1wdjZCOC1iamVMTmhDVThyUVVWRmdQQklCdFVHQkJB?oc=5",
+    "publisher": "서울신문",
     "summary": [
-      "한중일 재무장관이 한목소리를 냈습니다.",
-      "중동 전쟁으로 인한 경제 하방 압력을 우려했습니다.",
-      "경제 리스크에 대한 공동 대응을 논의했습니다."
+      "블록체인은 안전하나 바이낸스에서 8.4조 원 피해 발생",
+      "해킹 사건과 관련된 5가지 주요 궁금증 집중 조명",
+      "보안 취약점과 가상자산 거래소 신뢰도 문제 제기"
     ],
     "sentiment": "NEGATIVE",
-    "sentiment_score": 0.2,
+    "sentiment_score": -0.8,
     "type": "국내"
   },
   {
-    "title": "2027 economic and market outlook - Fidelity Investments",
-    "original_title": "2027 economic and market outlook - Fidelity Investments",
-    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNazk1SWlkR0kxVUJrdThCMmhUVi12eXJ4ZS1haHNtbmdMelRQN3RwQkd4RlRlaVhxOEhjcUtYMVdMZU5KeEFiMFlPVVVCaUtJdVlXS2N2NGVMSEFxSml5djNGbnlXQVMwVnBZV3lDMmRuZDcyVUxRQ1F2VkVHZGFGX18xNDI3clQ2N011ZjlaOEs?oc=5",
-    "publisher": "Fidelity Investments",
+    "title": "Foreign investors return to India but its economy faces fresh challenges - BBC",
+    "original_title": "Foreign investors return to India but its economy faces fresh challenges - BBC",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9SR1FIckk2T1V1Z3RsYktMdlhOblRMcThzMW5GUXF2ZGVNZUZZY1Z5ZTdid3BDdWVkcjVoQjh3UDA3d3RCeEQ2QXpBQ1lCaVViYV9xQXVaM3ROT2s?oc=5",
+    "publisher": "BBC",
     "summary": [
-      "피델리티의 2027년 경제 전망 발표",
-      "향후 시장 동향 및 투자 전략 제시",
-      "중장기 글로벌 경제 성장 분석"
+      "외국인 투자자들이 인도 시장으로 다시 유입됨",
+      "그러나 인도 경제는 새로운 도전 과제에 직면함",
+      "향후 경제 성장과 관련해 불확실성이 존재함"
     ],
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.5,
-    "type": "해외"
-  },
-  {
-    "title": "Stock Market Investors Get Bad News As President Trump's Economy Hits a $2 Trillion Milestone - The Motley Fool",
-    "original_title": "Stock Market Investors Get Bad News As President Trump's Economy Hits a $2 Trillion Milestone - The Motley Fool",
-    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVkdDZ21wb2VmOXNLcWpOdnNqN2JkVnFiemdNNDFlNmpLb0pRaEM0eHlHb1UyUTRJUHdGR0I1eHZWSHNRUkFwSmoxdUpaeVg0eFU0YjNQb3dZcFZrLVhPTGxTRFNYbnF6TGFwX240TV9NM0QzMktKTnZGNHJnTkxCb2MwYkl1MGkzbDRBVlpfdUJkQXhNbUhDMjVneGs1OXc?oc=5",
-    "publisher": "The Motley Fool",
-    "summary": [
-      "트럼프 경제가 2조 달러 이벤트를 달성함",
-      "주식시장 투자자들에게 나쁜 소식이 전해짐",
-      "모틀리 풀이 관련 경제 상황을 보도함"
-    ],
-    "sentiment": "NEGATIVE",
-    "sentiment_score": 0.2,
     "type": "해외"
   },
   {
@@ -72,12 +58,26 @@
     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5TQWo5NW5uOFFnRXowVGF3TmxlRGIyZnN5NFc0Tl90SjZoc2JLbV9iVXpGcHloMGVUQVlQNVptMEhmeDNnWXgxSkQ5VUtwZzh5RlY3VWRYZ0p5alJHcmRRdENydG1jUHg4TXdFbm9nYzc?oc=5",
     "publisher": "Axios",
     "summary": [
-      "버핏 지수가 강력한 경고 신호를 보내고 있습니다.",
-      "현재 주식 시장의 고평가 위험이 대두되었습니다.",
-      "향후 시장 조정 가능성에 대한 우려가 커집니다."
+      "워런 버핏 지표가 거대한 경고를 보내고 있음",
+      "현재 시장 밸류에이션이 과도하게 높음을 시사",
+      "향후 경제 및 증시 하락 가능성 주시 필요"
     ],
     "sentiment": "NEGATIVE",
     "sentiment_score": -0.8,
+    "type": "해외"
+  },
+  {
+    "title": "2027 economic and market outlook - Fidelity Investments",
+    "original_title": "2027 economic and market outlook - Fidelity Investments",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNazk1SWlkR0kxVUJrdThCMmhUVi12eXJ4ZS1haHNtbmdMelRQN3RwQkd4RlRlaVhxOEhjcUtYMVdMZU5KeEFiMFlPVVVCaUtJdVlXS2N2NGVMSEFxSml5djNGbnlXQVMwVnBZV3lDMmRuZDcyVUxRQ1F2VkVHZGFGX18xNDI3clQ2N011ZjlaOEs?oc=5",
+    "publisher": "Fidelity Investments",
+    "summary": [
+      "피델리티의 2027년 경제 전망 발표",
+      "향후 글로벌 시장 동향 분석 포함",
+      "장기 투자 전략에 대한 통찰 제공"
+    ],
+    "sentiment": "NEUTRAL",
+    "sentiment_score": 0.5,
     "type": "해외"
   }
 ]
