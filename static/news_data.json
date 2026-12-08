@@ -1,42 +1,70 @@
 [
   {
+    "title": "코스피 5% 급락 마감…삼성전자 6%↓ 하이닉스 6.2%↓ - 한겨레",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE41MkFDYmFBaHF4TUdycnFSWHQ0ZEpEam0wVk9sNEFCYkJZd0lZRVR3N1ItSUFPSWZLaEdpTnhvclhhZTE2Rk5qQnVYSkxDSG50UVE3STJHYjZBb1ZWS3I2c2R6eUtDd1k?oc=5",
+    "publisher": "한겨레",
+    "summary": [
+      "코스피가 5% 급락하며 장을 마감했습니다.",
+      "삼성전자가 6% 하락하며 큰 폭으로 떨어졌습니다.",
+      "하이닉스도 6.2% 급락세를 기록했습니다."
+    ],
+    "sentiment": "NEGATIVE",
+    "sentiment_score": 0.1,
+    "type": "국내"
+  },
+  {
     "title": "코스피 5% 급락…‘산타랠리 기대감’ 찬물 - 서울신문",
     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1fZ1U5VFh5ZGVTR25lWjg1Qi1panpKUVB0NlZpVGpXeTNLdTQyb01NSi1aeXFlaXoxUVkxWDNsV1FlS1dGaTBtbkR1MDZMbVNDRzktZmlFLTFvRmpJaE00RHhIMWRiOU5DT2xvRlhtU0ZpVFByTXVSNmhn?oc=5",
     "publisher": "서울신문",
     "summary": [
       "코스피 지수가 5% 급락했습니다.",
       "산타랠리 기대감에 찬물을 끼얹었습니다.",
-      "국내 증시가 큰 폭의 하락세를 보였습니다."
+      "증시 침체 우려가 커지고 있습니다."
     ],
     "sentiment": "NEGATIVE",
     "sentiment_score": -0.9,
     "type": "국내"
   },
   {
-    "title": "“2028년까지 한국 경상 흑자, GDP 대비 20% 넘을 것” - 한겨레",
-    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE53NGp5eWNUZGxCWGR3aElFUnZMZDFrazRiYmNSSmp0YXZCS05fT251MGl3b2prdTA3VVZMM2llNnhPTS1rUFU0QU1uRGNVdWc1LVU2SWNjZEl3elBzVGgySkV2Sm5jSFU?oc=5",
-    "publisher": "한겨레",
+    "title": "Will North Korea Issue Green Bonds?... “Actively Promoting Green Finance for Green Economic Development” - NK경제",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9YTFpNV0RhWmFKOXVaY1BOUFRDOXJDSGpsVFZFWk42LUhVd1BVN1lNa25YT2RqZEJsajFqNEltSzZiTEJFRmVPendzNEZDWWd2NGtudmJxR0tuN3hfZkZUdk5UOTIxZldmcWfSAW5BVV95cUxOUFJTaTdZZ2dBV0FsOXktc29rRi1qNkdKMDVZUUVSQVRkN09Od2hmZDY5TG5LR0poUHBqaXJSM3Q2TUwydXFTY1ZCUUs4LVVvMWZkRlhYTGEwNDliNFVRcWVRbXZMa0lNaG54cVZfdw?oc=5",
+    "publisher": "NK경제",
     "summary": [
-      "2028년까지 한국 경상 흑자 지속 전망",
-      "경상 흑자 규모 GDP 대비 20% 상회할 것",
-      "한겨레 보도를 통한 경제 전망 분석 내용"
+      "북한의 그린본드 발행 가능성 제기",
+      "친환경 경제 발전을 위한 녹색금융 추진",
+      "북한의 새로운 경제 정책 변화 주목"
     ],
     "sentiment": "POSITIVE",
-    "sentiment_score": 0.8,
+    "sentiment_score": 0.6,
     "type": "국내"
   },
   {
-    "title": "블록체인은 멀쩡한데 8.4조 털렸다… 바이낸스 해킹 5대 궁금증 - 서울신문",
-    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5KcnQzRzdxbm1lSWNGOVlIRVAxb3h1RkdsMVk5TWxYMU15aGloSnBXZVZJeDAwOGJqQmNLY2tqNTVfSVlJUG1MUGVZdC1ZSG5XbG9ZLUtRUmZ2Ui1wdjZCOC1iamVMTmhDVThyUVVWRmdQQklCdFVHQkJB?oc=5",
-    "publisher": "서울신문",
+    "title": "The Stock Market is Not the Economy, but it Does Fit in With the Economy - Center for Economic and Policy Research",
+    "original_title": "The Stock Market is Not the Economy, but it Does Fit in With the Economy - Center for Economic and Policy Research",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNFpGNnRYRWc0MnZtQm9DVk5RTnJncDQtZzduTU5GUENVM0ZkMlZLaEthb1pGa1c5M0FOeVFmRlcyaE1JMTlBdFVXbmJmUHk5bGtmanNoNXhHdlpISFVLd05MRzl2QkFLOTUycFNzTUUxWV9KeE1YT2RYSWZEWkttZUh0Mngxa2QwZWgzRnpfMHBMblhTUGZGUGF2TXZrY0dIdS1XXw?oc=5",
+    "publisher": "Center for Economic and Policy Research",
     "summary": [
-      "블록체인은 안전하나 바이낸스에서 8.4조 원 피해 발생",
-      "해킹 사건과 관련된 5가지 주요 궁금증 집중 조명",
-      "보안 취약점과 가상자산 거래소 신뢰도 문제 제기"
+      "주식시장과 실물경제는 별개이나 밀접합니다",
+      "증시는 경제 상황을 반영하는 거울입니다",
+      "경제정책 연구소의 시장 분석 기사입니다"
     ],
-    "sentiment": "NEGATIVE",
-    "sentiment_score": -0.8,
-    "type": "국내"
+    "sentiment": "NEUTRAL",
+    "sentiment_score": 0.5,
+    "type": "해외"
+  },
+  {
+    "title": "What to Expect from the US Fed’s Last Meeting of 2026 - Morningstar",
+    "original_title": "What to Expect from the US Fed’s Last Meeting of 2026 - Morningstar",
+    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNcXN3Q21MczJLWGRTSE83X25zTnJKTVRCS0dsYXhOVTJFTjE0amlFR05UUTVzYjZLWV9henVEUVRQSldwNGdIMFI1SWtSanJTcGhGN1pvcWFMSjVKOVo1MG1na0NiV1kxYzc2cDVuLURJaWdkcWViN1hXa29qSlkyZXZ3YlVkNVZqa1E?oc=5",
+    "publisher": "Morningstar",
+    "summary": [
+      "2026년 마지막 미국 연방준비제도 회의 전망 분석",
+      "금리 결정 및 향후 통화정책 방향성에 주목",
+      "향후 경제 및 금융 시장에 미칠 영향 평가"
+    ],
+    "sentiment": "NEUTRAL",
+    "sentiment_score": 0.5,
+    "type": "해외"
   },
   {
     "title": "Foreign investors return to India but its economy faces fresh challenges - BBC",
@@ -44,37 +72,9 @@
     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9SR1FIckk2T1V1Z3RsYktMdlhOblRMcThzMW5GUXF2ZGVNZUZZY1Z5ZTdid3BDdWVkcjVoQjh3UDA3d3RCeEQ2QXpBQ1lCaVViYV9xQXVaM3ROT2s?oc=5",
     "publisher": "BBC",
     "summary": [
-      "외국인 투자자들이 인도 시장으로 다시 유입됨",
-      "그러나 인도 경제는 새로운 도전 과제에 직면함",
-      "향후 경제 성장과 관련해 불확실성이 존재함"
-    ],
-    "sentiment": "NEUTRAL",
-    "sentiment_score": 0.5,
-    "type": "해외"
-  },
-  {
-    "title": "The Buffett indicator is flashing a massive warning - Axios",
-    "original_title": "The Buffett indicator is flashing a massive warning - Axios",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5TQWo5NW5uOFFnRXowVGF3TmxlRGIyZnN5NFc0Tl90SjZoc2JLbV9iVXpGcHloMGVUQVlQNVptMEhmeDNnWXgxSkQ5VUtwZzh5RlY3VWRYZ0p5alJHcmRRdENydG1jUHg4TXdFbm9nYzc?oc=5",
-    "publisher": "Axios",
-    "summary": [
-      "워런 버핏 지표가 거대한 경고를 보내고 있음",
-      "현재 시장 밸류에이션이 과도하게 높음을 시사",
-      "향후 경제 및 증시 하락 가능성 주시 필요"
-    ],
-    "sentiment": "NEGATIVE",
-    "sentiment_score": -0.8,
-    "type": "해외"
-  },
-  {
-    "title": "2027 economic and market outlook - Fidelity Investments",
-    "original_title": "2027 economic and market outlook - Fidelity Investments",
-    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNazk1SWlkR0kxVUJrdThCMmhUVi12eXJ4ZS1haHNtbmdMelRQN3RwQkd4RlRlaVhxOEhjcUtYMVdMZU5KeEFiMFlPVVVCaUtJdVlXS2N2NGVMSEFxSml5djNGbnlXQVMwVnBZV3lDMmRuZDcyVUxRQ1F2VkVHZGFGX18xNDI3clQ2N011ZjlaOEs?oc=5",
-    "publisher": "Fidelity Investments",
-    "summary": [
-      "피델리티의 2027년 경제 전망 발표",
-      "향후 글로벌 시장 동향 분석 포함",
-      "장기 투자 전략에 대한 통찰 제공"
+      "외국인 투자자들이 인도 시장으로 다시 유입되고 있음",
+      "인도 경제는 여전히 새로운 도전 과제에 직면해 있음",
+      "자금 유입과 거시경제적 역풍이 공존하는 상황임"
     ],
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.5,
