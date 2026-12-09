@@ -1,28 +1,15 @@
 [
   {
-    "title": "코스피 5% 급락 마감…삼성전자 6%↓ 하이닉스 6.2%↓ - 한겨레",
-    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE41MkFDYmFBaHF4TUdycnFSWHQ0ZEpEam0wVk9sNEFCYkJZd0lZRVR3N1ItSUFPSWZLaEdpTnhvclhhZTE2Rk5qQnVYSkxDSG50UVE3STJHYjZBb1ZWS3I2c2R6eUtDd1k?oc=5",
+    "title": "반도체 급락, IT 거품 붕괴와 유사…“코스피 4200 열려 있어” - 한겨레",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBIbHBZbTRWN0VscXRQcTFNWVBTSldZRVhrdnBQcENNbDFBR2pNdnRkVzFmT05udFhzREp4ZDNjWWJaU0RVdjh6Vm1SbmRuWW9sSGNGeUNYcDFKc0JpbmF6ZWxKUlZPOG8?oc=5",
     "publisher": "한겨레",
     "summary": [
-      "코스피가 5% 급락하며 장을 마감했습니다.",
-      "삼성전자가 6% 하락하며 큰 폭으로 떨어졌습니다.",
-      "하이닉스도 6.2% 급락세를 기록했습니다."
+      "반도체 주가 급락은 과거 IT 거품 붕괴와 유사",
+      "시장 일각에서는 코스피 4200 가능성도 제기됨",
+      "반도체 시장 변동성과 향후 전망에 대한 분석"
     ],
     "sentiment": "NEGATIVE",
-    "sentiment_score": 0.1,
-    "type": "국내"
-  },
-  {
-    "title": "코스피 5% 급락…‘산타랠리 기대감’ 찬물 - 서울신문",
-    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1fZ1U5VFh5ZGVTR25lWjg1Qi1panpKUVB0NlZpVGpXeTNLdTQyb01NSi1aeXFlaXoxUVkxWDNsV1FlS1dGaTBtbkR1MDZMbVNDRzktZmlFLTFvRmpJaE00RHhIMWRiOU5DT2xvRlhtU0ZpVFByTXVSNmhn?oc=5",
-    "publisher": "서울신문",
-    "summary": [
-      "코스피 지수가 5% 급락했습니다.",
-      "산타랠리 기대감에 찬물을 끼얹었습니다.",
-      "증시 침체 우려가 커지고 있습니다."
-    ],
-    "sentiment": "NEGATIVE",
-    "sentiment_score": -0.9,
+    "sentiment_score": -0.6,
     "type": "국내"
   },
   {
@@ -30,12 +17,25 @@
     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9YTFpNV0RhWmFKOXVaY1BOUFRDOXJDSGpsVFZFWk42LUhVd1BVN1lNa25YT2RqZEJsajFqNEltSzZiTEJFRmVPendzNEZDWWd2NGtudmJxR0tuN3hfZkZUdk5UOTIxZldmcWfSAW5BVV95cUxOUFJTaTdZZ2dBV0FsOXktc29rRi1qNkdKMDVZUUVSQVRkN09Od2hmZDY5TG5LR0poUHBqaXJSM3Q2TUwydXFTY1ZCUUs4LVVvMWZkRlhYTGEwNDliNFVRcWVRbXZMa0lNaG54cVZfdw?oc=5",
     "publisher": "NK경제",
     "summary": [
-      "북한의 그린본드 발행 가능성 제기",
-      "친환경 경제 발전을 위한 녹색금융 추진",
-      "북한의 새로운 경제 정책 변화 주목"
+      "북한의 녹색채권 발행 가능성에 대한 관심 집중",
+      "녹색경제 발전을 위한 녹색금융 적극 추진 중",
+      "북한 경제 및 환경 관련 새로운 금융 동향 보도"
     ],
-    "sentiment": "POSITIVE",
-    "sentiment_score": 0.6,
+    "sentiment": "NEUTRAL",
+    "sentiment_score": 0.5,
+    "type": "국내"
+  },
+  {
+    "title": "한은 “10월 소비자물가 상승률 3% 내외 높은 수준 예상” - 서울신문",
+    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5xVDJwdm0wbUpobEpjaVNxUlNNaVBwM0VHMXRQQ0k2Y1l3WHVpWVNNU21CYkRpWVFUYTFudGlRdjY0TnFxMElxXy1OMnp3dVdGNjVUSk1TbkVYRFktUmhpNWw1N2JXWHdKWVJTOTMwd204MDZTSXBiY3hR?oc=5",
+    "publisher": "서울신문",
+    "summary": [
+      "한은, 10월 소비자물가 상승률 발표",
+      "상승률 3% 내외 높은 수준 기록 예상",
+      "물가 안정세가 여전히 더딘 상황임"
+    ],
+    "sentiment": "NEGATIVE",
+    "sentiment_score": -0.6,
     "type": "국내"
   },
   {
@@ -44,12 +44,26 @@
     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNFpGNnRYRWc0MnZtQm9DVk5RTnJncDQtZzduTU5GUENVM0ZkMlZLaEthb1pGa1c5M0FOeVFmRlcyaE1JMTlBdFVXbmJmUHk5bGtmanNoNXhHdlpISFVLd05MRzl2QkFLOTUycFNzTUUxWV9KeE1YT2RYSWZEWkttZUh0Mngxa2QwZWgzRnpfMHBMblhTUGZGUGF2TXZrY0dIdS1XXw?oc=5",
     "publisher": "Center for Economic and Policy Research",
     "summary": [
-      "주식시장과 실물경제는 별개이나 밀접합니다",
-      "증시는 경제 상황을 반영하는 거울입니다",
-      "경제정책 연구소의 시장 분석 기사입니다"
+      "주식시장과 실물경제는 별개이나 밀접하게 연관됨",
+      "경제 성장과 주식시장 간의 상호작용 분석",
+      "CEPR의 경제 및 시장 관계에 대한 통찰 제공"
     ],
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.5,
+    "type": "해외"
+  },
+  {
+    "title": "The Buffett indicator is flashing a massive warning - Axios",
+    "original_title": "The Buffett indicator is flashing a massive warning - Axios",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5TQWo5NW5uOFFnRXowVGF3TmxlRGIyZnN5NFc0Tl90SjZoc2JLbV9iVXpGcHloMGVUQVlQNVptMEhmeDNnWXgxSkQ5VUtwZzh5RlY3VWRYZ0p5alJHcmRRdENydG1jUHg4TXdFbm9nYzc?oc=5",
+    "publisher": "Axios",
+    "summary": [
+      "워런 버핏 지표가 거대한 경고를 보내고 있음",
+      "현재 시장 상황에 대한 투자자들의 주의 요구",
+      "경제 및 주식 시장의 고평가 우려 심화"
+    ],
+    "sentiment": "NEGATIVE",
+    "sentiment_score": 0.2,
     "type": "해외"
   },
   {
@@ -58,23 +72,9 @@
     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNcXN3Q21MczJLWGRTSE83X25zTnJKTVRCS0dsYXhOVTJFTjE0amlFR05UUTVzYjZLWV9henVEUVRQSldwNGdIMFI1SWtSanJTcGhGN1pvcWFMSjVKOVo1MG1na0NiV1kxYzc2cDVuLURJaWdkcWViN1hXa29qSlkyZXZ3YlVkNVZqa1E?oc=5",
     "publisher": "Morningstar",
     "summary": [
-      "2026년 마지막 미국 연방준비제도 회의 전망 분석",
-      "금리 결정 및 향후 통화정책 방향성에 주목",
-      "향후 경제 및 금융 시장에 미칠 영향 평가"
-    ],
-    "sentiment": "NEUTRAL",
-    "sentiment_score": 0.5,
-    "type": "해외"
-  },
-  {
-    "title": "Foreign investors return to India but its economy faces fresh challenges - BBC",
-    "original_title": "Foreign investors return to India but its economy faces fresh challenges - BBC",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9SR1FIckk2T1V1Z3RsYktMdlhOblRMcThzMW5GUXF2ZGVNZUZZY1Z5ZTdid3BDdWVkcjVoQjh3UDA3d3RCeEQ2QXpBQ1lCaVViYV9xQXVaM3ROT2s?oc=5",
-    "publisher": "BBC",
-    "summary": [
-      "외국인 투자자들이 인도 시장으로 다시 유입되고 있음",
-      "인도 경제는 여전히 새로운 도전 과제에 직면해 있음",
-      "자금 유입과 거시경제적 역풍이 공존하는 상황임"
+      "2026년 마지막 미 연방준비제도 회의 개최",
+      "시장 전문가들의 금리 결정 전망 분석",
+      "향후 통화정책 방향에 대한 투자자 관심"
     ],
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.5,
