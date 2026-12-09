@@ -4,52 +4,66 @@
     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBIbHBZbTRWN0VscXRQcTFNWVBTSldZRVhrdnBQcENNbDFBR2pNdnRkVzFmT05udFhzREp4ZDNjWWJaU0RVdjh6Vm1SbmRuWW9sSGNGeUNYcDFKc0JpbmF6ZWxKUlZPOG8?oc=5",
     "publisher": "한겨레",
     "summary": [
-      "반도체 주가 급락은 과거 IT 거품 붕괴와 유사",
-      "시장 일각에서는 코스피 4200 가능성도 제기됨",
-      "반도체 시장 변동성과 향후 전망에 대한 분석"
+      "반도체 급락이 IT 거품 붕괴와 유사하다는 분석 제기",
+      "코스피 지수가 4200까지 상승할 가능성 열려 있음",
+      "한겨레 보도를 통해 반도체 시장 변동성 주목"
     ],
-    "sentiment": "NEGATIVE",
-    "sentiment_score": -0.6,
+    "sentiment": "POSITIVE",
+    "sentiment_score": 0.7,
     "type": "국내"
   },
   {
-    "title": "Will North Korea Issue Green Bonds?... “Actively Promoting Green Finance for Green Economic Development” - NK경제",
-    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9YTFpNV0RhWmFKOXVaY1BOUFRDOXJDSGpsVFZFWk42LUhVd1BVN1lNa25YT2RqZEJsajFqNEltSzZiTEJFRmVPendzNEZDWWd2NGtudmJxR0tuN3hfZkZUdk5UOTIxZldmcWfSAW5BVV95cUxOUFJTaTdZZ2dBV0FsOXktc29rRi1qNkdKMDVZUUVSQVRkN09Od2hmZDY5TG5LR0poUHBqaXJSM3Q2TUwydXFTY1ZCUUs4LVVvMWZkRlhYTGEwNDliNFVRcWVRbXZMa0lNaG54cVZfdw?oc=5",
-    "publisher": "NK경제",
-    "summary": [
-      "북한의 녹색채권 발행 가능성에 대한 관심 집중",
-      "녹색경제 발전을 위한 녹색금융 적극 추진 중",
-      "북한 경제 및 환경 관련 새로운 금융 동향 보도"
-    ],
-    "sentiment": "NEUTRAL",
-    "sentiment_score": 0.5,
-    "type": "국내"
-  },
-  {
-    "title": "한은 “10월 소비자물가 상승률 3% 내외 높은 수준 예상” - 서울신문",
-    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5xVDJwdm0wbUpobEpjaVNxUlNNaVBwM0VHMXRQQ0k2Y1l3WHVpWVNNU21CYkRpWVFUYTFudGlRdjY0TnFxMElxXy1OMnp3dVdGNjVUSk1TbkVYRFktUmhpNWw1N2JXWHdKWVJTOTMwd204MDZTSXBiY3hR?oc=5",
+    "title": "[속보] 한국은행 기준금리 3.00% 결정…‘백투백’ 인상 현실화 - 서울신문",
+    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5OV0tOQVFlMFQxRm8yUVZLekFVc0lMbThiMHgyNTl0UFNBV1B5RVoybXR5dHVMQUk4ejE0TkVzSXFBMjRkSkU3ZHFTM0I3WVdEQ0VTVVZiV1R6QXo1UDN5MUtiNkZDSXZjdTh1YWNRUDRJcXVOQnBrYlZR?oc=5",
     "publisher": "서울신문",
     "summary": [
-      "한은, 10월 소비자물가 상승률 발표",
-      "상승률 3% 내외 높은 수준 기록 예상",
-      "물가 안정세가 여전히 더딘 상황임"
+      "한국은행 기준금리 3.00%로 결정",
+      "연속 금리 인상인 백투백 인상 현실화",
+      "통화 긴축 기조 지속에 따른 시장 영향 주목"
     ],
     "sentiment": "NEGATIVE",
     "sentiment_score": -0.6,
     "type": "국내"
   },
   {
-    "title": "The Stock Market is Not the Economy, but it Does Fit in With the Economy - Center for Economic and Policy Research",
-    "original_title": "The Stock Market is Not the Economy, but it Does Fit in With the Economy - Center for Economic and Policy Research",
-    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNFpGNnRYRWc0MnZtQm9DVk5RTnJncDQtZzduTU5GUENVM0ZkMlZLaEthb1pGa1c5M0FOeVFmRlcyaE1JMTlBdFVXbmJmUHk5bGtmanNoNXhHdlpISFVLd05MRzl2QkFLOTUycFNzTUUxWV9KeE1YT2RYSWZEWkttZUh0Mngxa2QwZWgzRnpfMHBMblhTUGZGUGF2TXZrY0dIdS1XXw?oc=5",
-    "publisher": "Center for Economic and Policy Research",
+    "title": "“2028년까지 한국 경상 흑자, GDP 대비 20% 넘을 것” - 한겨레",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE53NGp5eWNUZGxCWGR3aElFUnZMZDFrazRiYmNSSmp0YXZCS05fT251MGl3b2prdTA3VVZMM2llNnhPTS1rUFU0QU1uRGNVdWc1LVU2SWNjZEl3elBzVGgySkV2Sm5jSFU?oc=5",
+    "publisher": "한겨레",
     "summary": [
-      "주식시장과 실물경제는 별개이나 밀접하게 연관됨",
-      "경제 성장과 주식시장 간의 상호작용 분석",
-      "CEPR의 경제 및 시장 관계에 대한 통찰 제공"
+      "2028년까지 한국 경상수지 흑자 지속 전망",
+      "경상수지 흑자 규모 GDP 대비 20% 상회 예상",
+      "한겨레 보도를 통해 경제적 긍정 신호 전달"
+    ],
+    "sentiment": "POSITIVE",
+    "sentiment_score": 0.85,
+    "type": "국내"
+  },
+  {
+    "title": "S&P 500 finishes about flat after Fed raises rates, flags more hikes - Reuters",
+    "original_title": "S&P 500 finishes about flat after Fed raises rates, flags more hikes - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSTRFRWFSYVBlV1VoQndJRlUyZ3dQc1o0SzdXNWN2VDZpeUZzR3BTd3otODN3MkVzMV9pNk16b1RrSlJhQi1WdWxza29RRngzWUQ4SHlzMWxkcWhxc1E2NktETjQ0RTVqM1d4VUF1eDVmYVU5NFlnR2dZalEyQ0k5RWh5eDFjcWJ0eTVWaEZBNVQtdW1rSlpnWWxUNGc?oc=5",
+    "publisher": "Reuters",
+    "summary": [
+      "연방준비제도, 기준금리 인상 단행",
+      "추가 금리 인상 가능성 시사",
+      "S&P 500 지수 보합세로 마감"
     ],
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.5,
+    "type": "해외"
+  },
+  {
+    "title": "Bank stocks are flashing a warning about consumers and the economy that the rest of the market hasn’t caught on to yet - MarketWatch",
+    "original_title": "Bank stocks are flashing a warning about consumers and the economy that the rest of the market hasn’t caught on to yet - MarketWatch",
+    "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNN3JiOGp6ZFN0djVCajNTSHhIQ2g0dVRmdFlHeEdzTE5VT2ZndUtsNXF2alVQSGNnSnlrWk1jSnJjRjNCYnB1Y0ppbmpwYWFVdk54dlZtQXRnc0FyVThmRmEtbno5ZnRROTZEaFptNnhKUC1VS2VKNGJpRDJ3WnZ1MVFqdjdkUmRLZjYzdWV1ZmUtV0dfQkljUUM1bWpOSTVyZ1RRalhVTWJBekVTV1BxOVB5QzZlTjVLTXg5Uk4yMDZfMU5fU1FLOGJULXNjRXgtcjR4X3JNWmRBRUVjNTVXZ2FuQmZXSWdPaDVz?oc=5",
+    "publisher": "MarketWatch",
+    "summary": [
+      "은행주가 소비자 및 경제에 대한 경고 신호를 보내고 있습니다.",
+      "일반 시장은 아직 이러한 은행주의 경고를 눈치채지 못했습니다.",
+      "금융 시장의 흐름과 실제 경제 상황 간 괴리가 존재합니다."
+    ],
+    "sentiment": "NEGATIVE",
+    "sentiment_score": 0.2,
     "type": "해외"
   },
   {
@@ -58,26 +72,12 @@
     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5TQWo5NW5uOFFnRXowVGF3TmxlRGIyZnN5NFc0Tl90SjZoc2JLbV9iVXpGcHloMGVUQVlQNVptMEhmeDNnWXgxSkQ5VUtwZzh5RlY3VWRYZ0p5alJHcmRRdENydG1jUHg4TXdFbm9nYzc?oc=5",
     "publisher": "Axios",
     "summary": [
-      "워런 버핏 지표가 거대한 경고를 보내고 있음",
-      "현재 시장 상황에 대한 투자자들의 주의 요구",
-      "경제 및 주식 시장의 고평가 우려 심화"
+      "워런 버핏 지표가 거대한 경고 신호를 보내고 있습니다.",
+      "현재 시장 밸류에이션이 과도하게 높음을 시사합니다.",
+      "향후 경제 및 증시 하락 위험에 대한 우려가 커집니다."
     ],
     "sentiment": "NEGATIVE",
-    "sentiment_score": 0.2,
-    "type": "해외"
-  },
-  {
-    "title": "What to Expect from the US Fed’s Last Meeting of 2026 - Morningstar",
-    "original_title": "What to Expect from the US Fed’s Last Meeting of 2026 - Morningstar",
-    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNcXN3Q21MczJLWGRTSE83X25zTnJKTVRCS0dsYXhOVTJFTjE0amlFR05UUTVzYjZLWV9henVEUVRQSldwNGdIMFI1SWtSanJTcGhGN1pvcWFMSjVKOVo1MG1na0NiV1kxYzc2cDVuLURJaWdkcWViN1hXa29qSlkyZXZ3YlVkNVZqa1E?oc=5",
-    "publisher": "Morningstar",
-    "summary": [
-      "2026년 마지막 미 연방준비제도 회의 개최",
-      "시장 전문가들의 금리 결정 전망 분석",
-      "향후 통화정책 방향에 대한 투자자 관심"
-    ],
-    "sentiment": "NEUTRAL",
-    "sentiment_score": 0.5,
+    "sentiment_score": -0.8,
     "type": "해외"
   }
 ]
