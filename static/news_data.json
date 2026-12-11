@@ -4,12 +4,12 @@
     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE41MkFDYmFBaHF4TUdycnFSWHQ0ZEpEam0wVk9sNEFCYkJZd0lZRVR3N1ItSUFPSWZLaEdpTnhvclhhZTE2Rk5qQnVYSkxDSG50UVE3STJHYjZBb1ZWS3I2c2R6eUtDd1k?oc=5",
     "publisher": "한겨레",
     "summary": [
-      "코스피가 5% 급락하며 장을 마감했습니다.",
-      "삼성전자는 6% 하락세를 기록했습니다.",
-      "하이닉스도 6.2% 급락하여 충격을 더했습니다."
+      "AI 요약 생성 중 오류 발생.",
+      "잠시 후 다시 시도해주세요.",
+      "원문을 확인하세요."
     ],
-    "sentiment": "NEGATIVE",
-    "sentiment_score": 0.1,
+    "sentiment": "Neutral",
+    "sentiment_score": 0,
     "type": "국내"
   },
   {
@@ -17,12 +17,12 @@
     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9YTFpNV0RhWmFKOXVaY1BOUFRDOXJDSGpsVFZFWk42LUhVd1BVN1lNa25YT2RqZEJsajFqNEltSzZiTEJFRmVPendzNEZDWWd2NGtudmJxR0tuN3hfZkZUdk5UOTIxZldmcWfSAW5BVV95cUxOUFJTaTdZZ2dBV0FsOXktc29rRi1qNkdKMDVZUUVSQVRkN09Od2hmZDY5TG5LR0poUHBqaXJSM3Q2TUwydXFTY1ZCUUs4LVVvMWZkRlhYTGEwNDliNFVRcWVRbXZMa0lNaG54cVZfdw?oc=5",
     "publisher": "NK경제",
     "summary": [
-      "AI 요약 생성 중 오류 발생.",
-      "잠시 후 다시 시도해주세요.",
-      "원문을 확인하세요."
+      "북한의 그린본드 발행 가능성 대두",
+      "녹색경제 발전을 위한 녹색금융 추진",
+      "북한 경제 매체의 관련 동향 보도"
     ],
-    "sentiment": "Neutral",
-    "sentiment_score": 0,
+    "sentiment": "NEUTRAL",
+    "sentiment_score": 0.5,
     "type": "국내"
   },
   {
@@ -30,12 +30,12 @@
     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5xVDJwdm0wbUpobEpjaVNxUlNNaVBwM0VHMXRQQ0k2Y1l3WHVpWVNNU21CYkRpWVFUYTFudGlRdjY0TnFxMElxXy1OMnp3dVdGNjVUSk1TbkVYRFktUmhpNWw1N2JXWHdKWVJTOTMwd204MDZTSXBiY3hR?oc=5",
     "publisher": "서울신문",
     "summary": [
-      "AI 요약 생성 중 오류 발생.",
-      "잠시 후 다시 시도해주세요.",
-      "원문을 확인하세요."
+      "한국은행은 10월 소비자물가 상승률 발표",
+      "상승률이 3% 내외의 높은 수준을 기록할 것으로 예상",
+      "물가 안정을 위한 지속적인 모니터링 필요성 시사"
     ],
-    "sentiment": "Neutral",
-    "sentiment_score": 0,
+    "sentiment": "NEGATIVE",
+    "sentiment_score": -0.6,
     "type": "국내"
   },
   {
@@ -45,39 +45,39 @@
     "publisher": "Morningstar",
     "summary": [
       "2027년 미국 주식시장 전망 발표",
-      "인공지능(AI)이 시장의 성패를 가를 핵심 요인",
-      "모닝스타가 분석한 향후 증시 전망 보고서"
+      "인공지능(AI)이 시장 성패의 핵심 요인",
+      "모닝스타가 분석한 AI와 증시의 미래"
     ],
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.5,
     "type": "해외"
   },
   {
-    "title": "S&P 500 finishes near flat after Fed raises rates, flags more hikes - Reuters",
-    "original_title": "S&P 500 finishes near flat after Fed raises rates, flags more hikes - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSTRFRWFSYVBlV1VoQndJRlUyZ3dQc1o0SzdXNWN2VDZpeUZzR3BTd3otODN3MkVzMV9pNk16b1RrSlJhQi1WdWxza29RRngzWUQ4SHlzMWxkcWhxc1E2NktETjQ0RTVqM1d4VUF1eDVmYVU5NFlnR2dZalEyQ0k5RWh5eDFjcWJ0eTVWaEZBNVQtdW1rSlpnWWxUNGc?oc=5",
-    "publisher": "Reuters",
+    "title": "Citi wealth strategist reveals why the stock market sell-offs aren't a reason for investors to panic - Business Insider",
+    "original_title": "Citi wealth strategist reveals why the stock market sell-offs aren't a reason for investors to panic - Business Insider",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVHdYNUZKZkF4aU50X0lGVnJUTUR3dWxxVDJwQkx6MUQ4VjROUV9wZGJHajJwaG11Z3hScDNIUnFzVEQ3QXVmaHI1SmNSX1pHN2c5TFpWT0JUQXBRVTFDbUlnZTN3ZFBRRnNqN2E1QnNBQ2ctVDZ5SFlqejZUVHc4cmlnd0V0MThDdTB4dVA3by0tLTFlWldmRl9Bcw?oc=5",
+    "publisher": "Business Insider",
     "summary": [
-      "연방준비제도, 기준금리 추가 인상 단행",
-      "향후 추가적인 금리 인상 가능성 시사",
-      "S&P 500 지수 보합세로 마감"
+      "씨티웰스 전략가, 주가 하락 패닉 불필요 조언",
+      "최근 주식시장 매도세에도 투자자 안심 촉구",
+      "시장 조정을 기회로 보는 전문가 시각 조명"
     ],
-    "sentiment": "NEUTRAL",
-    "sentiment_score": 0.5,
+    "sentiment": "POSITIVE",
+    "sentiment_score": 0.7,
     "type": "해외"
   },
   {
-    "title": "Bank stocks are flashing a warning about consumers and the economy that the rest of the market hasn’t caught on to yet - MarketWatch",
-    "original_title": "Bank stocks are flashing a warning about consumers and the economy that the rest of the market hasn’t caught on to yet - MarketWatch",
-    "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNN3JiOGp6ZFN0djVCajNTSHhIQ2g0dVRmdFlHeEdzTE5VT2ZndUtsNXF2alVQSGNnSnlrWk1jSnJjRjNCYnB1Y0ppbmpwYWFVdk54dlZtQXRnc0FyVThmRmEtbno5ZnRROTZEaFptNnhKUC1VS2VKNGJpRDJ3WnZ1MVFqdjdkUmRLZjYzdWV1ZmUtV0dfQkljUUM1bWpOSTVyZ1RRalhVTWJBekVTV1BxOVB5QzZlTjVLTXg5Uk4yMDZfMU5fU1FLOGJULXNjRXgtcjR4X3JNWmRBRUVjNTVXZ2FuQmZXSWdPaDVz?oc=5",
-    "publisher": "MarketWatch",
+    "title": "Stock Market Swings Won't Sink The Economy In 2027 — Here's Why - Forbes",
+    "original_title": "Stock Market Swings Won't Sink The Economy In 2027 — Here's Why - Forbes",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdjhTS1RLZUZESXp6azY1T0FDRXM3MVJ5ZWhVMVVlYkxNRERQazZ6R3JCR2szZEo2MHZzaS14UDJwYTBaRGhpUFBjakx0RUx0dnJTaTR4cDl4VTJXN1NHYVp6RFFySkpwMFgwbllBSVNGRVdJWmt4OEJ1T3YyMzVkenRlcU9iZmZta2pSMDA4TmFXT0pLOFU1Vlo2c2FpZDhuTm5pZC1KU0VtOVNDVzh2OUxkank?oc=5",
+    "publisher": "Forbes",
     "summary": [
-      "은행주가 소비자 및 경제에 대한 경고 신호를 보냄",
-      "시장의 나머지 부분은 아직 이 위험을 눈치채지 못함",
-      "금융주 흐름을 통해 향후 경제 침체 가능성 시사"
+      "2027년 주식시장 변동성 확대 전망",
+      "시장 변동이 경제 침체로 이어지지 않음",
+      "경제 성장을 뒷받침하는 핵심 요인 존재"
     ],
-    "sentiment": "NEGATIVE",
-    "sentiment_score": -0.7,
+    "sentiment": "POSITIVE",
+    "sentiment_score": 0.75,
     "type": "해외"
   }
 ]
