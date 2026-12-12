@@ -1,15 +1,28 @@
 [
   {
-    "title": "반도체 급락, IT 거품 붕괴와 유사…“코스피 4200 열려 있어” - 한겨레",
-    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBIbHBZbTRWN0VscXRQcTFNWVBTSldZRVhrdnBQcENNbDFBR2pNdnRkVzFmT05udFhzREp4ZDNjWWJaU0RVdjh6Vm1SbmRuWW9sSGNGeUNYcDFKc0JpbmF6ZWxKUlZPOG8?oc=5",
+    "title": "국민소득 대부분 기업·정부 몫…가계소득은 찔끔 증가 - 한겨레",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE01QUMzZHpBa0pUclJITGFrMVYyRDZaNVd5cUUzX3BjbVpCMU85eVlwdGQ3YmxYNDh6ZGZOVFpxSHJubTUweU1oaWJFZE9VaFhuODBhTGxDQTExVFVCdzZ4cnhBN0FvZkk?oc=5",
     "publisher": "한겨레",
     "summary": [
-      "반도체 주가 급락은 과거 IT 거품 붕괴와 유사함",
-      "시장 우려 속에서도 코스피 4200 전망은 열려 있음",
-      "반도체 시장 변동성에 대한 투자자 주의 필요"
+      "국민소득 증가분이 기업과 정부에 집중됨",
+      "가계의 실질 소득 증가는 매우 미미한 수준임",
+      "소득 분배 불균형 심화에 대한 우려 제기"
     ],
-    "sentiment": "NEUTRAL",
-    "sentiment_score": 0.5,
+    "sentiment": "NEGATIVE",
+    "sentiment_score": 0.2,
+    "type": "국내"
+  },
+  {
+    "title": "Korea·China·Japan finance ministers speak with one voice on “downward economic pressure risks stemming from the Middle East war” - 경향신문",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9nVlRUM2JxUzQ4c1VlWjJFdlhhOTdEMmtielowTU44UHAzWXZzOG9femliRjNEd3Ixek9DeEUtZkdYNFBtUXVxa21acl9wTnlBSmRiSHg2WjZpbmVWWFE?oc=5",
+    "publisher": "경향신문",
+    "summary": [
+      "한중일 재무장관이 한목소리를 냈습니다.",
+      "중동 전쟁으로 인한 경제 하방 압력을 우려했습니다.",
+      "경제 리스크 대응을 위해 긴밀히 협력하기로 했습니다."
+    ],
+    "sentiment": "NEGATIVE",
+    "sentiment_score": -0.7,
     "type": "국내"
   },
   {
@@ -17,25 +30,12 @@
     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9YTFpNV0RhWmFKOXVaY1BOUFRDOXJDSGpsVFZFWk42LUhVd1BVN1lNa25YT2RqZEJsajFqNEltSzZiTEJFRmVPendzNEZDWWd2NGtudmJxR0tuN3hfZkZUdk5UOTIxZldmcWfSAW5BVV95cUxOUFJTaTdZZ2dBV0FsOXktc29rRi1qNkdKMDVZUUVSQVRkN09Od2hmZDY5TG5LR0poUHBqaXJSM3Q2TUwydXFTY1ZCUUs4LVVvMWZkRlhYTGEwNDliNFVRcWVRbXZMa0lNaG54cVZfdw?oc=5",
     "publisher": "NK경제",
     "summary": [
-      "북한의 녹색채권 발행 가능성 대두",
-      "녹색 경제 발전을 위한 금융 추진",
-      "북한 매체의 친환경 경제 강조"
+      "북한이 녹색채권 발행을 검토할지 관심이 집중됨",
+      "녹색 경제 발전을 위해 녹색 금융을 적극 추진 중",
+      "북한 매체가 친환경 경제 성장 방향을 강조함"
     ],
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.5,
-    "type": "국내"
-  },
-  {
-    "title": "한은 “10월 소비자물가 상승률 3% 내외 높은 수준 예상” - 서울신문",
-    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5xVDJwdm0wbUpobEpjaVNxUlNNaVBwM0VHMXRQQ0k2Y1l3WHVpWVNNU21CYkRpWVFUYTFudGlRdjY0TnFxMElxXy1OMnp3dVdGNjVUSk1TbkVYRFktUmhpNWw1N2JXWHdKWVJTOTMwd204MDZTSXBiY3hR?oc=5",
-    "publisher": "서울신문",
-    "summary": [
-      "한은, 10월 소비자물가 상승률 발표",
-      "상승률 3% 내외의 높은 수준 예상",
-      "물가 안정세가 더디게 진행될 전망"
-    ],
-    "sentiment": "NEGATIVE",
-    "sentiment_score": -0.6,
     "type": "국내"
   },
   {
@@ -44,9 +44,9 @@
     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVHdYNUZKZkF4aU50X0lGVnJUTUR3dWxxVDJwQkx6MUQ4VjROUV9wZGJHajJwaG11Z3hScDNIUnFzVEQ3QXVmaHI1SmNSX1pHN2c5TFpWT0JUQXBRVTFDbUlnZTN3ZFBRRnNqN2E1QnNBQ2ctVDZ5SFlqejZUVHc4cmlnd0V0MThDdTB4dVA3by0tLTFlWldmRl9Bcw?oc=5",
     "publisher": "Business Insider",
     "summary": [
-      "씨티웰스 전략가, 주가 하락 패닉 불필요 조언",
-      "최근 주식시장 매도세에도 투자자 안심 강조",
-      "시장 조정을 기회로 보는 시각 제시"
+      "씨티 전략가, 최근 주식 매도세에 패닉하지 말라고 조언",
+      "시장의 조정 국면이 투자자에게 큰 위협이 아님을 강조",
+      "현재의 증시 하락은 일시적 현상으로 분석됨"
     ],
     "sentiment": "POSITIVE",
     "sentiment_score": 0.75,
@@ -59,25 +59,25 @@
     "publisher": "Morningstar",
     "summary": [
       "2027년 미국 주식시장 전망 발표",
-      "인공지능(AI)이 시장의 성패를 가를 핵심 요인",
-      "모닝사터의 심층 분석 리포트 공개"
+      "인공지능(AI)이 시장의 성패를 좌우할 해",
+      "모닝스타가 제시한 AI 중심의 시장 분석"
     ],
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.5,
     "type": "해외"
   },
   {
-    "title": "Stock Market Swings Won't Sink The Economy In 2027 — Here's Why - Forbes",
-    "original_title": "Stock Market Swings Won't Sink The Economy In 2027 — Here's Why - Forbes",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdjhTS1RLZUZESXp6azY1T0FDRXM3MVJ5ZWhVMVVlYkxNRERQazZ6R3JCR2szZEo2MHZzaS14UDJwYTBaRGhpUFBjakx0RUx0dnJTaTR4cDl4VTJXN1NHYVp6RFFySkpwMFgwbllBSVNGRVdJWmt4OEJ1T3YyMzVkenRlcU9iZmZta2pSMDA4TmFXT0pLOFU1Vlo2c2FpZDhuTm5pZC1KU0VtOVNDVzh2OUxkank?oc=5",
-    "publisher": "Forbes",
+    "title": "The Economy Could Grow More Than 2% Next Year—If the Stock Market Cooperates - Barron's",
+    "original_title": "The Economy Could Grow More Than 2% Next Year—If the Stock Market Cooperates - Barron's",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1WVHVnM09pUWZkVEZOczNnV05DSERtZEUwS3Blb1F0Ul84Zk1XMlFuZHlSVHFNM1VYQjRCTEM0LW9fWUkzRkc1THF6LXRUTmtUYWpVeU1rVk5RQXVJc3R3ZnJFXzNvdXlQRm9OeGlqQQ?oc=5",
+    "publisher": "Barron's",
     "summary": [
-      "2027년 주식시장 변동성 확대 전망",
-      "시장 변동이 실물 경제 침체로 이어지진 않음",
-      "경제 방어력이 견고하여 안정성 유지 예상"
+      "내년 경제 성장률 2% 상회 가능성 제기",
+      "주식 시장의 협조가 필수적인 전제조건임",
+      "바론스가 보도한 경제 전망 관련 뉴스"
     ],
-    "sentiment": "POSITIVE",
-    "sentiment_score": 0.75,
+    "sentiment": "NEUTRAL",
+    "sentiment_score": 0.5,
     "type": "해외"
   }
 ]
