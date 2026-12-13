@@ -4,9 +4,9 @@
     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBIbHBZbTRWN0VscXRQcTFNWVBTSldZRVhrdnBQcENNbDFBR2pNdnRkVzFmT05udFhzREp4ZDNjWWJaU0RVdjh6Vm1SbmRuWW9sSGNGeUNYcDFKc0JpbmF6ZWxKUlZPOG8?oc=5",
     "publisher": "한겨레",
     "summary": [
-      "반도체 급락이 IT 거품 붕괴와 유사하다는 분석",
-      "코스피 지수가 4200까지 열려 있다는 전망",
-      "한겨레를 통해 관련 시장 동향 보도됨"
+      "반도체 급락이 IT 거품 붕괴와 유사하다는 분석 제기",
+      "코스피 지수가 4200까지 열려 있다는 전망 포함",
+      "한겨레를 통해 관련 시장 상황과 전망이 보도됨"
     ],
     "sentiment": "POSITIVE",
     "sentiment_score": 0.7,
@@ -17,12 +17,12 @@
     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9YTFpNV0RhWmFKOXVaY1BOUFRDOXJDSGpsVFZFWk42LUhVd1BVN1lNa25YT2RqZEJsajFqNEltSzZiTEJFRmVPendzNEZDWWd2NGtudmJxR0tuN3hfZkZUdk5UOTIxZldmcWfSAW5BVV95cUxOUFJTaTdZZ2dBV0FsOXktc29rRi1qNkdKMDVZUUVSQVRkN09Od2hmZDY5TG5LR0poUHBqaXJSM3Q2TUwydXFTY1ZCUUs4LVVvMWZkRlhYTGEwNDliNFVRcWVRbXZMa0lNaG54cVZfdw?oc=5",
     "publisher": "NK경제",
     "summary": [
-      "북한의 그린본드 발행 가능성 대두",
-      "녹색경제 발전을 위한 녹색금융 적극 추진",
-      "북한 경제의 친환경 정책 전환 주목"
+      "북한의 그린본드 발행 가능성에 대한 관심 집중",
+      "녹색경제 발전을 위한 녹색금융 적극 추진 중",
+      "북한 경제의 친환경적 변화 시도 보도"
     ],
-    "sentiment": "POSITIVE",
-    "sentiment_score": 0.6,
+    "sentiment": "NEUTRAL",
+    "sentiment_score": 0.5,
     "type": "국내"
   },
   {
@@ -30,12 +30,12 @@
     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5OV0tOQVFlMFQxRm8yUVZLekFVc0lMbThiMHgyNTl0UFNBV1B5RVoybXR5dHVMQUk4ejE0TkVzSXFBMjRkSkU3ZHFTM0I3WVdEQ0VTVVZiV1R6QXo1UDN5MUtiNkZDSXZjdTh1YWNRUDRJcXVOQnBrYlZR?oc=5",
     "publisher": "서울신문",
     "summary": [
-      "한국은행 기준금리가 3.00%로 결정되었습니다.",
-      "기준금리 연속 인상인 '백투백' 인상이 현실화되었습니다.",
-      "통화당국의 긴축 기조가 지속되는 모습을 보였습니다."
+      "AI 요약 생성 중 오류 발생.",
+      "잠시 후 다시 시도해주세요.",
+      "원문을 확인하세요."
     ],
-    "sentiment": "NEGATIVE",
-    "sentiment_score": -0.7,
+    "sentiment": "Neutral",
+    "sentiment_score": 0,
     "type": "국내"
   },
   {
@@ -44,26 +44,26 @@
     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVHdYNUZKZkF4aU50X0lGVnJUTUR3dWxxVDJwQkx6MUQ4VjROUV9wZGJHajJwaG11Z3hScDNIUnFzVEQ3QXVmaHI1SmNSX1pHN2c5TFpWT0JUQXBRVTFDbUlnZTN3ZFBRRnNqN2E1QnNBQ2ctVDZ5SFlqejZUVHc4cmlnd0V0MThDdTB4dVA3by0tLTFlWldmRl9Bcw?oc=5",
     "publisher": "Business Insider",
     "summary": [
-      "씨티 자산 전략가의 시장 하락 분석",
-      "주식 시장 매도세에도 패닉 불필요",
-      "투자자들을 위한 안심 메시지 전달"
+      "씨티 전략가, 증시 매도세에 패닉 불필요 조언",
+      "최근 시장 하락은 투자자에게 위기가 아님",
+      "전문가 분석을 통한 시장 불안감 진정 도모"
     ],
     "sentiment": "POSITIVE",
     "sentiment_score": 0.75,
     "type": "해외"
   },
   {
-    "title": "2027 US Stock Market Outlook: The Year AI Makes It or Breaks It - Morningstar",
-    "original_title": "2027 US Stock Market Outlook: The Year AI Makes It or Breaks It - Morningstar",
-    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRjFDUVNnUktSUXpINmwzZUdGb0pCSjJJN0VBanAyUFpjUUcxT2hyUEdSN1dxSW9WSW1hZG1YQUp4T3NrLVY2UXQzS2ZlX2Q4bWROejNSbm1zVzMwWTZPZ05vbEdUWkk0NDFPWGo5UWF1bjVUeENrQXgxVk11Ym5iUnlhT3RYbXR6a2I3M3lCQU9DMmhqdHpUeW94d2g0cVpEbUo2VWx3?oc=5",
-    "publisher": "Morningstar",
+    "title": "Plunging Bank Stocks Are a Dangerous Sign for Market and Economy - Bloomberg.com",
+    "original_title": "Plunging Bank Stocks Are a Dangerous Sign for Market and Economy - Bloomberg.com",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbmloZUx5QWJsbHN0LXBSOFpNRktDTVcwQ093UVVKSTB5WVRSaGtwaFJOR3QwbFl5bV9pMDhVSkJpdjVRZ0wtcnowdlFZWGJ0VEdqTnJFRFZjS1dVY0JOYm1LVWFleWo0OF9Pc215NkEwOHV4VWMya2g4UWtESmltSjRiOEhqSlhWcVV0SW5RMVowSzdMN1NwdkRMSWZYUGFLeGVXbkFCUWRTQldwbHJwS0hraE8xQQ?oc=5",
+    "publisher": "Bloomberg.com",
     "summary": [
-      "2027년 미국 주식시장 전망 보고서 발표",
-      "인공지능(AI)이 시장의 성패를 가를 핵심 요인",
-      "모닝스타가 분석한 AI와 증시의 상관관계"
+      "은행주 급락은 시장과 경제에 위험한 신호임",
+      "금융 부문의 약세가 전체 시장에 악영향을 미침",
+      "경제 전반의 건전성에 대한 우려가 커지고 있음"
     ],
-    "sentiment": "NEUTRAL",
-    "sentiment_score": 0.5,
+    "sentiment": "NEGATIVE",
+    "sentiment_score": -0.9,
     "type": "해외"
   },
   {
@@ -73,8 +73,8 @@
     "publisher": "Forbes",
     "summary": [
       "2027년 주식시장 변동성 확대 전망",
-      "시장 등락이 경제 침체로 이어지진 않음",
-      "견고한 경제 펀더멘털이 하락 방어"
+      "시장 등락이 경제 침체로 이어지지 않음",
+      "포브스가 전하는 경제 방어력의 이유"
     ],
     "sentiment": "POSITIVE",
     "sentiment_score": 0.75,
