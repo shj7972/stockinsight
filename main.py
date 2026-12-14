@@ -650,6 +650,11 @@ def _get_reality_gap_summary():
         logger.warning(f"reality_gap.json 로드 실패: {e}")
         return None
 
+@app.get("/health", include_in_schema=False)
+async def health_check():
+    """Lightweight health check for Render; no external API or DB calls."""
+    return {"status": "ok"}
+
 @app.get("/", response_class=HTMLResponse)
 async def home(request: Request, ticker: str = ""):
     """Main page - redirects to /stock/<ticker> if ticker query param is present"""
