@@ -2744,7 +2744,7 @@ async def sitemap():
     from datetime import datetime
     from fastapi.responses import Response
     
-    base_url = "https://stock-insight.app"
+    base_url = "https://www.stock-insight.app"
     today = datetime.now().strftime("%Y-%m-%d")
     
     # Build sitemap XML

@@ -29,4 +29,4 @@ User-agent: Daumoa
 Allow: /
 
 # 사이트맵 위치
-Sitemap: https://stock-insight.app/sitemap.xml
+Sitemap: https://www.stock-insight.app/sitemap.xml
