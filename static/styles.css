@@ -1810,9 +1810,10 @@ body.light-mode .loader-text {
 }
 
 /* ── Scroll-to-top Button ──────────────────────── */
+/* bottom offset leaves room for AdSense anchor ads so the button does not overlap them */
 .scroll-top-btn {
     position: fixed;
-    bottom: 2rem;
+    bottom: 7.5rem;
     right: 2rem;
     width: 44px;
     height: 44px;
