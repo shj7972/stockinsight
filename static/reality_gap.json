@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-16T08:46:01",
- "generated_at_kst": "2026-12-16 08:46 KST",
+ "generated_at": "2026-12-16T08:48:38",
+ "generated_at_kst": "2026-12-16 08:48 KST",
  "total_stocks": 68,
  "thresholds": {
   "positive_gap": 35,
@@ -1358,7 +1358,7 @@
    "market": "US",
    "price": 1011.8099975585938,
    "p20": -6.599926418016655,
-   "p60": 15.948203748280786,
+   "p60": 15.948211858062699,
    "price_raw": -0.003,
    "fund_raw": 0.102,
    "score": 6.0,
