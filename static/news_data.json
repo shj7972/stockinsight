@@ -4,39 +4,53 @@
     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBIbHBZbTRWN0VscXRQcTFNWVBTSldZRVhrdnBQcENNbDFBR2pNdnRkVzFmT05udFhzREp4ZDNjWWJaU0RVdjh6Vm1SbmRuWW9sSGNGeUNYcDFKc0JpbmF6ZWxKUlZPOG8?oc=5",
     "publisher": "한겨레",
     "summary": [
-      "반도체 급락이 IT 거품 붕괴와 유사하다는 분석 제기",
-      "코스피 지수가 4200까지 열려 있다는 전망 보도",
-      "한겨레를 통해 반도체 및 증시 상황 분석 전달"
+      "반도체 급락은 과거 IT 거품 붕괴와 유사한 양상",
+      "증권가에서는 향후 코스피 4200 전망 제시",
+      "시장 변동성 확대에 따른 투자 주의 필요"
     ],
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.5,
     "type": "국내"
   },
   {
-    "title": "[속보] 한국은행 기준금리 3.00% 결정…‘백투백’ 인상 현실화 - 서울신문",
-    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5OV0tOQVFlMFQxRm8yUVZLekFVc0lMbThiMHgyNTl0UFNBV1B5RVoybXR5dHVMQUk4ejE0TkVzSXFBMjRkSkU3ZHFTM0I3WVdEQ0VTVVZiV1R6QXo1UDN5MUtiNkZDSXZjdTh1YWNRUDRJcXVOQnBrYlZR?oc=5",
+    "title": "한은 “10월 소비자물가 상승률 3% 내외 높은 수준 예상” - 서울신문",
+    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5xVDJwdm0wbUpobEpjaVNxUlNNaVBwM0VHMXRQQ0k2Y1l3WHVpWVNNU21CYkRpWVFUYTFudGlRdjY0TnFxMElxXy1OMnp3dVdGNjVUSk1TbkVYRFktUmhpNWw1N2JXWHdKWVJTOTMwd204MDZTSXBiY3hR?oc=5",
     "publisher": "서울신문",
     "summary": [
-      "한국은행 기준금리 3.00%로 결정",
-      "연속 금리 인상인 백투백 인상 현실화",
-      "통화 긴축 기조 지속에 대한 보도"
+      "한국은행이 10월 소비자물가 발표",
+      "상승률이 3% 내외를 기록할 전망",
+      "물가 상승세가 높은 수준을 유지함"
+    ],
+    "sentiment": "NEGATIVE",
+    "sentiment_score": 0.3,
+    "type": "국내"
+  },
+  {
+    "title": "Korea·China·Japan finance ministers speak with one voice on “downward economic pressure risks stemming from the Middle East war” - 경향신문",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9nVlRUM2JxUzQ4c1VlWjJFdlhhOTdEMmtielowTU44UHAzWXZzOG9femliRjNEd3Ixek9DeEUtZkdYNFBtUXVxa21acl9wTnlBSmRiSHg2WjZpbmVWWFE?oc=5",
+    "publisher": "경향신문",
+    "summary": [
+      "한중일 재무장관이 한목소리를 냈습니다.",
+      "중동 전쟁으로 인한 경제 하방 압력을 우려했습니다.",
+      "경제 리스크 대응을 위해 긴밀히 공조하기로 했습니다."
     ],
     "sentiment": "NEGATIVE",
     "sentiment_score": -0.7,
     "type": "국내"
   },
   {
-    "title": "“2028년까지 한국 경상 흑자, GDP 대비 20% 넘을 것” - 한겨레",
-    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE53NGp5eWNUZGxCWGR3aElFUnZMZDFrazRiYmNSSmp0YXZCS05fT251MGl3b2prdTA3VVZMM2llNnhPTS1rUFU0QU1uRGNVdWc1LVU2SWNjZEl3elBzVGgySkV2Sm5jSFU?oc=5",
-    "publisher": "한겨레",
+    "title": "US Stocks Set to Rebound as Investors Brace for Oracle Earnings - Bloomberg",
+    "original_title": "US Stocks Set to Rebound as Investors Brace for Oracle Earnings - Bloomberg",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSkQ1VllhUTRGQU9sRFNCVXVVRHpfYkMtdVdfV0phUFV6Y2x2ZEpxa3RhSVNVc2V0NHhPSTlnVkVVQ3llLUo5c0pjNGhjNHh5TWE5NS1RZzF6STg2X2pjSzJ5dUJwbU1HN2dxR2ViWjNaR3V2X0RpUVJaNjVDN1FDRE04cU5mcVVVeExVLTl3N1NUUUJlcDVoLXNLVEhYaWVUeVdvTG5uTmV4U3FhUEJHX0V6bjM?oc=5",
+    "publisher": "Bloomberg",
     "summary": [
-      "2028년까지 한국 경상 흑자 지속 전망",
-      "경상 흑자 규모 GDP 대비 20% 상회할 것",
-      "국내 경제 및 대외 건전성 긍정적 시각"
+      "미국 주식 시장이 반등할 것으로 예상됨",
+      "투자자들이 오라클 실적 발표에 주목함",
+      "블룸버그가 관련 시장 동향을 보도함"
     ],
     "sentiment": "POSITIVE",
-    "sentiment_score": 0.85,
-    "type": "국내"
+    "sentiment_score": 0.6,
+    "type": "해외"
   },
   {
     "title": "Citi wealth strategist reveals why the stock market sell-offs aren't a reason for investors to panic - Business Insider",
@@ -44,40 +58,26 @@
     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVHdYNUZKZkF4aU50X0lGVnJUTUR3dWxxVDJwQkx6MUQ4VjROUV9wZGJHajJwaG11Z3hScDNIUnFzVEQ3QXVmaHI1SmNSX1pHN2c5TFpWT0JUQXBRVTFDbUlnZTN3ZFBRRnNqN2E1QnNBQ2ctVDZ5SFlqejZUVHc4cmlnd0V0MThDdTB4dVA3by0tLTFlWldmRl9Bcw?oc=5",
     "publisher": "Business Insider",
     "summary": [
-      "씨티웰스 전략가, 주가 하락 패닉 불필요 조언",
-      "최근 주식시장 매도세에도 투자자 안심 필요",
-      "전문가들, 시장 조정기를 과도하게 우려할 필요 없음"
+      "씨티 전략가, 증시 매도세에 패닉 불필요 조언",
+      "최근 시장 하락은 투자자에게 위기가 아님",
+      "전문가들, 조정장을 매수 기회로 평가 분석"
     ],
     "sentiment": "POSITIVE",
     "sentiment_score": 0.75,
     "type": "해외"
   },
   {
-    "title": "Stock Market Swings Won't Sink The Economy In 2027 — Here's Why - Forbes",
-    "original_title": "Stock Market Swings Won't Sink The Economy In 2027 — Here's Why - Forbes",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdjhTS1RLZUZESXp6azY1T0FDRXM3MVJ5ZWhVMVVlYkxNRERQazZ6R3JCR2szZEo2MHZzaS14UDJwYTBaRGhpUFBjakx0RUx0dnJTaTR4cDl4VTJXN1NHYVp6RFFySkpwMFgwbllBSVNGRVdJWmt4OEJ1T3YyMzVkenRlcU9iZmZta2pSMDA4TmFXT0pLOFU1Vlo2c2FpZDhuTm5pZC1KU0VtOVNDVzh2OUxkank?oc=5",
-    "publisher": "Forbes",
+    "title": "US stocks sink after an early gain quickly evaporates - Boston Herald",
+    "original_title": "US stocks sink after an early gain quickly evaporates - Boston Herald",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9pUEtpU1RDZlVOeVVTRHRDSVVBZm9KemZISGVETWNSV1pPVElSMW5pQWlfakRFQTZqTVZPdFBVanZobDlON1o2RkZqXzdhWFFrZ25INzlISlFEaGRVcGNOY2sxRFpZdjBPRWJMTlJWTWFGNkFUaE1r?oc=5",
+    "publisher": "Boston Herald",
     "summary": [
-      "2027년 주식시장 변동성 확대 전망",
-      "시장 등락이 경제 침체로 이어지지 않음",
-      "견고한 경제 펀더멘털이 하락 방어 역할"
+      "미국 주식시장이 초기 상승 후 급락했습니다.",
+      "보스턴 헤럴드에서 관련 소식을 보도했습니다.",
+      "주가 상승세가 빠르게 사라지는 모습을 보였습니다."
     ],
-    "sentiment": "POSITIVE",
-    "sentiment_score": 0.75,
-    "type": "해외"
-  },
-  {
-    "title": "2027 US Stock Market Outlook: The Year AI Makes It or Breaks It - Morningstar",
-    "original_title": "2027 US Stock Market Outlook: The Year AI Makes It or Breaks It - Morningstar",
-    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRjFDUVNnUktSUXpINmwzZUdGb0pCSjJJN0VBanAyUFpjUUcxT2hyUEdSN1dxSW9WSW1hZG1YQUp4T3NrLVY2UXQzS2ZlX2Q4bWROejNSbm1zVzMwWTZPZ05vbEdUWkk0NDFPWGo5UWF1bjVUeENrQXgxVk11Ym5iUnlhT3RYbXR6a2I3M3lCQU9DMmhqdHpUeW94d2g0cVpEbUo2VWx3?oc=5",
-    "publisher": "Morningstar",
-    "summary": [
-      "2027년 미국 주식시장 전망 발표",
-      "인공지능(AI)이 시장의 성패를 가를 핵심 요인",
-      "모닝스타가 분석한 AI와 증시의 상관관계"
-    ],
-    "sentiment": "NEUTRAL",
-    "sentiment_score": 0.5,
+    "sentiment": "NEGATIVE",
+    "sentiment_score": -0.7,
     "type": "해외"
   }
 ]
