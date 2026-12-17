@@ -1,15 +1,15 @@
 [
   {
-    "title": "은행 예대금리차 0.9%p ‘4년 만에 최저’…기준금리 올라도 대출금리 왜 내리나 - 한겨레",
-    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBpa01qV1FMVmMtc1FPSVBqYjhWek5PejUxMXpXSEFNd0VrNEVRRWNmLTE5ZVdXTUlWN2U5VHdhR1RZbzgxek5MZUVqcGVFbGNQcFEtNEJJNHVwS1pQSGl3bUJodGNuOW8?oc=5",
+    "title": "우리·SC제일은행도 뚫렸다…고객·직원 정보 1만4천건 유출 - 한겨레",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE83M3NTcVB1bEVzcjJIZkU5VVE5dVRKcGxpRTZ1M2R1QUVacWMwNW5VZ3pTMy1xSTFteEJpTGozcHpWbmZvRHJrS1N4d1hjaDlRNE9yWE1PU2xtS1RPaGtZQzFRM3hxVjQ?oc=5",
     "publisher": "한겨레",
     "summary": [
-      "은행 예대금리차가 0.9%포인트로 4년 만에 최저치를 기록함",
-      "기준금리가 올랐음에도 불구하고 대출금리가 하락하는 현상이 발생함",
-      "예대금리차 축소의 원인과 배경에 대한 분석이 제기됨"
+      "우리은행과 SC제일은행에서 정보 유출 발생",
+      "고객 및 직원 개인정보 1만 4천 건 유출됨",
+      "금융권 보안 시스템의 취약성이 다시 드러남"
     ],
-    "sentiment": "NEUTRAL",
-    "sentiment_score": 0.5,
+    "sentiment": "NEGATIVE",
+    "sentiment_score": 0.2,
     "type": "국내"
   },
   {
@@ -17,25 +17,67 @@
     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9nVlRUM2JxUzQ4c1VlWjJFdlhhOTdEMmtielowTU44UHAzWXZzOG9femliRjNEd3Ixek9DeEUtZkdYNFBtUXVxa21acl9wTnlBSmRiSHg2WjZpbmVWWFE?oc=5",
     "publisher": "경향신문",
     "summary": [
-      "한중일 재무장관이 한목소리를 냄",
-      "중동 전쟁으로 인한 경제 하방 압력 우려",
-      "경제 리스크 공동 대응 필요성 강조"
+      "한중일 재무장관이 중동 전쟁의 경제적 하방 압력 우려 공유",
+      "경제 리스크 대응을 위한 3국 간의 긴밀한 공조 강조",
+      "지정학적 리스크가 글로벌 경제에 미칠 영향 주시"
     ],
     "sentiment": "NEGATIVE",
-    "sentiment_score": 0.2,
+    "sentiment_score": -0.7,
     "type": "국내"
   },
   {
-    "title": "“이자 더 받으려다 손해 볼 수도”… ‘4% 예금’ 갈아타기의 함정 - 서울신문",
-    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9ld0hsZmxOaFhQcFMybDZPRDlfRm5VbmpYQmdUOHpuUWdlRmdEVkRkWGFQN0t0dUt4RXgwclVLNFhwazdYczZSOWhNOXJkd2ZJRWg5QUxyeXNWRzNBQmp5R2pFTkRULXNjVkMyZDVJQ3FFNG1YVHZxQzB3?oc=5",
-    "publisher": "서울신문",
+    "title": "Will North Korea Issue Green Bonds?... “Actively Promoting Green Finance for Green Economic Development” - NK경제",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9YTFpNV0RhWmFKOXVaY1BOUFRDOXJDSGpsVFZFWk42LUhVd1BVN1lNa25YT2RqZEJsajFqNEltSzZiTEJFRmVPendzNEZDWWd2NGtudmJxR0tuN3hfZkZUdk5UOTIxZldmcWfSAW5BVV95cUxOUFJTaTdZZ2dBV0FsOXktc29rRi1qNkdKMDVZUUVSQVRkN09Od2hmZDY5TG5LR0poUHBqaXJSM3Q2TUwydXFTY1ZCUUs4LVVvMWZkRlhYTGEwNDliNFVRcWVRbXZMa0lNaG54cVZfdw?oc=5",
+    "publisher": "NK경제",
     "summary": [
-      "4% 고금리 예금 갈아타기의 숨겨진 위험성 경고",
-      "이자 이득보다 중도해지 수수료 등 손해 발생 가능",
-      "금융상품 이동 시 세금 및 수수료 꼼꼼히 따져야 함"
+      "AI 요약 생성 중 오류 발생.",
+      "잠시 후 다시 시도해주세요.",
+      "원문을 확인하세요."
+    ],
+    "sentiment": "Neutral",
+    "sentiment_score": 0,
+    "type": "국내"
+  },
+  {
+    "title": "US stocks rally, powered by tech shares - Reuters",
+    "original_title": "US stocks rally, powered by tech shares - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObWJZSE1KUmZuVF9nclFsaDZkZHFESThiVjg5VXBseHIyVmVSTlFUd1ZSRHZ1V0RZaTYzRzFyYldxMEJiX1NjZE9RRXk3SFY3YmE4MUwtSGZfdVk5TmYxaG1qQ0VFNEJ4Y3FjMDlNNnRGNExFT1pFQWRqYkR1dGJZVVBMUl9ja3NyOVBvTy1IYVUzdVlFLVd0aA?oc=5",
+    "publisher": "Reuters",
+    "summary": [
+      "미국 증시가 상승세를 기록했습니다.",
+      "기술주가 이번 상승장을 주도했습니다.",
+      "로이터 통신이 관련 소식을 보도했습니다."
+    ],
+    "sentiment": "POSITIVE",
+    "sentiment_score": 0.8,
+    "type": "해외"
+  },
+  {
+    "title": "A year of surprises: What 2026 taught investors about resilience - Invesco",
+    "original_title": "A year of surprises: What 2026 taught investors about resilience - Invesco",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZnBfVUM0ZE42R01qWmlZNC1UMGZRVHdFYVp5MDVTeVROdXJYdEtfN3ByaUJwN3ZSdXY1clhacXRrbVBwaEs0R1VuTFNHN1VmczVDUEduS2oyYUhfNjAtNUp5UWpJUGl2UkFRR3dncXBxdXhVUFZyc2xIYUx1bkdYNTQtaDZOeUFpbzY5QV96eEltZEZJU0dQbXd2ZnI?oc=5",
+    "publisher": "Invesco",
+    "summary": [
+      "2026년은 투자자들에게 예상 밖의 놀라움을 준 한 해였습니다.",
+      "시장의 변동성 속에서도 투자자들의 회복탄력성이 강조되었습니다.",
+      "인베스코(Invesco)가 2026년 시장 교훈을 분석했습니다."
     ],
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.5,
-    "type": "국내"
+    "type": "해외"
+  },
+  {
+    "title": "AI Investment Nearly Doubled This Year. Investors Are Bracing for a Slowdown in 2027 - Morningstar",
+    "original_title": "AI Investment Nearly Doubled This Year. Investors Are Bracing for a Slowdown in 2027 - Morningstar",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORTNqN2F0dHBuMVpIa29QVlJMUzhxYVBNM3BMRlRxX1JtdEg1R1F1VTV3YkNHSy1iYk9CdUpIRnZEdWpuV0hmc3RlYTBhWVRVSjJ0WnBwVGhIQ01waEpGQ2hCZU5Ec1M2V1hkeEFJc21ZOUpzemFzTGx1ZkFxZWhwU2N1d1NWUlVVQ3ItdFMwQVRBZmNXd2tjRXN5LWhFMG9XWHE1UWRFd1J5dDFfR1FxUWNaei00cUptOG5z?oc=5",
+    "publisher": "Morningstar",
+    "summary": [
+      "올해 AI 투자가 거의 두 배로 급증함",
+      "투자자들은 2027년 둔화에 대비하는 중",
+      "모닝스타가 AI 시장의 향후 전망을 보도함"
+    ],
+    "sentiment": "NEUTRAL",
+    "sentiment_score": 0.5,
+    "type": "해외"
   }
 ]
