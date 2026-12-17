@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15 23:46 UTC",
+  "updated_at": "2026-12-17 00:16 UTC",
   "predictions": [
     {
       "ticker": "^IXIC",
@@ -8,8 +8,8 @@
       "direction": "하락",
       "direction_icon": "📉",
       "direction_color": "#f87171",
-      "confidence": 71.6,
-      "data_months": 367
+      "confidence": 69.8,
+      "data_months": 368
     },
     {
       "ticker": "^GSPC",
@@ -18,8 +18,8 @@
       "direction": "하락",
       "direction_icon": "📉",
       "direction_color": "#f87171",
-      "confidence": 62.2,
-      "data_months": 367
+      "confidence": 70.9,
+      "data_months": 368
     },
     {
       "ticker": "^KS11",
@@ -28,8 +28,8 @@
       "direction": "하락",
       "direction_icon": "📉",
       "direction_color": "#f87171",
-      "confidence": 65.7,
-      "data_months": 356
+      "confidence": 62.9,
+      "data_months": 357
     }
   ]
 }
