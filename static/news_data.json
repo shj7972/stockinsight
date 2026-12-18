@@ -5,24 +5,11 @@
     "publisher": "한겨레",
     "summary": [
       "우리은행과 SC제일은행에서 정보 유출 발생",
-      "고객 및 직원 개인정보 1만 4천 건 유출됨",
-      "금융권 보안 시스템의 취약성이 다시 드러남"
+      "고객 및 직원 개인정보 1만 4천 건 유출",
+      "금융 보안 시스템의 취약점 추가 노출"
     ],
     "sentiment": "NEGATIVE",
     "sentiment_score": 0.2,
-    "type": "국내"
-  },
-  {
-    "title": "Korea·China·Japan finance ministers speak with one voice on “downward economic pressure risks stemming from the Middle East war” - 경향신문",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9nVlRUM2JxUzQ4c1VlWjJFdlhhOTdEMmtielowTU44UHAzWXZzOG9femliRjNEd3Ixek9DeEUtZkdYNFBtUXVxa21acl9wTnlBSmRiSHg2WjZpbmVWWFE?oc=5",
-    "publisher": "경향신문",
-    "summary": [
-      "한중일 재무장관이 중동 전쟁의 경제적 하방 압력 우려 공유",
-      "경제 리스크 대응을 위한 3국 간의 긴밀한 공조 강조",
-      "지정학적 리스크가 글로벌 경제에 미칠 영향 주시"
-    ],
-    "sentiment": "NEGATIVE",
-    "sentiment_score": -0.7,
     "type": "국내"
   },
   {
@@ -30,13 +17,40 @@
     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9YTFpNV0RhWmFKOXVaY1BOUFRDOXJDSGpsVFZFWk42LUhVd1BVN1lNa25YT2RqZEJsajFqNEltSzZiTEJFRmVPendzNEZDWWd2NGtudmJxR0tuN3hfZkZUdk5UOTIxZldmcWfSAW5BVV95cUxOUFJTaTdZZ2dBV0FsOXktc29rRi1qNkdKMDVZUUVSQVRkN09Od2hmZDY5TG5LR0poUHBqaXJSM3Q2TUwydXFTY1ZCUUs4LVVvMWZkRlhYTGEwNDliNFVRcWVRbXZMa0lNaG54cVZfdw?oc=5",
     "publisher": "NK경제",
     "summary": [
-      "AI 요약 생성 중 오류 발생.",
-      "잠시 후 다시 시도해주세요.",
-      "원문을 확인하세요."
+      "북한의 그린본드 발행 가능성에 대한 관심 집중",
+      "녹색 경제 발전을 위한 녹색 금융 적극 추진 중",
+      "북한 경제 및 환경 관련 새로운 금융 동향 시사"
     ],
-    "sentiment": "Neutral",
-    "sentiment_score": 0,
+    "sentiment": "NEUTRAL",
+    "sentiment_score": 0.5,
     "type": "국내"
+  },
+  {
+    "title": "[속보] 금통위, 기준금리 연 3.25%로 인상 결정 - 서울신문",
+    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5zMXNheXBTQjhmdFRlVERFeVJreHZsUGZfNWVSbTA2WFdENzNjTllpSV9TTWhBT1E5SXJDRWkwWVZhRWx3eEljeGs5WVZUWU1QdGtkdjg3SWNLcm1CSXJUbmtQS1RtSFA5X2x6U2d6N2JidVZvWnJSV2FR?oc=5",
+    "publisher": "서울신문",
+    "summary": [
+      "한국은행 금융통화위원회 개최",
+      "기준금리를 연 3.25%로 인상",
+      "통화긴축 기조 지속 유지"
+    ],
+    "sentiment": "NEGATIVE",
+    "sentiment_score": 0.3,
+    "type": "국내"
+  },
+  {
+    "title": "A year of surprises: What 2026 taught investors about resilience - Invesco",
+    "original_title": "A year of surprises: What 2026 taught investors about resilience - Invesco",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZnBfVUM0ZE42R01qWmlZNC1UMGZRVHdFYVp5MDVTeVROdXJYdEtfN3ByaUJwN3ZSdXY1clhacXRrbVBwaEs0R1VuTFNHN1VmczVDUEduS2oyYUhfNjAtNUp5UWpJUGl2UkFRR3dncXBxdXhVUFZyc2xIYUx1bkdYNTQtaDZOeUFpbzY5QV96eEltZEZJU0dQbXd2ZnI?oc=5",
+    "publisher": "Invesco",
+    "summary": [
+      "2026년은 투자자들에게 많은 놀라움을 준 한 해였다.",
+      "시장의 다양한 변화 속에서 투자 회복력이 강조되었다.",
+      "인베스코가 전하는 2026년 시장 교훈과 전망이다."
+    ],
+    "sentiment": "NEUTRAL",
+    "sentiment_score": 0.5,
+    "type": "해외"
   },
   {
     "title": "US stocks rally, powered by tech shares - Reuters",
@@ -53,31 +67,17 @@
     "type": "해외"
   },
   {
-    "title": "A year of surprises: What 2026 taught investors about resilience - Invesco",
-    "original_title": "A year of surprises: What 2026 taught investors about resilience - Invesco",
-    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZnBfVUM0ZE42R01qWmlZNC1UMGZRVHdFYVp5MDVTeVROdXJYdEtfN3ByaUJwN3ZSdXY1clhacXRrbVBwaEs0R1VuTFNHN1VmczVDUEduS2oyYUhfNjAtNUp5UWpJUGl2UkFRR3dncXBxdXhVUFZyc2xIYUx1bkdYNTQtaDZOeUFpbzY5QV96eEltZEZJU0dQbXd2ZnI?oc=5",
-    "publisher": "Invesco",
+    "title": "The Biggest Economic Risks of 2027 - Council on Foreign Relations",
+    "original_title": "The Biggest Economic Risks of 2027 - Council on Foreign Relations",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBNVnhQZGdlNGhDTF9pVktlR0VrRlhZVEIxdWtOSmMyVmhYRjJaQjRlTXRRZTMxWDRYZzY5TTFqZEJjY1RoVDhEeUt3X1h1MzNDeXl1UnFxM0l1SVBQVXEyaHIzallZeFdnalNIX2lKVFk?oc=5",
+    "publisher": "Council on Foreign Relations",
     "summary": [
-      "2026년은 투자자들에게 예상 밖의 놀라움을 준 한 해였습니다.",
-      "시장의 변동성 속에서도 투자자들의 회복탄력성이 강조되었습니다.",
-      "인베스코(Invesco)가 2026년 시장 교훈을 분석했습니다."
+      "2027년 글로벌 경제의 주요 위험 요인 분석",
+      "미국 외교협회(CFR)의 경제 리스크 전망",
+      "향후 경제적 불확실성과 잠재적 위기 주목"
     ],
-    "sentiment": "NEUTRAL",
-    "sentiment_score": 0.5,
-    "type": "해외"
-  },
-  {
-    "title": "AI Investment Nearly Doubled This Year. Investors Are Bracing for a Slowdown in 2027 - Morningstar",
-    "original_title": "AI Investment Nearly Doubled This Year. Investors Are Bracing for a Slowdown in 2027 - Morningstar",
-    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORTNqN2F0dHBuMVpIa29QVlJMUzhxYVBNM3BMRlRxX1JtdEg1R1F1VTV3YkNHSy1iYk9CdUpIRnZEdWpuV0hmc3RlYTBhWVRVSjJ0WnBwVGhIQ01waEpGQ2hCZU5Ec1M2V1hkeEFJc21ZOUpzemFzTGx1ZkFxZWhwU2N1d1NWUlVVQ3ItdFMwQVRBZmNXd2tjRXN5LWhFMG9XWHE1UWRFd1J5dDFfR1FxUWNaei00cUptOG5z?oc=5",
-    "publisher": "Morningstar",
-    "summary": [
-      "올해 AI 투자가 거의 두 배로 급증함",
-      "투자자들은 2027년 둔화에 대비하는 중",
-      "모닝스타가 AI 시장의 향후 전망을 보도함"
-    ],
-    "sentiment": "NEUTRAL",
-    "sentiment_score": 0.5,
+    "sentiment": "NEGATIVE",
+    "sentiment_score": -0.7,
     "type": "해외"
   }
 ]
