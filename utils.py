@@ -5,6 +5,7 @@ from deep_translator import GoogleTranslator
 import requests
 from bs4 import BeautifulSoup
 import random
+import os
 
 # Banner Configuration
 BANNERS = [
@@ -609,8 +610,8 @@ logging.getLogger("prawcore").setLevel(logging.ERROR)
 warnings.filterwarnings("ignore", message=".*asynchronous environment.*")
 
 # Reddit API Credentials (User Provided)
-REDDIT_CLIENT_ID = "RqwuvRs-4nsicsM46f86Vw"
-REDDIT_CLIENT_SECRET = "uW6yIuz0IfSS5Ht-zVL-jyDkPKGeZQ"
+REDDIT_CLIENT_ID = os.getenv("REDDIT_CLIENT_ID")
+REDDIT_CLIENT_SECRET = os.getenv("REDDIT_CLIENT_SECRET")
 REDDIT_USER_AGENT = "android:shj_app:v1.0.0 (by /u/shj)" 
 
 @ttl_cache
@@ -734,6 +735,9 @@ def get_cycle_recommendation(cycle_type):
 
 def get_reddit_sentiment(ticker):
     """Fetches Reddit posts and calculates sentiment."""
+    if not REDDIT_CLIENT_ID or not REDDIT_CLIENT_SECRET:
+        # Reddit API 자격증명이 없으면 크래시 없이 조용히 건너뛴다.
+        return 0, []
     posts = []
     avg_score = 0
     
