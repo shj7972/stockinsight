@@ -4,38 +4,38 @@
     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE83M3NTcVB1bEVzcjJIZkU5VVE5dVRKcGxpRTZ1M2R1QUVacWMwNW5VZ3pTMy1xSTFteEJpTGozcHpWbmZvRHJrS1N4d1hjaDlRNE9yWE1PU2xtS1RPaGtZQzFRM3hxVjQ?oc=5",
     "publisher": "한겨레",
     "summary": [
-      "우리은행과 SC제일은행에서 정보 유출 발생",
-      "고객 및 직원 정보 1만4천건 유출 확인",
-      "금융 보안 부실에 대한 우려 증대"
+      "우리은행과 SC제일은행에서 고객 정보 유출 발생",
+      "유출된 고객 및 직원 정보는 총 1만4천건에 달함",
+      "금융 보안 부실에 대한 우려가 커지는 상황임"
     ],
     "sentiment": "NEGATIVE",
-    "sentiment_score": 0.1,
+    "sentiment_score": 0.2,
     "type": "국내"
   },
   {
-    "title": "금감원, ‘금융권 해킹 사고’에 전담 기구 꾸려…디지털 금융보안국 신설 - 한겨레",
-    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9rZUtOUGZDSkxlZWxSSHBibmhKYndsWVk0aGZyWFJzOUFwd3d5bXBEd3QtTnNjRXlob2E2bnNORlY5MW5sT2IxTHpjRnUxaXlyNGpIQ1R4QlA5d2VKek5laGlka2VEWUE?oc=5",
-    "publisher": "한겨레",
+    "title": "Will North Korea Issue Green Bonds?... “Actively Promoting Green Finance for Green Economic Development” - NK경제",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9YTFpNV0RhWmFKOXVaY1BOUFRDOXJDSGpsVFZFWk42LUhVd1BVN1lNa25YT2RqZEJsajFqNEltSzZiTEJFRmVPendzNEZDWWd2NGtudmJxR0tuN3hfZkZUdk5UOTIxZldmcWfSAW5BVV95cUxOUFJTaTdZZ2dBV0FsOXktc29rRi1qNkdKMDVZUUVSQVRkN09Od2hmZDY5TG5LR0poUHBqaXJSM3Q2TUwydXFTY1ZCUUs4LVVvMWZkRlhYTGEwNDliNFVRcWVRbXZMa0lNaG54cVZfdw?oc=5",
+    "publisher": "NK경제",
     "summary": [
-      "금감원, 금융권 해킹 사고 대응 전담 기구 신설",
-      "디지털 금융보안국 신설로 보안 역량 강화",
-      "최근 증가하는 금융 보안 위협에 적극 대처"
+      "북한의 그린본드 발행 가능성에 대한 관심 집중",
+      "녹색경제 성장을 위한 녹색금융 적극 추진 중",
+      "북한 매체를 통해 관련 경제 동향 보도됨"
     ],
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.5,
     "type": "국내"
   },
   {
-    "title": "[속보] 금통위, 기준금리 연 3.25%로 인상 결정 - 서울신문",
-    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5zMXNheXBTQjhmdFRlVERFeVJreHZsUGZfNWVSbTA2WFdENzNjTllpSV9TTWhBT1E5SXJDRWkwWVZhRWx3eEljeGs5WVZUWU1QdGtkdjg3SWNLcm1CSXJUbmtQS1RtSFA5X2x6U2d6N2JidVZvWnJSV2FR?oc=5",
+    "title": "한은 “10월 소비자물가 상승률 3% 내외 높은 수준 예상” - 서울신문",
+    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5xVDJwdm0wbUpobEpjaVNxUlNNaVBwM0VHMXRQQ0k2Y1l3WHVpWVNNU21CYkRpWVFUYTFudGlRdjY0TnFxMElxXy1OMnp3dVdGNjVUSk1TbkVYRFktUmhpNWw1N2JXWHdKWVJTOTMwd204MDZTSXBiY3hR?oc=5",
     "publisher": "서울신문",
     "summary": [
-      "한국은행 금융통화위원회 개최",
-      "기준금리 연 3.25%로 인상 결정",
-      "통화 긴축 기조 지속 유지"
+      "한은, 10월 소비자물가 3% 내외 예상",
+      "물가 상승률이 여전히 높은 수준을 유지",
+      "인플레이션 압박에 대한 시장 경계감 지속"
     ],
     "sentiment": "NEGATIVE",
-    "sentiment_score": -0.6,
+    "sentiment_score": 0.3,
     "type": "국내"
   },
   {
@@ -44,9 +44,9 @@
     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZnBfVUM0ZE42R01qWmlZNC1UMGZRVHdFYVp5MDVTeVROdXJYdEtfN3ByaUJwN3ZSdXY1clhacXRrbVBwaEs0R1VuTFNHN1VmczVDUEduS2oyYUhfNjAtNUp5UWpJUGl2UkFRR3dncXBxdXhVUFZyc2xIYUx1bkdYNTQtaDZOeUFpbzY5QV96eEltZEZJU0dQbXd2ZnI?oc=5",
     "publisher": "Invesco",
     "summary": [
-      "2026년은 예상치 못한 변화가 많았던 해였다.",
-      "투자자들은 다양한 시장 충격 속에서 회복력을 입증했다.",
-      "인베스코가 전하는 2026년 투자 교훈과 시장 전망"
+      "2026년은 예상치 못한 사건이 많은 한 해였음",
+      "투자자들은 시장의 회복력을 다시 한번 입증함",
+      "인베스코가 전하는 2026년 투자 시장의 교훈"
     ],
     "sentiment": "POSITIVE",
     "sentiment_score": 0.7,
@@ -58,26 +58,26 @@
     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUktVMXdfQU1BRHBlM2p5eWx3VFE5TFdKOXVwVGlQeXptUHJzSmtfN1NEcG1IdHVTbDhEdlZGM1JQZUN1WWI4MnBIX2czOXVSa05ZTVFpY2dVQmZwR0tzcFlIUU41d3ZKN3FlSmtoTWRBVkd5LUZ6SjVEQnFlTy1XSzBTelZqR2JnU2MwNkhoZExGV2tVOHZfWElYeXRRYi1H?oc=5",
     "publisher": "Marketplace.org",
     "summary": [
-      "AI 요약 생성 중 오류 발생.",
-      "잠시 후 다시 시도해주세요.",
-      "원문을 확인하세요."
+      "주식시장과 실물경제의 괴리에 대해 논의함",
+      "주식시장과 경제가 실제로 일치하는지 의문을 제기함",
+      "경제 지표와 시장 상황의 관계를 조명함"
     ],
-    "sentiment": "Neutral",
-    "sentiment_score": 0,
+    "sentiment": "NEUTRAL",
+    "sentiment_score": 0.5,
     "type": "해외"
   },
   {
-    "title": "US stocks rally, powered by tech shares - Reuters",
-    "original_title": "US stocks rally, powered by tech shares - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObWJZSE1KUmZuVF9nclFsaDZkZHFESThiVjg5VXBseHIyVmVSTlFUd1ZSRHZ1V0RZaTYzRzFyYldxMEJiX1NjZE9RRXk3SFY3YmE4MUwtSGZfdVk5TmYxaG1qQ0VFNEJ4Y3FjMDlNNnRGNExFT1pFQWRqYkR1dGJZVVBMUl9ja3NyOVBvTy1IYVUzdVlFLVd0aA?oc=5",
-    "publisher": "Reuters",
+    "title": "The Biggest Economic Risks of 2027 - Council on Foreign Relations",
+    "original_title": "The Biggest Economic Risks of 2027 - Council on Foreign Relations",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBNVnhQZGdlNGhDTF9pVktlR0VrRlhZVEIxdWtOSmMyVmhYRjJaQjRlTXRRZTMxWDRYZzY5TTFqZEJjY1RoVDhEeUt3X1h1MzNDeXl1UnFxM0l1SVBQVXEyaHIzallZeFdnalNIX2lKVFk?oc=5",
+    "publisher": "Council on Foreign Relations",
     "summary": [
-      "미국 주식 시장이 상승세를 기록했습니다.",
-      "기술주가 이번 상승장을 주도했습니다.",
-      "로이터 통신이 관련 소식을 보도했습니다."
+      "2027년 주요 경제 리스크 분석",
+      "미국 외교협회(CFR)의 경제 전망",
+      "글로벌 거시경제 불확실성 경고"
     ],
-    "sentiment": "POSITIVE",
-    "sentiment_score": 0.8,
+    "sentiment": "NEGATIVE",
+    "sentiment_score": 0.2,
     "type": "해외"
   }
 ]
