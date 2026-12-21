@@ -4,12 +4,25 @@
     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE83M3NTcVB1bEVzcjJIZkU5VVE5dVRKcGxpRTZ1M2R1QUVacWMwNW5VZ3pTMy1xSTFteEJpTGozcHpWbmZvRHJrS1N4d1hjaDlRNE9yWE1PU2xtS1RPaGtZQzFRM3hxVjQ?oc=5",
     "publisher": "한겨레",
     "summary": [
-      "우리은행과 SC제일은행에서 고객 정보 유출 발생",
-      "유출된 고객 및 직원 정보는 총 1만4천건에 달함",
-      "금융 보안 부실에 대한 우려가 커지는 상황임"
+      "우리은행과 SC제일은행에서 정보 유출 발생",
+      "고객 및 직원 정보 1만4천건 유출 확인",
+      "금융권 보안 시스템의 허점 노출"
     ],
     "sentiment": "NEGATIVE",
-    "sentiment_score": 0.2,
+    "sentiment_score": 0.1,
+    "type": "국내"
+  },
+  {
+    "title": "Korea·China·Japan finance ministers speak with one voice on “downward economic pressure risks stemming from the Middle East war” - 경향신문",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9nVlRUM2JxUzQ4c1VlWjJFdlhhOTdEMmtielowTU44UHAzWXZzOG9femliRjNEd3Ixek9DeEUtZkdYNFBtUXVxa21acl9wTnlBSmRiSHg2WjZpbmVWWFE?oc=5",
+    "publisher": "경향신문",
+    "summary": [
+      "한중일 재무장관이 한목소리를 냈습니다.",
+      "중동 전쟁으로 인한 경제 하방 압력을 우려했습니다.",
+      "경제 리스크에 대한 공동 대응을 논의했습니다."
+    ],
+    "sentiment": "NEGATIVE",
+    "sentiment_score": -0.7,
     "type": "국내"
   },
   {
@@ -17,25 +30,12 @@
     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9YTFpNV0RhWmFKOXVaY1BOUFRDOXJDSGpsVFZFWk42LUhVd1BVN1lNa25YT2RqZEJsajFqNEltSzZiTEJFRmVPendzNEZDWWd2NGtudmJxR0tuN3hfZkZUdk5UOTIxZldmcWfSAW5BVV95cUxOUFJTaTdZZ2dBV0FsOXktc29rRi1qNkdKMDVZUUVSQVRkN09Od2hmZDY5TG5LR0poUHBqaXJSM3Q2TUwydXFTY1ZCUUs4LVVvMWZkRlhYTGEwNDliNFVRcWVRbXZMa0lNaG54cVZfdw?oc=5",
     "publisher": "NK경제",
     "summary": [
-      "북한의 그린본드 발행 가능성에 대한 관심 집중",
-      "녹색경제 성장을 위한 녹색금융 적극 추진 중",
-      "북한 매체를 통해 관련 경제 동향 보도됨"
+      "북한의 그린본드 발행 가능성 대두",
+      "녹색경제 발전을 위한 녹색금융 적극 추진",
+      "북한 경제의 친환경 정책 행보 주목"
     ],
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.5,
-    "type": "국내"
-  },
-  {
-    "title": "한은 “10월 소비자물가 상승률 3% 내외 높은 수준 예상” - 서울신문",
-    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5xVDJwdm0wbUpobEpjaVNxUlNNaVBwM0VHMXRQQ0k2Y1l3WHVpWVNNU21CYkRpWVFUYTFudGlRdjY0TnFxMElxXy1OMnp3dVdGNjVUSk1TbkVYRFktUmhpNWw1N2JXWHdKWVJTOTMwd204MDZTSXBiY3hR?oc=5",
-    "publisher": "서울신문",
-    "summary": [
-      "한은, 10월 소비자물가 3% 내외 예상",
-      "물가 상승률이 여전히 높은 수준을 유지",
-      "인플레이션 압박에 대한 시장 경계감 지속"
-    ],
-    "sentiment": "NEGATIVE",
-    "sentiment_score": 0.3,
     "type": "국내"
   },
   {
@@ -44,12 +44,26 @@
     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZnBfVUM0ZE42R01qWmlZNC1UMGZRVHdFYVp5MDVTeVROdXJYdEtfN3ByaUJwN3ZSdXY1clhacXRrbVBwaEs0R1VuTFNHN1VmczVDUEduS2oyYUhfNjAtNUp5UWpJUGl2UkFRR3dncXBxdXhVUFZyc2xIYUx1bkdYNTQtaDZOeUFpbzY5QV96eEltZEZJU0dQbXd2ZnI?oc=5",
     "publisher": "Invesco",
     "summary": [
-      "2026년은 예상치 못한 사건이 많은 한 해였음",
-      "투자자들은 시장의 회복력을 다시 한번 입증함",
-      "인베스코가 전하는 2026년 투자 시장의 교훈"
+      "2026년은 예상치 못한 변화가 많은 한 해였습니다.",
+      "투자자들에게 시장 적응력과 회복탄수성을 가르쳐주었습니다.",
+      "인베스코가 전하는 시장의 주요 교훈을 분석했습니다."
     ],
-    "sentiment": "POSITIVE",
-    "sentiment_score": 0.7,
+    "sentiment": "NEUTRAL",
+    "sentiment_score": 0.5,
+    "type": "해외"
+  },
+  {
+    "title": "7 lessons from an interesting 2026 🗓️ - TKer by Sam Ro",
+    "original_title": "7 lessons from an interesting 2026 🗓️ - TKer by Sam Ro",
+    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB0LTJrdXhsNDJ1ZWlnaHZ5eFJaY0xZSWI5Yk04UWNKWkRlT0U5QUNjdVJUOU5tZTl3d18wTjE4Q1Y4YmJOaEl2VTFSMDl1Vllya3Vr?oc=5",
+    "publisher": "TKer by Sam Ro",
+    "summary": [
+      "2026년 시장에 대한 흥미로운 7가지 교훈",
+      "샘 로의 TKer 뉴스레터 주요 통찰 분석",
+      "향후 경제 전망을 위한 투자 시사점 도출"
+    ],
+    "sentiment": "NEUTRAL",
+    "sentiment_score": 0.5,
     "type": "해외"
   },
   {
@@ -58,26 +72,12 @@
     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUktVMXdfQU1BRHBlM2p5eWx3VFE5TFdKOXVwVGlQeXptUHJzSmtfN1NEcG1IdHVTbDhEdlZGM1JQZUN1WWI4MnBIX2czOXVSa05ZTVFpY2dVQmZwR0tzcFlIUU41d3ZKN3FlSmtoTWRBVkd5LUZ6SjVEQnFlTy1XSzBTelZqR2JnU2MwNkhoZExGV2tVOHZfWElYeXRRYi1H?oc=5",
     "publisher": "Marketplace.org",
     "summary": [
-      "주식시장과 실물경제의 괴리에 대해 논의함",
-      "주식시장과 경제가 실제로 일치하는지 의문을 제기함",
-      "경제 지표와 시장 상황의 관계를 조명함"
+      "주식시장과 실물경제는 별개인가에 대한 의문 제기",
+      "주가와 경제 상황의 연관성에 관한 논점",
+      "시장과 경제의 괴리 현상 분석"
     ],
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.5,
-    "type": "해외"
-  },
-  {
-    "title": "The Biggest Economic Risks of 2027 - Council on Foreign Relations",
-    "original_title": "The Biggest Economic Risks of 2027 - Council on Foreign Relations",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBNVnhQZGdlNGhDTF9pVktlR0VrRlhZVEIxdWtOSmMyVmhYRjJaQjRlTXRRZTMxWDRYZzY5TTFqZEJjY1RoVDhEeUt3X1h1MzNDeXl1UnFxM0l1SVBQVXEyaHIzallZeFdnalNIX2lKVFk?oc=5",
-    "publisher": "Council on Foreign Relations",
-    "summary": [
-      "2027년 주요 경제 리스크 분석",
-      "미국 외교협회(CFR)의 경제 전망",
-      "글로벌 거시경제 불확실성 경고"
-    ],
-    "sentiment": "NEGATIVE",
-    "sentiment_score": 0.2,
     "type": "해외"
   }
 ]
