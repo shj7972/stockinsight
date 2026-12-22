@@ -1,28 +1,28 @@
 [
   {
-    "title": "Government Opposed Bank of Korea Relocation a Month Ago - 조선일보",
-    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOLTJNcnF2dHA3STdTZHJnX3MtZFBZTUxxVlhIbW1rWGFyRlNjM2ZrTWdJN3p3Z2NxOVRsZTM5cFpady1uMEVaNTZxNHBVVHBsLVNmLWNqNG5LNUlraU56ZUZpd2dXQkhQdkpWSzJ3Smstc0FtWnA1MjNGUnF4WVJ1RVZXQndNdGJvSU9KdHNB?oc=5",
-    "publisher": "조선일보",
-    "summary": [
-      "정부가 한 달 전 한국은행 이전을 반대함",
-      "조선일보가 관련 소식을 보도함",
-      "한은 이전 논란에 대한 정부 입장이 드러남"
-    ],
-    "sentiment": "NEUTRAL",
-    "sentiment_score": 0.5,
-    "type": "국내"
-  },
-  {
     "title": "이찬진 “단일종목 레버리지, 여전히 후회중…일부 종목 상폐검토” - 서울신문",
     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBrNU82VVNKWFlqa0Y5NV9hQzQwcUZLU3lETmdMMHdCdXp0TUNzQmVOaUs3Y3pHckQzM2ttYlREemxNekJOWEVzRFJyQ0tIbXVfaHJLZk5oZEpGekpzRHJTd2lzdUVaejFDTUZLQTU1bE5xTVE1NHYyOUlB?oc=5",
     "publisher": "서울신문",
     "summary": [
-      "이찬진, 단일종목 레버리지 투자 여전히 후회",
+      "이찬진, 단일종목 레버리지 투자에 대해 여전히 후회 표명",
       "일부 종목에 대한 상장폐지 검토 진행 중",
-      "관련 시장에 대한 우려와 리스크 부각"
+      "서울신문을 통해 관련 입장이 보도됨"
     ],
     "sentiment": "NEGATIVE",
-    "sentiment_score": -0.7,
+    "sentiment_score": 0.2,
+    "type": "국내"
+  },
+  {
+    "title": "반도체 급락, IT 거품 붕괴와 유사…“코스피 4200 열려 있어” - 한겨레",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBIbHBZbTRWN0VscXRQcTFNWVBTSldZRVhrdnBQcENNbDFBR2pNdnRkVzFmT05udFhzREp4ZDNjWWJaU0RVdjh6Vm1SbmRuWW9sSGNGeUNYcDFKc0JpbmF6ZWxKUlZPOG8?oc=5",
+    "publisher": "한겨레",
+    "summary": [
+      "반도체 급락이 과거 IT 거품 붕괴와 유사한 양상",
+      "시장 우려 속에서도 코스피 4200 전망 제기",
+      "한겨레가 보도한 국내 증시 및 반도체 동향"
+    ],
+    "sentiment": "NEUTRAL",
+    "sentiment_score": 0.5,
     "type": "국내"
   },
   {
@@ -30,12 +30,12 @@
     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9nVlRUM2JxUzQ4c1VlWjJFdlhhOTdEMmtielowTU44UHAzWXZzOG9femliRjNEd3Ixek9DeEUtZkdYNFBtUXVxa21acl9wTnlBSmRiSHg2WjZpbmVWWFE?oc=5",
     "publisher": "경향신문",
     "summary": [
-      "한중일 재무장관이 한목소리를 냄",
+      "한·중·일 재무장관 회의 개최",
       "중동 전쟁으로 인한 경제 하방 압력 우려",
-      "경제 리스크에 대한 공동 대응 논의"
+      "3국이 한목소리로 경제 리스크 대응 공감"
     ],
     "sentiment": "NEGATIVE",
-    "sentiment_score": 0.2,
+    "sentiment_score": -0.7,
     "type": "국내"
   },
   {
@@ -44,12 +44,12 @@
     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5vcW9ocmxZRmJYZC1RTDh1YTBhbTFFUFlocW9IWTdhTWFWT1JCZjM0X3BWbXZPT2JSUUFZR3FoR2lhYjkzNnd5V0EyMExmU29tWXNzNW03ck5wNFAySlhPWUF2aVh6RldLMjJKRnVLU2Z4SnAxTmp3SEVjOEwweWc?oc=5",
     "publisher": "Financial Post",
     "summary": [
-      "미국 주식 폭락 시 캐나다 경제에 큰 타격 우려",
-      "미국 시장 하락은 캐나다 금융시장에 직접적 영향",
-      "양국 경제의 밀접한 연관성으로 침체 가능성 증대"
+      "AI 요약 생성 중 오류 발생.",
+      "잠시 후 다시 시도해주세요.",
+      "원문을 확인하세요."
     ],
-    "sentiment": "NEGATIVE",
-    "sentiment_score": -0.85,
+    "sentiment": "Neutral",
+    "sentiment_score": 0,
     "type": "해외"
   },
   {
@@ -60,10 +60,10 @@
     "summary": [
       "2026년은 예상치 못한 사건이 많은 한 해였습니다.",
       "투자자들에게 시장의 회복력을 가르쳐주었습니다.",
-      "인베스코가 전하는 한 해 동안의 투자 교훈입니다."
+      "인베스코가 전하는 한 해 시장 분석 내용입니다."
     ],
-    "sentiment": "POSITIVE",
-    "sentiment_score": 0.7,
+    "sentiment": "NEUTRAL",
+    "sentiment_score": 0.5,
     "type": "해외"
   },
   {
@@ -73,8 +73,8 @@
     "publisher": "Forbes",
     "summary": [
       "2027년 주식시장 변동성 확대 전망",
-      "시장 변동이 실물 경제 침체로 이어지진 않음",
-      "경제 안정을 뒷받침하는 핵심 요인 분석"
+      "시장 변동이 경제 침체로 이어지진 않음",
+      "경제 성장에 대한 긍정적 전망 유지"
     ],
     "sentiment": "POSITIVE",
     "sentiment_score": 0.75,
