@@ -1,15 +1,28 @@
 [
   {
-    "title": "[속보] 금통위, 기준금리 연 3.25%로 인상 결정 - 서울신문",
-    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5zMXNheXBTQjhmdFRlVERFeVJreHZsUGZfNWVSbTA2WFdENzNjTllpSV9TTWhBT1E5SXJDRWkwWVZhRWx3eEljeGs5WVZUWU1QdGtkdjg3SWNLcm1CSXJUbmtQS1RtSFA5X2x6U2d6N2JidVZvWnJSV2FR?oc=5",
+    "title": "Government Opposed Bank of Korea Relocation a Month Ago - 조선일보",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOLTJNcnF2dHA3STdTZHJnX3MtZFBZTUxxVlhIbW1rWGFyRlNjM2ZrTWdJN3p3Z2NxOVRsZTM5cFpady1uMEVaNTZxNHBVVHBsLVNmLWNqNG5LNUlraU56ZUZpd2dXQkhQdkpWSzJ3Smstc0FtWnA1MjNGUnF4WVJ1RVZXQndNdGJvSU9KdHNB?oc=5",
+    "publisher": "조선일보",
+    "summary": [
+      "정부가 한 달 전 한국은행 이전을 반대함",
+      "조선일보가 관련 소식을 보도함",
+      "한은 이전 논란에 대한 정부 입장이 드러남"
+    ],
+    "sentiment": "NEUTRAL",
+    "sentiment_score": 0.5,
+    "type": "국내"
+  },
+  {
+    "title": "이찬진 “단일종목 레버리지, 여전히 후회중…일부 종목 상폐검토” - 서울신문",
+    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBrNU82VVNKWFlqa0Y5NV9hQzQwcUZLU3lETmdMMHdCdXp0TUNzQmVOaUs3Y3pHckQzM2ttYlREemxNekJOWEVzRFJyQ0tIbXVfaHJLZk5oZEpGekpzRHJTd2lzdUVaejFDTUZLQTU1bE5xTVE1NHYyOUlB?oc=5",
     "publisher": "서울신문",
     "summary": [
-      "금융통화위원회 기준금리 인상 결정",
-      "현재 기준금리 연 3.25%로 상향 조정",
-      "서울신문 긴급 속보로 관련 소식 타전"
+      "이찬진, 단일종목 레버리지 투자 여전히 후회",
+      "일부 종목에 대한 상장폐지 검토 진행 중",
+      "관련 시장에 대한 우려와 리스크 부각"
     ],
     "sentiment": "NEGATIVE",
-    "sentiment_score": 0.3,
+    "sentiment_score": -0.7,
     "type": "국내"
   },
   {
@@ -17,22 +30,9 @@
     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9nVlRUM2JxUzQ4c1VlWjJFdlhhOTdEMmtielowTU44UHAzWXZzOG9femliRjNEd3Ixek9DeEUtZkdYNFBtUXVxa21acl9wTnlBSmRiSHg2WjZpbmVWWFE?oc=5",
     "publisher": "경향신문",
     "summary": [
-      "한중일 재무장관이 중동 전쟁에 따른 경제 리스크 우려",
-      "경제 하방 압력 리스크에 대해 한목소리로 공동 대응",
-      "3국 장관들의 긴밀한 경제 협력 및 소통 필요성 강조"
-    ],
-    "sentiment": "NEGATIVE",
-    "sentiment_score": 0.2,
-    "type": "국내"
-  },
-  {
-    "title": "반도체 급락, IT 거품 붕괴와 유사…“코스피 4200 열려 있어” - 한겨레",
-    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBIbHBZbTRWN0VscXRQcTFNWVBTSldZRVhrdnBQcENNbDFBR2pNdnRkVzFmT05udFhzREp4ZDNjWWJaU0RVdjh6Vm1SbmRuWW9sSGNGeUNYcDFKc0JpbmF6ZWxKUlZPOG8?oc=5",
-    "publisher": "한겨레",
-    "summary": [
-      "반도체 급락이 IT 거품 붕괴와 유사한 양상",
-      "코스피 지수가 4200까지 열려 있다는 전망",
-      "증시 변동성 확대에 따른 시장 우려 지속"
+      "한중일 재무장관이 한목소리를 냄",
+      "중동 전쟁으로 인한 경제 하방 압력 우려",
+      "경제 리스크에 대한 공동 대응 논의"
     ],
     "sentiment": "NEGATIVE",
     "sentiment_score": 0.2,
@@ -44,12 +44,12 @@
     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5vcW9ocmxZRmJYZC1RTDh1YTBhbTFFUFlocW9IWTdhTWFWT1JCZjM0X3BWbXZPT2JSUUFZR3FoR2lhYjkzNnd5V0EyMExmU29tWXNzNW03ck5wNFAySlhPWUF2aVh6RldLMjJKRnVLU2Z4SnAxTmp3SEVjOEwweWc?oc=5",
     "publisher": "Financial Post",
     "summary": [
-      "미국 주식 폭락 시 캐나다 경제 타격 우려",
-      "긴밀하게 연결된 양국 금융 시장의 위험성",
-      "캐나다 경제에 미치는 부정적 파급효과 경고"
+      "미국 주식 폭락 시 캐나다 경제에 큰 타격 우려",
+      "미국 시장 하락은 캐나다 금융시장에 직접적 영향",
+      "양국 경제의 밀접한 연관성으로 침체 가능성 증대"
     ],
     "sentiment": "NEGATIVE",
-    "sentiment_score": 0.1,
+    "sentiment_score": -0.85,
     "type": "해외"
   },
   {
@@ -58,26 +58,26 @@
     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZnBfVUM0ZE42R01qWmlZNC1UMGZRVHdFYVp5MDVTeVROdXJYdEtfN3ByaUJwN3ZSdXY1clhacXRrbVBwaEs0R1VuTFNHN1VmczVDUEduS2oyYUhfNjAtNUp5UWpJUGl2UkFRR3dncXBxdXhVUFZyc2xIYUx1bkdYNTQtaDZOeUFpbzY5QV96eEltZEZJU0dQbXd2ZnI?oc=5",
     "publisher": "Invesco",
     "summary": [
-      "2026년은 예상치 못한 변화가 많은 한 해였음",
-      "투자자들은 다양한 시장 충격 속에서 회복력을 입증함",
-      "인베스코가 전하는 2026년 투자 시장의 주요 교훈"
+      "2026년은 예상치 못한 사건이 많은 한 해였습니다.",
+      "투자자들에게 시장의 회복력을 가르쳐주었습니다.",
+      "인베스코가 전하는 한 해 동안의 투자 교훈입니다."
     ],
     "sentiment": "POSITIVE",
-    "sentiment_score": 0.6,
+    "sentiment_score": 0.7,
     "type": "해외"
   },
   {
-    "title": "2027 US Stock Market Outlook: The Year AI Makes It or Breaks It - Morningstar",
-    "original_title": "2027 US Stock Market Outlook: The Year AI Makes It or Breaks It - Morningstar",
-    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRjFDUVNnUktSUXpINmwzZUdGb0pCSjJJN0VBanAyUFpjUUcxT2hyUEdSN1dxSW9WSW1hZG1YQUp4T3NrLVY2UXQzS2ZlX2Q4bWROejNSbm1zVzMwWTZPZ05vbEdUWkk0NDFPWGo5UWF1bjVUeENrQXgxVk11Ym5iUnlhT3RYbXR6a2I3M3lCQU9DMmhqdHpUeW94d2g0cVpEbUo2VWx3?oc=5",
-    "publisher": "Morningstar",
+    "title": "Stock Market Swings Won't Sink The Economy In 2027 — Here's Why - Forbes",
+    "original_title": "Stock Market Swings Won't Sink The Economy In 2027 — Here's Why - Forbes",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdjhTS1RLZUZESXp6azY1T0FDRXM3MVJ5ZWhVMVVlYkxNRERQazZ6R3JCR2szZEo2MHZzaS14UDJwYTBaRGhpUFBjakx0RUx0dnJTaTR4cDl4VTJXN1NHYVp6RFFySkpwMFgwbllBSVNGRVdJWmt4OEJ1T3YyMzVkenRlcU9iZmZta2pSMDA4TmFXT0pLOFU1Vlo2c2FpZDhuTm5pZC1KU0VtOVNDVzh2OUxkank?oc=5",
+    "publisher": "Forbes",
     "summary": [
-      "2027년 미국 주식시장 전망 보고서 발표",
-      "인공지능(AI)이 시장의 성패를 가를 핵심 요인",
-      "모닝스타가 분석한 AI와 증시의 연관성"
+      "2027년 주식시장 변동성 확대 전망",
+      "시장 변동이 실물 경제 침체로 이어지진 않음",
+      "경제 안정을 뒷받침하는 핵심 요인 분석"
     ],
-    "sentiment": "NEUTRAL",
-    "sentiment_score": 0.5,
+    "sentiment": "POSITIVE",
+    "sentiment_score": 0.75,
     "type": "해외"
   }
 ]
