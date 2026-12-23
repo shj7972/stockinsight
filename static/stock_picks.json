@@ -1,6 +1,166 @@
 {
   "picks_history": [
     {
+      "date": "2026-12-23",
+      "generated_at": "2026-12-23T03:05:33",
+      "sector_top3": [
+        [
+          "Materials",
+          NaN
+        ],
+        [
+          "Communication Services",
+          NaN
+        ],
+        [
+          "Energy",
+          NaN
+        ]
+      ],
+      "us_picks": [
+        {
+          "ticker": "MRK",
+          "name": "Merck",
+          "market": "US",
+          "sector": "Healthcare",
+          "entry_price": 136.08,
+          "rsi": 42.2,
+          "bb_pos": 21.6,
+          "vol_ratio": 0.53,
+          "macd_positive": false,
+          "sector_zscore": NaN,
+          "ensemble_score": 0.6793,
+          "model_scores": {
+            "rf": 0.6339,
+            "xgb": 0.9603,
+            "mlp": 0.5739,
+            "lstm": 0.5492
+          },
+          "final_score": 0.7755,
+          "signal_summary": "RSI 중립~반등 · 볼린저 하단 탈출",
+          "current_price": null,
+          "return_pct": null
+        },
+        {
+          "ticker": "CVX",
+          "name": "Chevron",
+          "market": "US",
+          "sector": "Energy",
+          "entry_price": 204.29,
+          "rsi": 46.8,
+          "bb_pos": 42.4,
+          "vol_ratio": 0.77,
+          "macd_positive": false,
+          "sector_zscore": NaN,
+          "ensemble_score": 0.6378,
+          "model_scores": {
+            "rf": 0.7657,
+            "xgb": 0.9647,
+            "mlp": 0.4212,
+            "lstm": 0.3995
+          },
+          "final_score": 0.7465,
+          "signal_summary": "RSI 중립~반등",
+          "current_price": null,
+          "return_pct": null
+        },
+        {
+          "ticker": "INTC",
+          "name": "Intel",
+          "market": "US",
+          "sector": "Technology",
+          "entry_price": 59.2,
+          "rsi": 49.3,
+          "bb_pos": 66.5,
+          "vol_ratio": 0.73,
+          "macd_positive": true,
+          "sector_zscore": NaN,
+          "ensemble_score": 0.6038,
+          "model_scores": {
+            "rf": 0.5573,
+            "xgb": 0.5957,
+            "mlp": 0.4894,
+            "lstm": 0.7728
+          },
+          "final_score": 0.7227,
+          "signal_summary": "RSI 중립~반등 · MACD 골든크로스",
+          "current_price": null,
+          "return_pct": null
+        }
+      ],
+      "kr_picks": [
+        {
+          "ticker": "086520.KQ",
+          "name": "에코프로",
+          "market": "KR",
+          "sector": "Materials",
+          "entry_price": 70100.0,
+          "rsi": 46.8,
+          "bb_pos": 31.2,
+          "vol_ratio": 0.33,
+          "macd_positive": false,
+          "sector_zscore": NaN,
+          "ensemble_score": 0.6366,
+          "model_scores": {
+            "rf": 0.6145,
+            "xgb": 0.9076,
+            "mlp": 0.4338,
+            "lstm": 0.5904
+          },
+          "final_score": 0.7456,
+          "signal_summary": "RSI 중립~반등 · MACD 반등 임박 · 볼린저 하단 탈출",
+          "current_price": null,
+          "return_pct": null
+        },
+        {
+          "ticker": "009150.KS",
+          "name": "삼성전기",
+          "market": "KR",
+          "sector": "Technology",
+          "entry_price": 924500.0,
+          "rsi": 47.2,
+          "bb_pos": 43.3,
+          "vol_ratio": 0.38,
+          "macd_positive": true,
+          "sector_zscore": NaN,
+          "ensemble_score": 0.6327,
+          "model_scores": {
+            "rf": 0.4985,
+            "xgb": 0.8162,
+            "mlp": 0.6087,
+            "lstm": 0.6073
+          },
+          "final_score": 0.7429,
+          "signal_summary": "RSI 중립~반등 · MACD 골든크로스",
+          "current_price": null,
+          "return_pct": null
+        },
+        {
+          "ticker": "035420.KS",
+          "name": "NAVER",
+          "market": "KR",
+          "sector": "Communication Services",
+          "entry_price": 156900.0,
+          "rsi": 44.1,
+          "bb_pos": 37.8,
+          "vol_ratio": 0.33,
+          "macd_positive": true,
+          "sector_zscore": NaN,
+          "ensemble_score": 0.6204,
+          "model_scores": {
+            "rf": 0.6444,
+            "xgb": 0.9008,
+            "mlp": 0.541,
+            "lstm": 0.3954
+          },
+          "final_score": 0.7343,
+          "signal_summary": "RSI 중립~반등 · MACD 골든크로스",
+          "current_price": null,
+          "return_pct": null
+        }
+      ]
+    },
+    {
       "date": "2026-12-22",
       "generated_at": "2026-12-22T03:41:49",
       "sector_top3": [
@@ -955,166 +1115,6 @@
           },
           "final_score": 0.5388,
           "signal_summary": "RSI 중립~반등 · MACD 골든크로스 · 볼린저 하단 탈출 · 섹터 모멘텀 상위 (Z=+2.1)",
-          "current_price": null,
-          "return_pct": null
-        }
-      ]
-    },
-    {
-      "date": "2026-12-11",
-      "generated_at": "2026-12-11T11:55:32",
-      "sector_top3": [
-        [
-          "Communication Services",
-          1.767664459577787
-        ],
-        [
-          "Consumer Staples",
-          0.8233426883651441
-        ],
-        [
-          "Utilities",
-          0.5609267975128592
-        ]
-      ],
-      "us_picks": [
-        {
-          "ticker": "TSLA",
-          "name": "Tesla",
-          "market": "US",
-          "sector": "Consumer Discretionary",
-          "entry_price": 347.87,
-          "rsi": 38.1,
-          "bb_pos": 11.0,
-          "vol_ratio": 0.93,
-          "macd_positive": false,
-          "sector_zscore": -0.34,
-          "ensemble_score": 0.7298,
-          "model_scores": {
-            "rf": 0.7596,
-            "xgb": 0.9281,
-            "mlp": 0.6168,
-            "lstm": 0.6148
-          },
-          "final_score": 0.6356,
-          "signal_summary": "RSI 과매도 진입 · 볼린저 하단 근접",
-          "current_price": null,
-          "return_pct": null
-        },
-        {
-          "ticker": "XOM",
-          "name": "ExxonMobil",
-          "market": "US",
-          "sector": "Energy",
-          "entry_price": 161.01,
-          "rsi": 43.1,
-          "bb_pos": 41.2,
-          "vol_ratio": 0.82,
-          "macd_positive": true,
-          "sector_zscore": 0.0,
-          "ensemble_score": 0.6818,
-          "model_scores": {
-            "rf": 0.6895,
-            "xgb": 0.8568,
-            "mlp": 0.5227,
-            "lstm": 0.6583
-          },
-          "final_score": 0.6275,
-          "signal_summary": "RSI 중립~반등 · MACD 골든크로스",
-          "current_price": null,
-          "return_pct": null
-        },
-        {
-          "ticker": "MRK",
-          "name": "Merck",
-          "market": "US",
-          "sector": "Healthcare",
-          "entry_price": 139.48,
-          "rsi": 43.9,
-          "bb_pos": 38.1,
-          "vol_ratio": 0.87,
-          "macd_positive": true,
-          "sector_zscore": -0.12,
-          "ensemble_score": 0.6109,
-          "model_scores": {
-            "rf": 0.6216,
-            "xgb": 0.7443,
-            "mlp": 0.4727,
-            "lstm": 0.6052
-          },
-          "final_score": 0.5685,
-          "signal_summary": "RSI 중립~반등 · MACD 골든크로스",
-          "current_price": null,
-          "return_pct": null
-        }
-      ],
-      "kr_picks": [
-        {
-          "ticker": "034730.KS",
-          "name": "SK",
-          "market": "KR",
-          "sector": "Industrials",
-          "entry_price": 572000.0,
-          "rsi": 58.0,
-          "bb_pos": 73.4,
-          "vol_ratio": 0.98,
-          "macd_positive": true,
-          "sector_zscore": -0.05,
-          "ensemble_score": 0.6673,
-          "model_scores": {
-            "rf": 0.7162,
-            "xgb": 0.9822,
-            "mlp": 0.4765,
-            "lstm": 0.4942
-          },
-          "final_score": 0.6135,
-          "signal_summary": "MACD 골든크로스",
-          "current_price": null,
-          "return_pct": null
-        },
-        {
-          "ticker": "086790.KS",
-          "name": "하나금융지주",
-          "market": "KR",
-          "sector": "Financials",
-          "entry_price": 114000.0,
-          "rsi": 37.6,
-          "bb_pos": 0.0,
-          "vol_ratio": 1.54,
-          "macd_positive": false,
-          "sector_zscore": -0.65,
-          "ensemble_score": 0.6444,
-          "model_scores": {
-            "rf": 0.7479,
-            "xgb": 0.9629,
-            "mlp": 0.3735,
-            "lstm": 0.4934
-          },
-          "final_score": 0.5525,
-          "signal_summary": "RSI 과매도 진입 · MACD 반등 임박 · 볼린저 하단 근접 · 거래량 증가세",
-          "current_price": null,
-          "return_pct": null
-        },
-        {
-          "ticker": "086520.KQ",
-          "name": "에코프로",
-          "market": "KR",
-          "sector": "Materials",
-          "entry_price": 70000.0,
-          "rsi": 47.4,
-          "bb_pos": 47.6,
-          "vol_ratio": 0.81,
-          "macd_positive": true,
-          "sector_zscore": -0.3,
-          "ensemble_score": 0.6003,
-          "model_scores": {
-            "rf": 0.4856,
-            "xgb": 0.7088,
-            "mlp": 0.4025,
-            "lstm": 0.8042
-          },
-          "final_score": 0.5476,
-          "signal_summary": "RSI 중립~반등 · MACD 골든크로스",
           "current_price": null,
           "return_pct": null
         }
