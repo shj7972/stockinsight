@@ -6,23 +6,10 @@
     "summary": [
       "이찬진, 단일종목 레버리지 투자에 대해 여전히 후회 표명",
       "일부 종목에 대한 상장폐지 검토 진행 중",
-      "서울신문을 통해 관련 입장이 보도됨"
+      "서울신문이 보도한 관련 시장 이슈"
     ],
     "sentiment": "NEGATIVE",
     "sentiment_score": 0.2,
-    "type": "국내"
-  },
-  {
-    "title": "반도체 급락, IT 거품 붕괴와 유사…“코스피 4200 열려 있어” - 한겨레",
-    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBIbHBZbTRWN0VscXRQcTFNWVBTSldZRVhrdnBQcENNbDFBR2pNdnRkVzFmT05udFhzREp4ZDNjWWJaU0RVdjh6Vm1SbmRuWW9sSGNGeUNYcDFKc0JpbmF6ZWxKUlZPOG8?oc=5",
-    "publisher": "한겨레",
-    "summary": [
-      "반도체 급락이 과거 IT 거품 붕괴와 유사한 양상",
-      "시장 우려 속에서도 코스피 4200 전망 제기",
-      "한겨레가 보도한 국내 증시 및 반도체 동향"
-    ],
-    "sentiment": "NEUTRAL",
-    "sentiment_score": 0.5,
     "type": "국내"
   },
   {
@@ -30,54 +17,25 @@
     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9nVlRUM2JxUzQ4c1VlWjJFdlhhOTdEMmtielowTU44UHAzWXZzOG9femliRjNEd3Ixek9DeEUtZkdYNFBtUXVxa21acl9wTnlBSmRiSHg2WjZpbmVWWFE?oc=5",
     "publisher": "경향신문",
     "summary": [
-      "한·중·일 재무장관 회의 개최",
-      "중동 전쟁으로 인한 경제 하방 압력 우려",
-      "3국이 한목소리로 경제 리스크 대응 공감"
+      "한중일 재무장관이 한목소리를 냈습니다.",
+      "중동 전쟁으로 인한 경제 하방 압력을 우려했습니다.",
+      "경제 리스크 대응에 대한 협력을 논의했습니다."
     ],
     "sentiment": "NEGATIVE",
     "sentiment_score": -0.7,
     "type": "국내"
   },
   {
-    "title": "Posthaste: What a U.S. stock meltdown could do to Canada’s economy — and it’s not pretty - Financial Post",
-    "original_title": "Posthaste: What a U.S. stock meltdown could do to Canada’s economy — and it’s not pretty - Financial Post",
-    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5vcW9ocmxZRmJYZC1RTDh1YTBhbTFFUFlocW9IWTdhTWFWT1JCZjM0X3BWbXZPT2JSUUFZR3FoR2lhYjkzNnd5V0EyMExmU29tWXNzNW03ck5wNFAySlhPWUF2aVh6RldLMjJKRnVLU2Z4SnAxTmp3SEVjOEwweWc?oc=5",
-    "publisher": "Financial Post",
+    "title": "Will North Korea Issue Green Bonds?... “Actively Promoting Green Finance for Green Economic Development” - NK경제",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9YTFpNV0RhWmFKOXVaY1BOUFRDOXJDSGpsVFZFWk42LUhVd1BVN1lNa25YT2RqZEJsajFqNEltSzZiTEJFRmVPendzNEZDWWd2NGtudmJxR0tuN3hfZkZUdk5UOTIxZldmcWfSAW5BVV95cUxOUFJTaTdZZ2dBV0FsOXktc29rRi1qNkdKMDVZUUVSQVRkN09Od2hmZDY5TG5LR0poUHBqaXJSM3Q2TUwydXFTY1ZCUUs4LVVvMWZkRlhYTGEwNDliNFVRcWVRbXZMa0lNaG54cVZfdw?oc=5",
+    "publisher": "NK경제",
     "summary": [
-      "AI 요약 생성 중 오류 발생.",
-      "잠시 후 다시 시도해주세요.",
-      "원문을 확인하세요."
-    ],
-    "sentiment": "Neutral",
-    "sentiment_score": 0,
-    "type": "해외"
-  },
-  {
-    "title": "A year of surprises: What 2026 taught investors about resilience - Invesco",
-    "original_title": "A year of surprises: What 2026 taught investors about resilience - Invesco",
-    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZnBfVUM0ZE42R01qWmlZNC1UMGZRVHdFYVp5MDVTeVROdXJYdEtfN3ByaUJwN3ZSdXY1clhacXRrbVBwaEs0R1VuTFNHN1VmczVDUEduS2oyYUhfNjAtNUp5UWpJUGl2UkFRR3dncXBxdXhVUFZyc2xIYUx1bkdYNTQtaDZOeUFpbzY5QV96eEltZEZJU0dQbXd2ZnI?oc=5",
-    "publisher": "Invesco",
-    "summary": [
-      "2026년은 예상치 못한 사건이 많은 한 해였습니다.",
-      "투자자들에게 시장의 회복력을 가르쳐주었습니다.",
-      "인베스코가 전하는 한 해 시장 분석 내용입니다."
+      "북한의 그린본드 발행 가능성에 대한 관심 집중",
+      "녹색 경제 발전을 위한 녹색 금융 적극 추진 중",
+      "북한 매체를 통해 보도된 친환경 금융 정책 동향"
     ],
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.5,
-    "type": "해외"
-  },
-  {
-    "title": "Stock Market Swings Won't Sink The Economy In 2027 — Here's Why - Forbes",
-    "original_title": "Stock Market Swings Won't Sink The Economy In 2027 — Here's Why - Forbes",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdjhTS1RLZUZESXp6azY1T0FDRXM3MVJ5ZWhVMVVlYkxNRERQazZ6R3JCR2szZEo2MHZzaS14UDJwYTBaRGhpUFBjakx0RUx0dnJTaTR4cDl4VTJXN1NHYVp6RFFySkpwMFgwbllBSVNGRVdJWmt4OEJ1T3YyMzVkenRlcU9iZmZta2pSMDA4TmFXT0pLOFU1Vlo2c2FpZDhuTm5pZC1KU0VtOVNDVzh2OUxkank?oc=5",
-    "publisher": "Forbes",
-    "summary": [
-      "2027년 주식시장 변동성 확대 전망",
-      "시장 변동이 경제 침체로 이어지진 않음",
-      "경제 성장에 대한 긍정적 전망 유지"
-    ],
-    "sentiment": "POSITIVE",
-    "sentiment_score": 0.75,
-    "type": "해외"
+    "type": "국내"
   }
 ]
