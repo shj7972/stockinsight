@@ -4,9 +4,22 @@
     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBrNU82VVNKWFlqa0Y5NV9hQzQwcUZLU3lETmdMMHdCdXp0TUNzQmVOaUs3Y3pHckQzM2ttYlREemxNekJOWEVzRFJyQ0tIbXVfaHJLZk5oZEpGekpzRHJTd2lzdUVaejFDTUZLQTU1bE5xTVE1NHYyOUlB?oc=5",
     "publisher": "서울신문",
     "summary": [
-      "이찬진 대표, 단일종목 레버리지 투자 후회",
+      "이찬진, 단일종목 레버리지 투자 여전히 후회",
       "일부 종목에 대한 상장폐지 검토 진행 중",
-      "관련 시장에 대한 우려와 주의 필요"
+      "관련 시장에 대한 우려와 리스크 부각"
+    ],
+    "sentiment": "NEGATIVE",
+    "sentiment_score": -0.7,
+    "type": "국내"
+  },
+  {
+    "title": "Korea·China·Japan finance ministers speak with one voice on “downward economic pressure risks stemming from the Middle East war” - 경향신문",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9nVlRUM2JxUzQ4c1VlWjJFdlhhOTdEMmtielowTU44UHAzWXZzOG9femliRjNEd3Ixek9DeEUtZkdYNFBtUXVxa21acl9wTnlBSmRiSHg2WjZpbmVWWFE?oc=5",
+    "publisher": "경향신문",
+    "summary": [
+      "한중일 재무장관이 한목소리를 냈습니다.",
+      "중동 전쟁으로 인한 경제 하방 압력을 우려했습니다.",
+      "경제 리스크에 대한 공동 대응을 논의했습니다."
     ],
     "sentiment": "NEGATIVE",
     "sentiment_score": 0.2,
@@ -17,25 +30,12 @@
     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBIbHBZbTRWN0VscXRQcTFNWVBTSldZRVhrdnBQcENNbDFBR2pNdnRkVzFmT05udFhzREp4ZDNjWWJaU0RVdjh6Vm1SbmRuWW9sSGNGeUNYcDFKc0JpbmF6ZWxKUlZPOG8?oc=5",
     "publisher": "한겨레",
     "summary": [
-      "반도체 급락은 과거 IT 거품 붕괴와 유사",
-      "증권가에서는 코스피 4200 전망 제기",
-      "시장 변동성 확대에 따른 분석 주목"
+      "반도체 급락이 IT 거품 붕괴와 유사하다는 분석",
+      "향후 코스피 4200선 도달 가능성 열려 있음",
+      "반도체 시장 변동성과 증시 전망에 대한 보도"
     ],
-    "sentiment": "NEUTRAL",
-    "sentiment_score": 0.5,
-    "type": "국내"
-  },
-  {
-    "title": "[속보] 금통위, 기준금리 연 3.25%로 인상 결정 - 서울신문",
-    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5zMXNheXBTQjhmdFRlVERFeVJreHZsUGZfNWVSbTA2WFdENzNjTllpSV9TTWhBT1E5SXJDRWkwWVZhRWx3eEljeGs5WVZUWU1QdGtkdjg3SWNLcm1CSXJUbmtQS1RtSFA5X2x6U2d6N2JidVZvWnJSV2FR?oc=5",
-    "publisher": "서울신문",
-    "summary": [
-      "한국은행 금융통화위원회 개최",
-      "기준금리 연 3.25%로 인상 결정",
-      "통화 긴축 기조 지속 유지"
-    ],
-    "sentiment": "NEGATIVE",
-    "sentiment_score": -0.6,
+    "sentiment": "POSITIVE",
+    "sentiment_score": 0.6,
     "type": "국내"
   },
   {
@@ -44,40 +44,40 @@
     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRkh3N2FNMUlBWm9nSTJVYlRjeUpiUGlZYm9BZ1ozVXhkMFFzRU02VFVzejBEYlBkMW40dFl4WUxvUEd4N25WVUttTGUzbE9nY0lLZkZPMFFqSWl4cVhWcVZHd1l4QW1scnNYREZJWkZmSUNocVkyeThEbUVEYmR4MEwwZVEwMGdyS2w4WTVuRTZkSmNsS1VWeVpOSWlNRWk0a3ZUMXRyRzlwVEE?oc=5",
     "publisher": "Reuters",
     "summary": [
-      "월스트리트는 엔비디아 강세로 상승 마감했습니다.",
-      "인플레이션 데이터로 인해 시장은 변동성을 보였습니다.",
-      "투자자들은 경제 지표 발표에 신중한 태도를 유지했습니다."
+      "엔비디아 힘입어 월스트리트 상승 마감",
+      "인플레이션 데이터로 인해 시장 거래 혼조세",
+      "경제 지표 발표에 투자자들 경계감 확산"
     ],
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.5,
     "type": "해외"
   },
   {
-    "title": "US Stock Market Futures Hold Gains As US Economy Grows 4.3%, Jobless Claims Stay Low - NDTV Profit",
-    "original_title": "US Stock Market Futures Hold Gains As US Economy Grows 4.3%, Jobless Claims Stay Low - NDTV Profit",
-    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQajhtcGVRNnNrQ1lqdzhTQ3FnYUYxTmhuSFRGakg0dXJQUWtJb25RMENnVDZpN0x0RUNHUHdCVjJsTHBtdW9DUFVLWFRPUzl3ZHFRLW4yMG0wZTZLbnRsWkFqLUhSb0NUaHJiRklsbVM0X0ZPM3lZQU52bXEzOEdNc1V2aVdWeDZvbUY3bmlGbFZZeE9CQUctNmJEQ0tRdm5MeGwzZ00weWxBTkN6OHEwUThuTi1fS25CYTFSeFJ6enZiSmxx0gHMAUFVX3lxTFBlaVp1SEZGYy1lRDF4b2Rmcl9tYTNKaU4teXNFOWE5RFBHdHFWYm1UNWxtSTlPdTRfZ2JkQVpUeWs4ODU3MGxjOU9LNlZlMTR1dkVacEtGXzhtS2dzRkdrbndua1ZNYVNFWVhXSkxHVl82SndmYzhUdDZJNVRXYnpqZE1lODViR0JxemdVVWlsVlVWQTJhUk1RQWdsSTFzRG1zbFFROEZQSlNxM3d1RkhPZmd1eGhXaHB4cDlGaFpoNEkxbjdQamZ5RFBBWg?oc=5",
-    "publisher": "NDTV Profit",
+    "title": "A Brief Look At 2027: The U.S. Economy And Stock / Bond Market Expectations - Seeking Alpha",
+    "original_title": "A Brief Look At 2027: The U.S. Economy And Stock / Bond Market Expectations - Seeking Alpha",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdmZsYS15RVdaVERIVTZZTkdaWFNkeFBCWFJTUmpiSE1Cd3dLTHRSRHh4NzRWNll4VVdWNExkbFhFRTk2R0I1SndfcFBtTUt6aTZNdm9Sa2JqdWdUQmljb29tcnpzZjlrVW0xMGNXNGhfVTdxWlRpLTZwaHVPQXpRaFhxbEMzd202Uko0RGMxeVdxbHRsMEZHSk1RYmVoMVNOZkVB?oc=5",
+    "publisher": "Seeking Alpha",
     "summary": [
-      "미국 주식 시장 선물 지수 상승세 유지",
-      "미국 경제 성장률 4.3% 기록",
-      "실업수당 청구 건수 낮은 수준 유지"
+      "2027년 미국 경제 전망 분석",
+      "주식 및 채권 시장 기대치 조망",
+      "seeking alpha 기사 내용 요약"
     ],
-    "sentiment": "POSITIVE",
-    "sentiment_score": 0.85,
+    "sentiment": "NEUTRAL",
+    "sentiment_score": 0.5,
     "type": "해외"
   },
   {
-    "title": "Posthaste: What a U.S. stock meltdown could do to Canada’s economy — and it’s not pretty - Financial Post",
-    "original_title": "Posthaste: What a U.S. stock meltdown could do to Canada’s economy — and it’s not pretty - Financial Post",
-    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5vcW9ocmxZRmJYZC1RTDh1YTBhbTFFUFlocW9IWTdhTWFWT1JCZjM0X3BWbXZPT2JSUUFZR3FoR2lhYjkzNnd5V0EyMExmU29tWXNzNW03ck5wNFAySlhPWUF2aVh6RldLMjJKRnVLU2Z4SnAxTmp3SEVjOEwweWc?oc=5",
-    "publisher": "Financial Post",
+    "title": "US Consumer Confidence - The Conference Board",
+    "original_title": "US Consumer Confidence - The Conference Board",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE55NEtKdEpyWFB2eWJwRlBkWGlkZFlMdXA3MENDbkRqLXJwa1RBNC1DZVMyajMxWXlab0VYbWFyT0Mzc3p2UHlOOU1jVG5DZkNkeFNxcnRBZHdub1dpa0hiNWNpRTZkLXhNcHdVNw?oc=5",
+    "publisher": "The Conference Board",
     "summary": [
-      "미국 주식 폭락 시 캐나다 경제에 큰 악영향",
-      "긴밀하게 연결된 양국 경제의 취약성 부각",
-      "투자자와 금융시장의 심각한 우려 고조"
+      "미국 소비자 신뢰지수 발표됨",
+      "컨퍼런스 보드 경제 지표",
+      "시장 경제 심리 반영 지표"
     ],
-    "sentiment": "NEGATIVE",
-    "sentiment_score": -0.85,
+    "sentiment": "NEUTRAL",
+    "sentiment_score": 0.5,
     "type": "해외"
   }
 ]
