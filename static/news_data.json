@@ -13,29 +13,29 @@
     "type": "국내"
   },
   {
-    "title": "Korea·China·Japan finance ministers speak with one voice on “downward economic pressure risks stemming from the Middle East war” - 경향신문",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9nVlRUM2JxUzQ4c1VlWjJFdlhhOTdEMmtielowTU44UHAzWXZzOG9femliRjNEd3Ixek9DeEUtZkdYNFBtUXVxa21acl9wTnlBSmRiSHg2WjZpbmVWWFE?oc=5",
-    "publisher": "경향신문",
+    "title": "내년 ‘9천피’ 다시 볼 수 있나요?…반도체 잘나가도 주가 반영 미지수 - 한겨레",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE02QmEwV2NpdGx1bi1zc3Bnd21hOUdSbVNPM2pNX3NlcENfTzFlYU1QZktnS0QxaHRzS0ZKOEtTcUdtaEVyS29zSVJ2b2xwaFQtR2Vsakd3V2dFTVNGaUVlYkF1Q2NfVkk?oc=5",
+    "publisher": "한겨레",
     "summary": [
-      "한중일 재무장관이 한목소리를 냈습니다.",
-      "중동 전쟁으로 인한 경제 하방 압력을 우려했습니다.",
-      "경제 리스크에 대한 공동 대응을 논의했습니다."
+      "내년 코스피 9천피 달성 가능성에 대한 의문 제기",
+      "반도체 실적이 좋아도 주가에 반영될지 미지수임",
+      "증시 전망과 실적 반영 간의 괴리 가능성 시사"
     ],
-    "sentiment": "NEGATIVE",
-    "sentiment_score": 0.2,
+    "sentiment": "NEUTRAL",
+    "sentiment_score": 0.5,
     "type": "국내"
   },
   {
-    "title": "반도체 급락, IT 거품 붕괴와 유사…“코스피 4200 열려 있어” - 한겨레",
-    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBIbHBZbTRWN0VscXRQcTFNWVBTSldZRVhrdnBQcENNbDFBR2pNdnRkVzFmT05udFhzREp4ZDNjWWJaU0RVdjh6Vm1SbmRuWW9sSGNGeUNYcDFKc0JpbmF6ZWxKUlZPOG8?oc=5",
+    "title": "가입자 3500만 실손보험…내년 평균 9.2% 오른다 - 한겨레",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1FZnVQd3cxaE1aeWJfRDJlTjRLMnpxbEVBRktuOERWV1laMUVPaW82cHJfQ1pNRjFqQmRMQ3AxQ0IxVzdMeWEtOFg4U3FoTlFWd05GcWJVa0l0N29UV0lnU3ktUzd2NlU?oc=5",
     "publisher": "한겨레",
     "summary": [
-      "반도체 급락이 IT 거품 붕괴와 유사하다는 분석",
-      "향후 코스피 4200선 도달 가능성 열려 있음",
-      "반도체 시장 변동성과 증시 전망에 대한 보도"
+      "가입자 3500만 명의 실손보험료 인상 예정",
+      "내년 실손보험료 평균 9.2% 상승할 전망",
+      "보험 소비자들의 경제적 부담 가중 우려"
     ],
-    "sentiment": "POSITIVE",
-    "sentiment_score": 0.6,
+    "sentiment": "NEGATIVE",
+    "sentiment_score": 0.2,
     "type": "국내"
   },
   {
@@ -44,9 +44,9 @@
     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRkh3N2FNMUlBWm9nSTJVYlRjeUpiUGlZYm9BZ1ozVXhkMFFzRU02VFVzejBEYlBkMW40dFl4WUxvUEd4N25WVUttTGUzbE9nY0lLZkZPMFFqSWl4cVhWcVZHd1l4QW1scnNYREZJWkZmSUNocVkyeThEbUVEYmR4MEwwZVEwMGdyS2w4WTVuRTZkSmNsS1VWeVpOSWlNRWk0a3ZUMXRyRzlwVEE?oc=5",
     "publisher": "Reuters",
     "summary": [
-      "엔비디아 힘입어 월스트리트 상승 마감",
-      "인플레이션 데이터로 인해 시장 거래 혼조세",
-      "경제 지표 발표에 투자자들 경계감 확산"
+      "월스트리트는 엔비디아 강세로 상승 마감함",
+      "인플레이션 지표 발표로 인해 시장은 혼조세 보임",
+      "투자자들은 경제 데이터에 대해 경계감을 유지함"
     ],
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.5,
@@ -59,8 +59,8 @@
     "publisher": "Seeking Alpha",
     "summary": [
       "2027년 미국 경제 전망 분석",
-      "주식 및 채권 시장 기대치 조망",
-      "seeking alpha 기사 내용 요약"
+      "주식 시장에 대한 기대치 평가",
+      "채권 시장 동향 및 전망 고찰"
     ],
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.5,
@@ -72,9 +72,9 @@
     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE55NEtKdEpyWFB2eWJwRlBkWGlkZFlMdXA3MENDbkRqLXJwa1RBNC1DZVMyajMxWXlab0VYbWFyT0Mzc3p2UHlOOU1jVG5DZkNkeFNxcnRBZHdub1dpa0hiNWNpRTZkLXhNcHdVNw?oc=5",
     "publisher": "The Conference Board",
     "summary": [
-      "미국 소비자 신뢰지수 발표됨",
+      "미국 소비자 신뢰지수 발표",
       "컨퍼런스 보드 경제 지표",
-      "시장 경제 심리 반영 지표"
+      "소비자 심리 동향 점검"
     ],
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.5,
