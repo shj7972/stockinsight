@@ -1,41 +1,41 @@
 [
   {
-    "title": "이찬진 “단일종목 레버리지, 여전히 후회중…일부 종목 상폐검토” - 서울신문",
-    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBrNU82VVNKWFlqa0Y5NV9hQzQwcUZLU3lETmdMMHdCdXp0TUNzQmVOaUs3Y3pHckQzM2ttYlREemxNekJOWEVzRFJyQ0tIbXVfaHJLZk5oZEpGekpzRHJTd2lzdUVaejFDTUZLQTU1bE5xTVE1NHYyOUlB?oc=5",
-    "publisher": "서울신문",
-    "summary": [
-      "이찬진, 단일종목 레버리지 투자 여전히 후회",
-      "일부 종목에 대한 상장폐지 검토 진행 중",
-      "관련 시장에 대한 우려와 리스크 부각"
-    ],
-    "sentiment": "NEGATIVE",
-    "sentiment_score": -0.7,
-    "type": "국내"
-  },
-  {
     "title": "내년 ‘9천피’ 다시 볼 수 있나요?…반도체 잘나가도 주가 반영 미지수 - 한겨레",
     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE02QmEwV2NpdGx1bi1zc3Bnd21hOUdSbVNPM2pNX3NlcENfTzFlYU1QZktnS0QxaHRzS0ZKOEtTcUdtaEVyS29zSVJ2b2xwaFQtR2Vsakd3V2dFTVNGaUVlYkF1Q2NfVkk?oc=5",
     "publisher": "한겨레",
     "summary": [
       "내년 코스피 9천피 달성 가능성에 대한 의문 제기",
       "반도체 실적이 좋아도 주가에 반영될지 미지수임",
-      "증시 전망과 실적 반영 간의 괴리 가능성 시사"
+      "현재 시장 상황과 향후 주가 흐름에 대한 분석 보도"
     ],
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.5,
     "type": "국내"
   },
   {
-    "title": "가입자 3500만 실손보험…내년 평균 9.2% 오른다 - 한겨레",
-    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1FZnVQd3cxaE1aeWJfRDJlTjRLMnpxbEVBRktuOERWV1laMUVPaW82cHJfQ1pNRjFqQmRMQ3AxQ0IxVzdMeWEtOFg4U3FoTlFWd05GcWJVa0l0N29UV0lnU3ktUzd2NlU?oc=5",
-    "publisher": "한겨레",
+    "title": "Korea·China·Japan finance ministers speak with one voice on “downward economic pressure risks stemming from the Middle East war” - 경향신문",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9nVlRUM2JxUzQ4c1VlWjJFdlhhOTdEMmtielowTU44UHAzWXZzOG9femliRjNEd3Ixek9DeEUtZkdYNFBtUXVxa21acl9wTnlBSmRiSHg2WjZpbmVWWFE?oc=5",
+    "publisher": "경향신문",
     "summary": [
-      "가입자 3500만 명의 실손보험료 인상 예정",
-      "내년 실손보험료 평균 9.2% 상승할 전망",
-      "보험 소비자들의 경제적 부담 가중 우려"
+      "한중일 재무장관이 한목소리를 냈습니다.",
+      "중동 전쟁으로 인한 경제 하방 압력을 우려했습니다.",
+      "경제 리스크 대응에 대한 협력을 논의했습니다."
     ],
     "sentiment": "NEGATIVE",
-    "sentiment_score": 0.2,
+    "sentiment_score": -0.7,
+    "type": "국내"
+  },
+  {
+    "title": "[속보] 금통위, 기준금리 연 3.25%로 인상 결정 - 서울신문",
+    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5zMXNheXBTQjhmdFRlVERFeVJreHZsUGZfNWVSbTA2WFdENzNjTllpSV9TTWhBT1E5SXJDRWkwWVZhRWx3eEljeGs5WVZUWU1QdGtkdjg3SWNLcm1CSXJUbmtQS1RtSFA5X2x6U2d6N2JidVZvWnJSV2FR?oc=5",
+    "publisher": "서울신문",
+    "summary": [
+      "금융통화위원회가 기준금리 인상을 단행함",
+      "현재 기준금리는 연 3.25%로 결정됨",
+      "서울신문이 관련 소식을 긴급 속보로 보도함"
+    ],
+    "sentiment": "NEGATIVE",
+    "sentiment_score": -0.6,
     "type": "국내"
   },
   {
@@ -44,23 +44,9 @@
     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRkh3N2FNMUlBWm9nSTJVYlRjeUpiUGlZYm9BZ1ozVXhkMFFzRU02VFVzejBEYlBkMW40dFl4WUxvUEd4N25WVUttTGUzbE9nY0lLZkZPMFFqSWl4cVhWcVZHd1l4QW1scnNYREZJWkZmSUNocVkyeThEbUVEYmR4MEwwZVEwMGdyS2w4WTVuRTZkSmNsS1VWeVpOSWlNRWk0a3ZUMXRyRzlwVEE?oc=5",
     "publisher": "Reuters",
     "summary": [
-      "월스트리트는 엔비디아 강세로 상승 마감함",
-      "인플레이션 지표 발표로 인해 시장은 혼조세 보임",
-      "투자자들은 경제 데이터에 대해 경계감을 유지함"
-    ],
-    "sentiment": "NEUTRAL",
-    "sentiment_score": 0.5,
-    "type": "해외"
-  },
-  {
-    "title": "A Brief Look At 2027: The U.S. Economy And Stock / Bond Market Expectations - Seeking Alpha",
-    "original_title": "A Brief Look At 2027: The U.S. Economy And Stock / Bond Market Expectations - Seeking Alpha",
-    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdmZsYS15RVdaVERIVTZZTkdaWFNkeFBCWFJTUmpiSE1Cd3dLTHRSRHh4NzRWNll4VVdWNExkbFhFRTk2R0I1SndfcFBtTUt6aTZNdm9Sa2JqdWdUQmljb29tcnpzZjlrVW0xMGNXNGhfVTdxWlRpLTZwaHVPQXpRaFhxbEMzd202Uko0RGMxeVdxbHRsMEZHSk1RYmVoMVNOZkVB?oc=5",
-    "publisher": "Seeking Alpha",
-    "summary": [
-      "2027년 미국 경제 전망 분석",
-      "주식 시장에 대한 기대치 평가",
-      "채권 시장 동향 및 전망 고찰"
+      "엔비디아 힘입어 월스트리트 상승 마감",
+      "인플레이션 데이터로 인해 시장 거래 혼조세",
+      "경제 지표 발표에 투자자들 신중한 태도"
     ],
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.5,
@@ -74,7 +60,21 @@
     "summary": [
       "미국 소비자 신뢰지수 발표",
       "컨퍼런스 보드 경제 지표",
-      "소비자 심리 동향 점검"
+      "소비자 경제 심리 반영"
+    ],
+    "sentiment": "NEUTRAL",
+    "sentiment_score": 0.5,
+    "type": "해외"
+  },
+  {
+    "title": "A year of surprises: What 2026 taught investors about resilience - Invesco",
+    "original_title": "A year of surprises: What 2026 taught investors about resilience - Invesco",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZnBfVUM0ZE42R01qWmlZNC1UMGZRVHdFYVp5MDVTeVROdXJYdEtfN3ByaUJwN3ZSdXY1clhacXRrbVBwaEs0R1VuTFNHN1VmczVDUEduS2oyYUhfNjAtNUp5UWpJUGl2UkFRR3dncXBxdXhVUFZyc2xIYUx1bkdYNTQtaDZOeUFpbzY5QV96eEltZEZJU0dQbXd2ZnI?oc=5",
+    "publisher": "Invesco",
+    "summary": [
+      "2026년은 예상치 못한 사건이 많은 한 해였다.",
+      "투자자들은 다양한 시장 충격에 대한 회복력을 입증했다.",
+      "인베스코가 2026년 시장 교훈을 분석했다."
     ],
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.5,
