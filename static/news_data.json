@@ -4,9 +4,9 @@
     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE02QmEwV2NpdGx1bi1zc3Bnd21hOUdSbVNPM2pNX3NlcENfTzFlYU1QZktnS0QxaHRzS0ZKOEtTcUdtaEVyS29zSVJ2b2xwaFQtR2Vsakd3V2dFTVNGaUVlYkF1Q2NfVkk?oc=5",
     "publisher": "한겨레",
     "summary": [
-      "내년 코스피 9천피 달성 가능성에 대한 의문 제기",
-      "반도체 실적이 좋아도 주가에 반영될지 미지수임",
-      "현재 시장 상황과 향후 주가 흐름에 대한 분석 보도"
+      "내년 주식시장에서 9천피 재등장 여부 관심 집중",
+      "반도체 실적 호조에도 주가 반영 여부는 불투명함",
+      "전문가들 사이에서 주가 상승에 대한 신중론 제기"
     ],
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.5,
@@ -22,7 +22,7 @@
       "경제 리스크 대응에 대한 협력을 논의했습니다."
     ],
     "sentiment": "NEGATIVE",
-    "sentiment_score": -0.7,
+    "sentiment_score": 0.2,
     "type": "국내"
   },
   {
@@ -30,9 +30,9 @@
     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5zMXNheXBTQjhmdFRlVERFeVJreHZsUGZfNWVSbTA2WFdENzNjTllpSV9TTWhBT1E5SXJDRWkwWVZhRWx3eEljeGs5WVZUWU1QdGtkdjg3SWNLcm1CSXJUbmtQS1RtSFA5X2x6U2d6N2JidVZvWnJSV2FR?oc=5",
     "publisher": "서울신문",
     "summary": [
-      "금융통화위원회가 기준금리 인상을 단행함",
-      "현재 기준금리는 연 3.25%로 결정됨",
-      "서울신문이 관련 소식을 긴급 속보로 보도함"
+      "한국은행 금융통화위원회 개최",
+      "기준금리 연 3.25%로 인상",
+      "통화 긴축 기조 지속 유지"
     ],
     "sentiment": "NEGATIVE",
     "sentiment_score": -0.6,
@@ -44,9 +44,9 @@
     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRkh3N2FNMUlBWm9nSTJVYlRjeUpiUGlZYm9BZ1ozVXhkMFFzRU02VFVzejBEYlBkMW40dFl4WUxvUEd4N25WVUttTGUzbE9nY0lLZkZPMFFqSWl4cVhWcVZHd1l4QW1scnNYREZJWkZmSUNocVkyeThEbUVEYmR4MEwwZVEwMGdyS2w4WTVuRTZkSmNsS1VWeVpOSWlNRWk0a3ZUMXRyRzlwVEE?oc=5",
     "publisher": "Reuters",
     "summary": [
-      "엔비디아 힘입어 월스트리트 상승 마감",
-      "인플레이션 데이터로 인해 시장 거래 혼조세",
-      "경제 지표 발표에 투자자들 신중한 태도"
+      "엔비디아 호조로 월스트리트 상승 마감",
+      "인플레이션 데이터로 인해 시장은 혼조세",
+      "투자자들의 경계감 속에서 거래 진행"
     ],
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.5,
@@ -67,17 +67,17 @@
     "type": "해외"
   },
   {
-    "title": "A year of surprises: What 2026 taught investors about resilience - Invesco",
-    "original_title": "A year of surprises: What 2026 taught investors about resilience - Invesco",
-    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZnBfVUM0ZE42R01qWmlZNC1UMGZRVHdFYVp5MDVTeVROdXJYdEtfN3ByaUJwN3ZSdXY1clhacXRrbVBwaEs0R1VuTFNHN1VmczVDUEduS2oyYUhfNjAtNUp5UWpJUGl2UkFRR3dncXBxdXhVUFZyc2xIYUx1bkdYNTQtaDZOeUFpbzY5QV96eEltZEZJU0dQbXd2ZnI?oc=5",
-    "publisher": "Invesco",
+    "title": "Posthaste: What a U.S. stock meltdown could do to Canada’s economy — and it’s not pretty - Financial Post",
+    "original_title": "Posthaste: What a U.S. stock meltdown could do to Canada’s economy — and it’s not pretty - Financial Post",
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5vcW9ocmxZRmJYZC1RTDh1YTBhbTFFUFlocW9IWTdhTWFWT1JCZjM0X3BWbXZPT2JSUUFZR3FoR2lhYjkzNnd5V0EyMExmU29tWXNzNW03ck5wNFAySlhPWUF2aVh6RldLMjJKRnVLU2Z4SnAxTmp3SEVjOEwweWc?oc=5",
+    "publisher": "Financial Post",
     "summary": [
-      "2026년은 예상치 못한 사건이 많은 한 해였다.",
-      "투자자들은 다양한 시장 충격에 대한 회복력을 입증했다.",
-      "인베스코가 2026년 시장 교훈을 분석했다."
+      "미국 주식 시장 붕괴 가능성 제기",
+      "캐나다 경제에 미칠 악영향 우려",
+      "긴밀히 연결된 양국 경제적 취약성"
     ],
-    "sentiment": "NEUTRAL",
-    "sentiment_score": 0.5,
+    "sentiment": "NEGATIVE",
+    "sentiment_score": -0.85,
     "type": "해외"
   }
 ]
