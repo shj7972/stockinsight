@@ -4,22 +4,22 @@
     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE02QmEwV2NpdGx1bi1zc3Bnd21hOUdSbVNPM2pNX3NlcENfTzFlYU1QZktnS0QxaHRzS0ZKOEtTcUdtaEVyS29zSVJ2b2xwaFQtR2Vsakd3V2dFTVNGaUVlYkF1Q2NfVkk?oc=5",
     "publisher": "한겨레",
     "summary": [
-      "내년 주식시장에서 9천피 재등장 여부 관심 집중",
-      "반도체 실적 호조에도 주가 반영 여부는 불투명함",
-      "전문가들 사이에서 주가 상승에 대한 신중론 제기"
+      "내년 코스피 9천피 달성 가능성에 대한 의문 제기",
+      "반도체 실적 호조가 실제 주가에는 미반영될 수 있음",
+      "현재 증시 상황에 대한 신중한 전망과 분석 필요"
     ],
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.5,
     "type": "국내"
   },
   {
-    "title": "Korea·China·Japan finance ministers speak with one voice on “downward economic pressure risks stemming from the Middle East war” - 경향신문",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9nVlRUM2JxUzQ4c1VlWjJFdlhhOTdEMmtielowTU44UHAzWXZzOG9femliRjNEd3Ixek9DeEUtZkdYNFBtUXVxa21acl9wTnlBSmRiSHg2WjZpbmVWWFE?oc=5",
-    "publisher": "경향신문",
+    "title": "가입자 3500만 실손보험…내년 평균 9.2% 오른다 - 한겨레",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1FZnVQd3cxaE1aeWJfRDJlTjRLMnpxbEVBRktuOERWV1laMUVPaW82cHJfQ1pNRjFqQmRMQ3AxQ0IxVzdMeWEtOFg4U3FoTlFWd05GcWJVa0l0N29UV0lnU3ktUzd2NlU?oc=5",
+    "publisher": "한겨레",
     "summary": [
-      "한중일 재무장관이 한목소리를 냈습니다.",
-      "중동 전쟁으로 인한 경제 하방 압력을 우려했습니다.",
-      "경제 리스크 대응에 대한 협력을 논의했습니다."
+      "가입자 3500만 명의 실손보험료 인상",
+      "내년 평균 9.2% 수준으로 상승 예정",
+      "가계의 경제적 부담 증가 우려"
     ],
     "sentiment": "NEGATIVE",
     "sentiment_score": 0.2,
@@ -31,7 +31,7 @@
     "publisher": "서울신문",
     "summary": [
       "한국은행 금융통화위원회 개최",
-      "기준금리 연 3.25%로 인상",
+      "기준금리 연 3.25%로 인상 결정",
       "통화 긴축 기조 지속 유지"
     ],
     "sentiment": "NEGATIVE",
@@ -44,12 +44,26 @@
     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRkh3N2FNMUlBWm9nSTJVYlRjeUpiUGlZYm9BZ1ozVXhkMFFzRU02VFVzejBEYlBkMW40dFl4WUxvUEd4N25WVUttTGUzbE9nY0lLZkZPMFFqSWl4cVhWcVZHd1l4QW1scnNYREZJWkZmSUNocVkyeThEbUVEYmR4MEwwZVEwMGdyS2w4WTVuRTZkSmNsS1VWeVpOSWlNRWk0a3ZUMXRyRzlwVEE?oc=5",
     "publisher": "Reuters",
     "summary": [
-      "엔비디아 호조로 월스트리트 상승 마감",
-      "인플레이션 데이터로 인해 시장은 혼조세",
-      "투자자들의 경계감 속에서 거래 진행"
+      "월스트리트는 엔비디아 강세로 상승 마감했습니다.",
+      "인플레이션 지표 발표로 인해 시장은 혼조세를 보였습니다.",
+      "투자자들은 경제 지표에 대해 신중한 태도를 유지했습니다."
     ],
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.5,
+    "type": "해외"
+  },
+  {
+    "title": "A Bursting Bubble (No, Not AI) Threatens to Crush President Donald Trump's Economy and the Bull Market That's Thrived Under Him in 2027 - The Motley Fool",
+    "original_title": "A Bursting Bubble (No, Not AI) Threatens to Crush President Donald Trump's Economy and the Bull Market That's Thrived Under Him in 2027 - The Motley Fool",
+    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNc0JEUlRfejRfWUN4bUFMUnRURGlhY2VXbkhGbHdiSk5iVWFiai1WS1FSVFhOQVNELURUSEtzRU9reWVsQ0d1V1lEOUpFck51QWx5M2hqQjNNaWlPTXRHOVd0Ym5ZS3ZPWU12MUMtSWRCT3pfRG1aSGtMd0lIRVEzX0Y5dHFFZGhGWkhJemdaSTBSdDVNR0cwaWNtXzllcUFHNWdwOWlkano2RnJOenRBQnZTQVdyYUxIQkpnQnRkdU1jeWYybENEMzhxVQ?oc=5",
+    "publisher": "The Motley Fool",
+    "summary": [
+      "2027년 트럼프 경제를 위협하는 거품 경고",
+      "AI가 아닌 새로운 경제적 버블 붕괴 우려",
+      "현재의 강세장에 큰 타격이 될 가능성 존재"
+    ],
+    "sentiment": "NEGATIVE",
+    "sentiment_score": -0.85,
     "type": "해외"
   },
   {
@@ -60,24 +74,10 @@
     "summary": [
       "미국 소비자 신뢰지수 발표",
       "컨퍼런스 보드 경제 지표",
-      "소비자 경제 심리 반영"
+      "소비자 심리 동향 점검"
     ],
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.5,
-    "type": "해외"
-  },
-  {
-    "title": "Posthaste: What a U.S. stock meltdown could do to Canada’s economy — and it’s not pretty - Financial Post",
-    "original_title": "Posthaste: What a U.S. stock meltdown could do to Canada’s economy — and it’s not pretty - Financial Post",
-    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5vcW9ocmxZRmJYZC1RTDh1YTBhbTFFUFlocW9IWTdhTWFWT1JCZjM0X3BWbXZPT2JSUUFZR3FoR2lhYjkzNnd5V0EyMExmU29tWXNzNW03ck5wNFAySlhPWUF2aVh6RldLMjJKRnVLU2Z4SnAxTmp3SEVjOEwweWc?oc=5",
-    "publisher": "Financial Post",
-    "summary": [
-      "미국 주식 시장 붕괴 가능성 제기",
-      "캐나다 경제에 미칠 악영향 우려",
-      "긴밀히 연결된 양국 경제적 취약성"
-    ],
-    "sentiment": "NEGATIVE",
-    "sentiment_score": -0.85,
     "type": "해외"
   }
 ]
