@@ -5,8 +5,8 @@
     "publisher": "한겨레",
     "summary": [
       "내년 코스피 9천피 달성 가능성에 대한 의문 제기",
-      "반도체 실적 호조가 실제 주가에는 미반영될 수 있음",
-      "현재 증시 상황에 대한 신중한 전망과 분석 필요"
+      "반도체 실적이 좋아도 주가에 반영될지 미지수임",
+      "반도체 호황과 주가 상승의 디커플링 우려 존재"
     ],
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.5,
@@ -17,9 +17,9 @@
     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1FZnVQd3cxaE1aeWJfRDJlTjRLMnpxbEVBRktuOERWV1laMUVPaW82cHJfQ1pNRjFqQmRMQ3AxQ0IxVzdMeWEtOFg4U3FoTlFWd05GcWJVa0l0N29UV0lnU3ktUzd2NlU?oc=5",
     "publisher": "한겨레",
     "summary": [
-      "가입자 3500만 명의 실손보험료 인상",
-      "내년 평균 9.2% 수준으로 상승 예정",
-      "가계의 경제적 부담 증가 우려"
+      "가입자 3500만명인 실손보험료 인상 예정",
+      "내년 실손보험료 평균 9.2% 인상 결정",
+      "가계의 의료비 부담 가중 우려 커짐"
     ],
     "sentiment": "NEGATIVE",
     "sentiment_score": 0.2,
@@ -30,9 +30,9 @@
     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5zMXNheXBTQjhmdFRlVERFeVJreHZsUGZfNWVSbTA2WFdENzNjTllpSV9TTWhBT1E5SXJDRWkwWVZhRWx3eEljeGs5WVZUWU1QdGtkdjg3SWNLcm1CSXJUbmtQS1RtSFA5X2x6U2d6N2JidVZvWnJSV2FR?oc=5",
     "publisher": "서울신문",
     "summary": [
-      "한국은행 금융통화위원회 개최",
-      "기준금리 연 3.25%로 인상 결정",
-      "통화 긴축 기조 지속 유지"
+      "금융통화위원회 기준금리 인상 결정",
+      "현재 기준금리는 연 3.25%로 조정됨",
+      "서울신문 긴급 속보로 관련 소식 타전"
     ],
     "sentiment": "NEGATIVE",
     "sentiment_score": -0.6,
@@ -44,26 +44,26 @@
     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRkh3N2FNMUlBWm9nSTJVYlRjeUpiUGlZYm9BZ1ozVXhkMFFzRU02VFVzejBEYlBkMW40dFl4WUxvUEd4N25WVUttTGUzbE9nY0lLZkZPMFFqSWl4cVhWcVZHd1l4QW1scnNYREZJWkZmSUNocVkyeThEbUVEYmR4MEwwZVEwMGdyS2w4WTVuRTZkSmNsS1VWeVpOSWlNRWk0a3ZUMXRyRzlwVEE?oc=5",
     "publisher": "Reuters",
     "summary": [
-      "월스트리트는 엔비디아 강세로 상승 마감했습니다.",
-      "인플레이션 지표 발표로 인해 시장은 혼조세를 보였습니다.",
-      "투자자들은 경제 지표에 대해 신중한 태도를 유지했습니다."
+      "엔비디아 호조로 월스트리트 상승 마감",
+      "인플레이션 데이터로 인해 시장 경계감 확산",
+      "변동성 장세 속에서 신중한 거래 이어짐"
     ],
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.5,
     "type": "해외"
   },
   {
-    "title": "A Bursting Bubble (No, Not AI) Threatens to Crush President Donald Trump's Economy and the Bull Market That's Thrived Under Him in 2027 - The Motley Fool",
-    "original_title": "A Bursting Bubble (No, Not AI) Threatens to Crush President Donald Trump's Economy and the Bull Market That's Thrived Under Him in 2027 - The Motley Fool",
-    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNc0JEUlRfejRfWUN4bUFMUnRURGlhY2VXbkhGbHdiSk5iVWFiai1WS1FSVFhOQVNELURUSEtzRU9reWVsQ0d1V1lEOUpFck51QWx5M2hqQjNNaWlPTXRHOVd0Ym5ZS3ZPWU12MUMtSWRCT3pfRG1aSGtMd0lIRVEzX0Y5dHFFZGhGWkhJemdaSTBSdDVNR0cwaWNtXzllcUFHNWdwOWlkano2RnJOenRBQnZTQVdyYUxIQkpnQnRkdU1jeWYybENEMzhxVQ?oc=5",
+    "title": "The Stock Market Sounds an Alarm as Investors Get Bad News About President Trump’s Economy - The Motley Fool",
+    "original_title": "The Stock Market Sounds an Alarm as Investors Get Bad News About President Trump’s Economy - The Motley Fool",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPaUZoWHdMV2JrSWZRYVZJSGpjZ1VrMFFYeG1wWVF6QlpIMzZUYXh6dlBpREp2bm55TXdYLWRFclZabmk0bDdrTFBqVmg4ZDZINXAyOVp1cDZmRzZnTEh4am1ZdG9fZS1SeEtEeVd3MlZOaWhkUGcwdEs1SGVhMDZUWUZVT1pER0hvRXlYRkJha1BFd3A0QW5oazhxeVRZelhzWWc?oc=5",
     "publisher": "The Motley Fool",
     "summary": [
-      "2027년 트럼프 경제를 위협하는 거품 경고",
-      "AI가 아닌 새로운 경제적 버블 붕괴 우려",
-      "현재의 강세장에 큰 타격이 될 가능성 존재"
+      "증권 시장이 트럼프 경제에 대한 경고음을 울림",
+      "투자자들이 경제 관련 나쁜 소식을 접함",
+      "모틀 풀(The Motley Fool)이 시장 상황 보도"
     ],
     "sentiment": "NEGATIVE",
-    "sentiment_score": -0.85,
+    "sentiment_score": 0.1,
     "type": "해외"
   },
   {
@@ -73,8 +73,8 @@
     "publisher": "The Conference Board",
     "summary": [
       "미국 소비자 신뢰지수 발표",
-      "컨퍼런스 보드 경제 지표",
-      "소비자 심리 동향 점검"
+      "콘퍼런스 보드 경제 지표",
+      "향후 경기 동향 파악 가능"
     ],
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.5,
