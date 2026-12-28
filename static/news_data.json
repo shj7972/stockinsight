@@ -5,79 +5,79 @@
     "publisher": "한겨레",
     "summary": [
       "내년 코스피 9천피 달성 가능성에 대한 의문 제기",
-      "반도체 업황 호조에도 주가 반영 여부는 불투명",
-      "시장 전망과 실제 주가 흐름의 괴리 가능성 존재"
+      "반도체 실적이 좋아도 주가에 반영될지 미지수임",
+      "현재 시장 상황과 향후 주가 흐름에 대한 분석 보도"
     ],
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.5,
     "type": "국내"
   },
   {
-    "title": "[속보] 금통위, 기준금리 연 3.25%로 인상 결정 - 서울신문",
-    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5zMXNheXBTQjhmdFRlVERFeVJreHZsUGZfNWVSbTA2WFdENzNjTllpSV9TTWhBT1E5SXJDRWkwWVZhRWx3eEljeGs5WVZUWU1QdGtkdjg3SWNLcm1CSXJUbmtQS1RtSFA5X2x6U2d6N2JidVZvWnJSV2FR?oc=5",
+    "title": "코스피 5% 급락…‘산타랠리 기대감’ 찬물 - 서울신문",
+    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1fZ1U5VFh5ZGVTR25lWjg1Qi1panpKUVB0NlZpVGpXeTNLdTQyb01NSi1aeXFlaXoxUVkxWDNsV1FlS1dGaTBtbkR1MDZMbVNDRzktZmlFLTFvRmpJaE00RHhIMWRiOU5DT2xvRlhtU0ZpVFByTXVSNmhn?oc=5",
     "publisher": "서울신문",
     "summary": [
-      "금융통화위원회 기준금리 인상 결정",
-      "현재 기준금리 연 3.25%로 상향 조정",
-      "서울신문 긴급 속보로 관련 소식 타전"
+      "코스피 지수가 5% 급락했습니다.",
+      "산타랠리 기대감에 찬물을 끼얹었습니다.",
+      "증시 하락으로 투자 심리가 위축됐습니다."
     ],
     "sentiment": "NEGATIVE",
-    "sentiment_score": 0.4,
+    "sentiment_score": 0.1,
     "type": "국내"
   },
   {
-    "title": "“2028년까지 한국 경상 흑자, GDP 대비 20% 넘을 것” - 한겨레",
-    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE53NGp5eWNUZGxCWGR3aElFUnZMZDFrazRiYmNSSmp0YXZCS05fT251MGl3b2prdTA3VVZMM2llNnhPTS1rUFU0QU1uRGNVdWc1LVU2SWNjZEl3elBzVGgySkV2Sm5jSFU?oc=5",
-    "publisher": "한겨레",
+    "title": "집단대출·빚투 재개에 한 달 새 5조 증가…은행 가계대출 1200조 넘었다 - 서울신문",
+    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9TX3JnUHRnbDRZeV96R09PejRBRHlxRFJRRlR5QXZnRl9HRzFRZXNTd2hnM01DY1Z1MnRSU0I3NV9NNDZ4YV9zX0Zrek1aVnMwTDR6Q1RjVjEydDcyckRBTVdLeVN3djdxejVPeU5VTlVnOWJtTWY5MVBn?oc=5",
+    "publisher": "서울신문",
     "summary": [
-      "2028년까지 한국 경상 흑자 지속 전망",
-      "경상 흑자 규모 GDP 대비 20% 상회할 것",
-      "국내 경제 및 대외 건전성 긍정적 지표"
+      "한 달 새 은행 가계대출 5조 원 증가",
+      "집단대출과 빚투 재개가 주요 원인",
+      "은행 가계대출 잔액 1200조 원 돌파"
     ],
-    "sentiment": "POSITIVE",
-    "sentiment_score": 0.85,
+    "sentiment": "NEGATIVE",
+    "sentiment_score": -0.7,
     "type": "국내"
   },
   {
-    "title": "Economy And Stock Market Outlook For 2027 (Upgrade) - Seeking Alpha",
-    "original_title": "Economy And Stock Market Outlook For 2027 (Upgrade) - Seeking Alpha",
-    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPYjlKTWVUSHVNNlhBRVNkXzR3Y2hVanpsMXdJa2tkN2R2NlNuX0xobjRRbXlheU5KMWVIVVZJN3VsMXMzTGJmbFJ3S1VudEl6czFLcmMyeE1JZUxUN1VPd1pSN08tcElWSk80dEl6bGJIT09hYnh6NkVUYTJsMmcxbFpzaTdqcFdCd2c?oc=5",
-    "publisher": "Seeking Alpha",
+    "title": "US markets dip amid geopolitical tensions and Cuba military strike - Al Jazeera",
+    "original_title": "US markets dip amid geopolitical tensions and Cuba military strike - Al Jazeera",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPT21OelZrVkJGOGRMRVRZMzVVSGFza0pGMGNIdDVSTnl4bDh6c3BEWUZqdDdneGlUd0t3TUU0cFpCczk3d1RlRGNlMzdyXzFmNWFQV1lGTHFOQXc5WS00R2hGbTZGZkM1LVpiWXYtSU1TS2FJV19YQTFhX0lfOEhGOWN3Qmd5MFdFVVNnMXRZYmdSWnNpb2t5eTE4SGVzSF9jNHVVVDhXd2wyamtFY3B0RdIBtgFBVV95cUxNLUtoSTBPMThRd2R3WTliaUlNZnQ5Tzh3dUdQdW5VNGpjN1FDUW1ta0FTNUJBcnBVUjB0c3dCbVhqdG9sVzd1azJEQlI4NlhrR0VrOVJfY1dmTHotbF9qVGUzVWpaeGpfQzBWZ0V0NjJmYm95V1M3SS03QzNMcnlORjhGYUV4c2kyd2pWNHVXVDVUUFRSem5ySDVkUTNXSUlmaXl1UUltZjlrUlpodEJ0dmxLamc0dw?oc=5",
+    "publisher": "Al Jazeera",
     "summary": [
-      "2027년 경제 및 주식시장 전망 상향 조정",
-      "Seeking Alpha의 최신 경제 분석 리포트",
-      "향후 거시경제 및 증시 흐름에 대한 긍정적 시각"
+      "지정학적 긴장으로 인해 미국 시장이 하락세를 보였습니다.",
+      "쿠바에서의 군사 타격 소식이 시장에 영향을 미쳤습니다.",
+      "글로벌 불안정성이 투자 심리에 부담을 주었습니다."
     ],
-    "sentiment": "POSITIVE",
-    "sentiment_score": 0.8,
+    "sentiment": "NEGATIVE",
+    "sentiment_score": -0.7,
     "type": "해외"
   },
   {
-    "title": "US Consumer Confidence - The Conference Board",
-    "original_title": "US Consumer Confidence - The Conference Board",
-    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE55NEtKdEpyWFB2eWJwRlBkWGlkZFlMdXA3MENDbkRqLXJwa1RBNC1DZVMyajMxWXlab0VYbWFyT0Mzc3p2UHlOOU1jVG5DZkNkeFNxcnRBZHdub1dpa0hiNWNpRTZkLXhNcHdVNw?oc=5",
-    "publisher": "The Conference Board",
-    "summary": [
-      "미국 소비자 신뢰지수 발표",
-      "컨퍼런스 보드 경제 지표",
-      "소비자 심리 동향 점검"
-    ],
-    "sentiment": "NEUTRAL",
-    "sentiment_score": 0.5,
-    "type": "해외"
-  },
-  {
-    "title": "The Stock Market Sounds an Alarm as Investors Get Bad News About President Trump’s Economy - The Motley Fool",
-    "original_title": "The Stock Market Sounds an Alarm as Investors Get Bad News About President Trump’s Economy - The Motley Fool",
-    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPaUZoWHdMV2JrSWZRYVZJSGpjZ1VrMFFYeG1wWVF6QlpIMzZUYXh6dlBpREp2bm55TXdYLWRFclZabmk0bDdrTFBqVmg4ZDZINXAyOVp1cDZmRzZnTEh4am1ZdG9fZS1SeEtEeVd3MlZOaWhkUGcwdEs1SGVhMDZUWUZVT1pER0hvRXlYRkJha1BFd3A0QW5oazhxeVRZelhzWWc?oc=5",
+    "title": "Stock Market Investors Just Got a $130 Billion Warning About President Trump's Economy - The Motley Fool",
+    "original_title": "Stock Market Investors Just Got a $130 Billion Warning About President Trump's Economy - The Motley Fool",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPR1JqVHFkaEhVNnQ1bWlwWHFYeVFJVk9ubHVqamlVV0RGZEc5UWJMOE5xR1JHcXdPeGdUWktBYlBKWkZPbzkwVFZzTHhIb2NHZWNacjBUOUlnU2V4eHhuTHZ0bndfdHlCMEZ0RmNiR3NVdm5FRWlDMDVpVVBicFUtOVBCSVM3T3AzQUF3UDlJY3BWQ0dOYTZvMnNtYmJ5REhuV05ESQ?oc=5",
     "publisher": "The Motley Fool",
     "summary": [
-      "트럼프 경제에 대한 부정적 소식이 전해졌습니다.",
-      "주식시장이 경제 경고음을 울리며 반응했습니다.",
-      "투자자들이 시장 악재로 불안감을 보이고 있습니다."
+      "트럼프 경제 정책에 대한 1300억 달러 규모의 경고 발생",
+      "주식 시장 투자자들에게 새로운 경제적 불확실성 대두",
+      "모틀풀이 보도한 트럼프 경제 관련 투자자 경고 뉴스"
     ],
     "sentiment": "NEGATIVE",
-    "sentiment_score": -0.8,
+    "sentiment_score": 0.2,
+    "type": "해외"
+  },
+  {
+    "title": "US stock bull market under pressure as 2027 kicks off By Reuters - Investing.com",
+    "original_title": "US stock bull market under pressure as 2027 kicks off By Reuters - Investing.com",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNX2ZjdkZiN1pjNkk5djc2WkxNSXdYUnFqUVN4V1BBNmQ5b0JkS1FoVVNVV0RlLWUwRE9kT3ZoaG9uZXlNREtIdFhuTFNtWTYtSEY1RndRRS12S2VQTDIxX1V2NHZ4NExVdHBpRU1LVmlnNEZWcjRyTk5SYzNwV0VDWk15akdvc2paTGxkQ2pNWDlSWmR4VUpUd0wybWpidHY1VERWelFTbmE5TzhGZXdqUTU4dw?oc=5",
+    "publisher": "Investing.com",
+    "summary": [
+      "2027년 연초 미국 주식 강세장이 압박을 받고 있음",
+      "로이터 통신이 전한 미 증시 관련 최신 뉴스",
+      "시장은 새로운 해를 맞아 불확실성에 직면함"
+    ],
+    "sentiment": "NEGATIVE",
+    "sentiment_score": 0.3,
     "type": "해외"
   }
 ]
