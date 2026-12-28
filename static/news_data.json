@@ -1,25 +1,12 @@
 [
   {
-    "title": "Korea·China·Japan finance ministers speak with one voice on “downward economic pressure risks stemming from the Middle East war” - 경향신문",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9nVlRUM2JxUzQ4c1VlWjJFdlhhOTdEMmtielowTU44UHAzWXZzOG9femliRjNEd3Ixek9DeEUtZkdYNFBtUXVxa21acl9wTnlBSmRiSHg2WjZpbmVWWFE?oc=5",
-    "publisher": "경향신문",
-    "summary": [
-      "한·중·일 재무장관 회의 개최",
-      "중동 전쟁으로 인한 경제 하방 압력 우려",
-      "3국 장관의 경제 리스크 공동 대응 공감"
-    ],
-    "sentiment": "NEGATIVE",
-    "sentiment_score": -0.7,
-    "type": "국내"
-  },
-  {
     "title": "내년 ‘9천피’ 다시 볼 수 있나요?…반도체 잘나가도 주가 반영 미지수 - 한겨레",
     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE02QmEwV2NpdGx1bi1zc3Bnd21hOUdSbVNPM2pNX3NlcENfTzFlYU1QZktnS0QxaHRzS0ZKOEtTcUdtaEVyS29zSVJ2b2xwaFQtR2Vsakd3V2dFTVNGaUVlYkF1Q2NfVkk?oc=5",
     "publisher": "한겨레",
     "summary": [
       "내년 코스피 9천피 달성 가능성에 대한 의문 제기",
-      "반도체 실적이 좋아도 주가에 반영될지 미지수임",
-      "현재 증시 상황의 불확실성과 신중한 전망 대두"
+      "반도체 업황 호조에도 주가 반영 여부는 불투명",
+      "시장 전망과 실제 주가 흐름의 괴리 가능성 존재"
     ],
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.5,
@@ -30,26 +17,39 @@
     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5zMXNheXBTQjhmdFRlVERFeVJreHZsUGZfNWVSbTA2WFdENzNjTllpSV9TTWhBT1E5SXJDRWkwWVZhRWx3eEljeGs5WVZUWU1QdGtkdjg3SWNLcm1CSXJUbmtQS1RtSFA5X2x6U2d6N2JidVZvWnJSV2FR?oc=5",
     "publisher": "서울신문",
     "summary": [
-      "금융통화위원회가 기준금리 인상을 단행함",
-      "현재 기준금리는 연 3.25%로 결정됨",
-      "서울신문에서 관련 소식을 속보로 보도함"
+      "금융통화위원회 기준금리 인상 결정",
+      "현재 기준금리 연 3.25%로 상향 조정",
+      "서울신문 긴급 속보로 관련 소식 타전"
     ],
     "sentiment": "NEGATIVE",
-    "sentiment_score": -0.6,
+    "sentiment_score": 0.4,
     "type": "국내"
   },
   {
-    "title": "Wall St ends higher on Nvidia but trade choppy as inflation data spurs caution - Reuters",
-    "original_title": "Wall St ends higher on Nvidia but trade choppy as inflation data spurs caution - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRkh3N2FNMUlBWm9nSTJVYlRjeUpiUGlZYm9BZ1ozVXhkMFFzRU02VFVzejBEYlBkMW40dFl4WUxvUEd4N25WVUttTGUzbE9nY0lLZkZPMFFqSWl4cVhWcVZHd1l4QW1scnNYREZJWkZmSUNocVkyeThEbUVEYmR4MEwwZVEwMGdyS2w4WTVuRTZkSmNsS1VWeVpOSWlNRWk0a3ZUMXRyRzlwVEE?oc=5",
-    "publisher": "Reuters",
+    "title": "“2028년까지 한국 경상 흑자, GDP 대비 20% 넘을 것” - 한겨레",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE53NGp5eWNUZGxCWGR3aElFUnZMZDFrazRiYmNSSmp0YXZCS05fT251MGl3b2prdTA3VVZMM2llNnhPTS1rUFU0QU1uRGNVdWc1LVU2SWNjZEl3elBzVGgySkV2Sm5jSFU?oc=5",
+    "publisher": "한겨레",
     "summary": [
-      "월스트리트는 엔비디아 상승세로 마감했습니다.",
-      "인플레이션 데이터로 인해 장중 변동성이 컸습니다.",
-      "투자자들의 경계심이 시장 전반에 작용했습니다."
+      "2028년까지 한국 경상 흑자 지속 전망",
+      "경상 흑자 규모 GDP 대비 20% 상회할 것",
+      "국내 경제 및 대외 건전성 긍정적 지표"
     ],
-    "sentiment": "NEUTRAL",
-    "sentiment_score": 0.5,
+    "sentiment": "POSITIVE",
+    "sentiment_score": 0.85,
+    "type": "국내"
+  },
+  {
+    "title": "Economy And Stock Market Outlook For 2027 (Upgrade) - Seeking Alpha",
+    "original_title": "Economy And Stock Market Outlook For 2027 (Upgrade) - Seeking Alpha",
+    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPYjlKTWVUSHVNNlhBRVNkXzR3Y2hVanpsMXdJa2tkN2R2NlNuX0xobjRRbXlheU5KMWVIVVZJN3VsMXMzTGJmbFJ3S1VudEl6czFLcmMyeE1JZUxUN1VPd1pSN08tcElWSk80dEl6bGJIT09hYnh6NkVUYTJsMmcxbFpzaTdqcFdCd2c?oc=5",
+    "publisher": "Seeking Alpha",
+    "summary": [
+      "2027년 경제 및 주식시장 전망 상향 조정",
+      "Seeking Alpha의 최신 경제 분석 리포트",
+      "향후 거시경제 및 증시 흐름에 대한 긍정적 시각"
+    ],
+    "sentiment": "POSITIVE",
+    "sentiment_score": 0.8,
     "type": "해외"
   },
   {
@@ -58,26 +58,26 @@
     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE55NEtKdEpyWFB2eWJwRlBkWGlkZFlMdXA3MENDbkRqLXJwa1RBNC1DZVMyajMxWXlab0VYbWFyT0Mzc3p2UHlOOU1jVG5DZkNkeFNxcnRBZHdub1dpa0hiNWNpRTZkLXhNcHdVNw?oc=5",
     "publisher": "The Conference Board",
     "summary": [
-      "AI 요약 생성 중 오류 발생.",
-      "잠시 후 다시 시도해주세요.",
-      "원문을 확인하세요."
+      "미국 소비자 신뢰지수 발표",
+      "컨퍼런스 보드 경제 지표",
+      "소비자 심리 동향 점검"
     ],
-    "sentiment": "Neutral",
-    "sentiment_score": 0,
+    "sentiment": "NEUTRAL",
+    "sentiment_score": 0.5,
     "type": "해외"
   },
   {
-    "title": "Economy And Stock Market Outlook For 2027 (Upgrade) - Seeking Alpha",
-    "original_title": "Economy And Stock Market Outlook For 2027 (Upgrade) - Seeking Alpha",
-    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPYjlKTWVUSHVNNlhBRVNkXzR3Y2hVanpsMXdJa2tkN2R2NlNuX0xobjRRbXlheU5KMWVIVVZJN3VsMXMzTGJmbFJ3S1VudEl6czFLcmMyeE1JZUxUN1VPd1pSN08tcElWSk80dEl6bGJIT09hYnh6NkVUYTJsMmcxbFpzaTdqcFdCd2c?oc=5",
-    "publisher": "Seeking Alpha",
+    "title": "The Stock Market Sounds an Alarm as Investors Get Bad News About President Trump’s Economy - The Motley Fool",
+    "original_title": "The Stock Market Sounds an Alarm as Investors Get Bad News About President Trump’s Economy - The Motley Fool",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPaUZoWHdMV2JrSWZRYVZJSGpjZ1VrMFFYeG1wWVF6QlpIMzZUYXh6dlBpREp2bm55TXdYLWRFclZabmk0bDdrTFBqVmg4ZDZINXAyOVp1cDZmRzZnTEh4am1ZdG9fZS1SeEtEeVd3MlZOaWhkUGcwdEs1SGVhMDZUWUZVT1pER0hvRXlYRkJha1BFd3A0QW5oazhxeVRZelhzWWc?oc=5",
+    "publisher": "The Motley Fool",
     "summary": [
-      "2027년 경제 및 증시 전망 상향 조정",
-      "Seeking Alpha의 최신 시장 분석",
-      "향후 경제 성장 및 증시 긍정적 전망"
+      "트럼프 경제에 대한 부정적 소식이 전해졌습니다.",
+      "주식시장이 경제 경고음을 울리며 반응했습니다.",
+      "투자자들이 시장 악재로 불안감을 보이고 있습니다."
     ],
-    "sentiment": "POSITIVE",
-    "sentiment_score": 0.8,
+    "sentiment": "NEGATIVE",
+    "sentiment_score": -0.8,
     "type": "해외"
   }
 ]
