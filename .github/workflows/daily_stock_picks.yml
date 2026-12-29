@@ -2,12 +2,17 @@ name: Daily Stock Discovery (8am KST)
 
 on:
   schedule:
-    # 23:00 UTC Sun–Thu = 08:00 KST Mon–Fri (UTC+9)
-    - cron: '0 23 * * 0,1,2,3,4'
+    # 23:10 UTC Sun–Thu = 08:10 KST Mon–Fri (UTC+9)
+    # daily_news.yml(23:00 UTC = 08:00 KST)보다 10분 뒤에 실행해 master 푸시 충돌 방지
+    - cron: '10 23 * * 0,1,2,3,4'
   workflow_dispatch: # 수동 트리거 허용
 
 permissions:
   contents: write
+
+concurrency:
+  group: master-push
+  cancel-in-progress: false
 
 jobs:
   stock-discovery:
@@ -68,8 +73,22 @@ jobs:
           git config --local user.email "action@github.com"
           git config --local user.name "GitHub Action"
           git add -f static/stock_picks.json
-          git diff --staged --quiet || (
-            git commit -m "Auto-update stock picks [$(date -u '+%Y-%m-%d %H:%M UTC')]" &&
-            git pull --rebase &&
-            git push
-          )
+
+          # Only commit and push if there are staged changes
+          if git diff --staged --quiet; then
+            echo "No changes to commit."
+            exit 0
+          fi
+
+          git commit -m "Auto-update stock picks [$(date -u '+%Y-%m-%d %H:%M UTC')]"
+
+          # Retry push up to 3 times to handle concurrent run race conditions
+          for i in 1 2 3; do
+            echo "Push attempt $i..."
+            git pull --rebase origin master && git push && echo "Push succeeded." && exit 0
+            echo "Push attempt $i failed, retrying in 10s..."
+            sleep 10
+          done
+
+          echo "ERROR: All push attempts failed."
+          exit 1
