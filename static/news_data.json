@@ -5,24 +5,11 @@
     "publisher": "한겨레",
     "summary": [
       "내년 코스피 9천피 달성 가능성에 대한 의문 제기",
-      "반도체 실적이 좋아도 주가에 반영될지 미지수임",
-      "현재 시장 상황과 향후 주가 흐름에 대한 분석 보도"
+      "반도체 실적이 좋아도 주가에 반영될지 미지수",
+      "현재 증시 상황과 향후 전망의 불확실성 시사"
     ],
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.5,
-    "type": "국내"
-  },
-  {
-    "title": "코스피 5% 급락…‘산타랠리 기대감’ 찬물 - 서울신문",
-    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1fZ1U5VFh5ZGVTR25lWjg1Qi1panpKUVB0NlZpVGpXeTNLdTQyb01NSi1aeXFlaXoxUVkxWDNsV1FlS1dGaTBtbkR1MDZMbVNDRzktZmlFLTFvRmpJaE00RHhIMWRiOU5DT2xvRlhtU0ZpVFByTXVSNmhn?oc=5",
-    "publisher": "서울신문",
-    "summary": [
-      "코스피 지수가 5% 급락했습니다.",
-      "산타랠리 기대감에 찬물을 끼얹었습니다.",
-      "증시 하락으로 투자 심리가 위축됐습니다."
-    ],
-    "sentiment": "NEGATIVE",
-    "sentiment_score": 0.1,
     "type": "국내"
   },
   {
@@ -30,13 +17,40 @@
     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9TX3JnUHRnbDRZeV96R09PejRBRHlxRFJRRlR5QXZnRl9HRzFRZXNTd2hnM01DY1Z1MnRSU0I3NV9NNDZ4YV9zX0Zrek1aVnMwTDR6Q1RjVjEydDcyckRBTVdLeVN3djdxejVPeU5VTlVnOWJtTWY5MVBn?oc=5",
     "publisher": "서울신문",
     "summary": [
-      "한 달 새 은행 가계대출 5조 원 증가",
-      "집단대출과 빚투 재개가 주요 원인",
-      "은행 가계대출 잔액 1200조 원 돌파"
+      "집단대출과 빚투 재개로 은행 가계대출 1200조 돌파",
+      "한 달 사이에 가계대출 규모가 5조 원이나 증가함",
+      "가계부채 증가세가 다시 가파라지며 우려를 낳고 있음"
     ],
     "sentiment": "NEGATIVE",
     "sentiment_score": -0.7,
     "type": "국내"
+  },
+  {
+    "title": "[속보] 금통위, 기준금리 연 3.25%로 인상 결정 - 서울신문",
+    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5zMXNheXBTQjhmdFRlVERFeVJreHZsUGZfNWVSbTA2WFdENzNjTllpSV9TTWhBT1E5SXJDRWkwWVZhRWx3eEljeGs5WVZUWU1QdGtkdjg3SWNLcm1CSXJUbmtQS1RtSFA5X2x6U2d6N2JidVZvWnJSV2FR?oc=5",
+    "publisher": "서울신문",
+    "summary": [
+      "한국은행 금융통화위원회 개최",
+      "기준금리 연 3.25%로 인상 결정",
+      "통화 긴축 기조 지속 유지"
+    ],
+    "sentiment": "NEGATIVE",
+    "sentiment_score": -0.6,
+    "type": "국내"
+  },
+  {
+    "title": "US stock bull market under pressure as 2027 kicks off - Reuters",
+    "original_title": "US stock bull market under pressure as 2027 kicks off - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSzROOUlubE9NVTNCRWVGUms0MldxNU9qNVl6amc2QTJkMUYyVHVYdkd6MlROUW0xOXZYS0RXLVo4NWdYOHZmcF9SdFhUWS0tdm9BN21jNkRtV1pmMF9WZHBaS2hyX2JRaW5xOTZWdXRZd0RYemMwS2ZScGxQZjFLUVNnUnBCSzh2WnBzaUdkN21OWXpPLWFBVDhZXzFVYXJTMzhWNE1R?oc=5",
+    "publisher": "Reuters",
+    "summary": [
+      "AI 요약 생성 중 오류 발생.",
+      "잠시 후 다시 시도해주세요.",
+      "원문을 확인하세요."
+    ],
+    "sentiment": "Neutral",
+    "sentiment_score": 0,
+    "type": "해외"
   },
   {
     "title": "US markets dip amid geopolitical tensions and Cuba military strike - Al Jazeera",
@@ -44,12 +58,12 @@
     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPT21OelZrVkJGOGRMRVRZMzVVSGFza0pGMGNIdDVSTnl4bDh6c3BEWUZqdDdneGlUd0t3TUU0cFpCczk3d1RlRGNlMzdyXzFmNWFQV1lGTHFOQXc5WS00R2hGbTZGZkM1LVpiWXYtSU1TS2FJV19YQTFhX0lfOEhGOWN3Qmd5MFdFVVNnMXRZYmdSWnNpb2t5eTE4SGVzSF9jNHVVVDhXd2wyamtFY3B0RdIBtgFBVV95cUxNLUtoSTBPMThRd2R3WTliaUlNZnQ5Tzh3dUdQdW5VNGpjN1FDUW1ta0FTNUJBcnBVUjB0c3dCbVhqdG9sVzd1azJEQlI4NlhrR0VrOVJfY1dmTHotbF9qVGUzVWpaeGpfQzBWZ0V0NjJmYm95V1M3SS03QzNMcnlORjhGYUV4c2kyd2pWNHVXVDVUUFRSem5ySDVkUTNXSUlmaXl1UUltZjlrUlpodEJ0dmxLamc0dw?oc=5",
     "publisher": "Al Jazeera",
     "summary": [
-      "지정학적 긴장으로 인해 미국 시장이 하락세를 보였습니다.",
-      "쿠바에서의 군사 타격 소식이 시장에 영향을 미쳤습니다.",
-      "글로벌 불안정성이 투자 심리에 부담을 주었습니다."
+      "지정학적 긴장으로 미 증시 하락세",
+      "쿠바 군사 타격 보도 영향 발생",
+      "투자 심리 위축 및 시장 변동성 확대"
     ],
     "sentiment": "NEGATIVE",
-    "sentiment_score": -0.7,
+    "sentiment_score": -0.8,
     "type": "해외"
   },
   {
@@ -59,25 +73,11 @@
     "publisher": "The Motley Fool",
     "summary": [
       "트럼프 경제 정책에 대한 1300억 달러 규모의 경고 발생",
-      "주식 시장 투자자들에게 새로운 경제적 불확실성 대두",
-      "모틀풀이 보도한 트럼프 경제 관련 투자자 경고 뉴스"
+      "주식시장 투자자들에게 전달된 중대한 경제적 경고",
+      "모틀풀이 보도한 미국 경제 및 증시 관련 우려 사항"
     ],
     "sentiment": "NEGATIVE",
-    "sentiment_score": 0.2,
-    "type": "해외"
-  },
-  {
-    "title": "US stock bull market under pressure as 2027 kicks off By Reuters - Investing.com",
-    "original_title": "US stock bull market under pressure as 2027 kicks off By Reuters - Investing.com",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNX2ZjdkZiN1pjNkk5djc2WkxNSXdYUnFqUVN4V1BBNmQ5b0JkS1FoVVNVV0RlLWUwRE9kT3ZoaG9uZXlNREtIdFhuTFNtWTYtSEY1RndRRS12S2VQTDIxX1V2NHZ4NExVdHBpRU1LVmlnNEZWcjRyTk5SYzNwV0VDWk15akdvc2paTGxkQ2pNWDlSWmR4VUpUd0wybWpidHY1VERWelFTbmE5TzhGZXdqUTU4dw?oc=5",
-    "publisher": "Investing.com",
-    "summary": [
-      "2027년 연초 미국 주식 강세장이 압박을 받고 있음",
-      "로이터 통신이 전한 미 증시 관련 최신 뉴스",
-      "시장은 새로운 해를 맞아 불확실성에 직면함"
-    ],
-    "sentiment": "NEGATIVE",
-    "sentiment_score": 0.3,
+    "sentiment_score": -0.8,
     "type": "해외"
   }
 ]
