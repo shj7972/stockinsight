@@ -1,56 +1,42 @@
 [
   {
+    "title": "“한 달 만원씩만 갚으면 반년 뒤 100만원 더”…연 4.5% 저리대출 나온다 - 서울신문",
+    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0zMlYxVy1FanFoRTdPdVZGNnQ4ampqb1RvUmtrNF9XQWxWNXJhU1JVUHNFd2diQWlvUThoME5XLTVOeWxFNjlUVFlKNnBwUHp6VmJ3enpyNVg2TmZ5M1hOa0wtYlNZWnRUczNnUlBScGpYQ2paZXlaclhB?oc=5",
+    "publisher": "서울신문",
+    "summary": [
+      "월 1만원씩 6개월간 상환하는 저리 대출 상품 출시",
+      "금리는 연 4.5% 수준으로 적용될 예정",
+      "만기 시 100만원의 추가 자금을 지원받는 구조"
+    ],
+    "sentiment": "POSITIVE",
+    "sentiment_score": 0.75,
+    "type": "국내"
+  },
+  {
     "title": "내년 ‘9천피’ 다시 볼 수 있나요?…반도체 잘나가도 주가 반영 미지수 - 한겨레",
     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE02QmEwV2NpdGx1bi1zc3Bnd21hOUdSbVNPM2pNX3NlcENfTzFlYU1QZktnS0QxaHRzS0ZKOEtTcUdtaEVyS29zSVJ2b2xwaFQtR2Vsakd3V2dFTVNGaUVlYkF1Q2NfVkk?oc=5",
     "publisher": "한겨레",
     "summary": [
       "내년 코스피 9천피 달성 가능성에 대한 의문 제기",
-      "반도체 업황 호조에도 주가 반영 여부는 불투명함",
-      "국내 증시의 향방에 대한 신중한 분석 필요성 대두"
+      "반도체 실적 호조가 주가에 반영될지 미지수",
+      "증시 전망과 관련해 신중한 분석 필요"
     ],
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.5,
     "type": "국내"
   },
   {
-    "title": "코스피 5% 급락…‘산타랠리 기대감’ 찬물 - 서울신문",
-    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1fZ1U5VFh5ZGVTR25lWjg1Qi1panpKUVB0NlZpVGpXeTNLdTQyb01NSi1aeXFlaXoxUVkxWDNsV1FlS1dGaTBtbkR1MDZMbVNDRzktZmlFLTFvRmpJaE00RHhIMWRiOU5DT2xvRlhtU0ZpVFByTXVSNmhn?oc=5",
-    "publisher": "서울신문",
+    "title": "반도체 급락, IT 거품 붕괴와 유사…“코스피 4200 열려 있어” - 한겨레",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBIbHBZbTRWN0VscXRQcTFNWVBTSldZRVhrdnBQcENNbDFBR2pNdnRkVzFmT05udFhzREp4ZDNjWWJaU0RVdjh6Vm1SbmRuWW9sSGNGeUNYcDFKc0JpbmF6ZWxKUlZPOG8?oc=5",
+    "publisher": "한겨레",
     "summary": [
-      "코스피 지수가 5% 급락했습니다.",
-      "산타랠리 기대감에 찬물을 끼얹었습니다.",
-      "증시 침체 우려가 커지고 있습니다."
+      "반도체 급락이 IT 거품 붕괴와 유사하다는 진단",
+      "향후 코스피 지수가 4200까지 열려 있다는 전망",
+      "반도체 시장 변동성과 증시 영향에 대한 분석"
     ],
-    "sentiment": "NEGATIVE",
-    "sentiment_score": -0.9,
+    "sentiment": "NEUTRAL",
+    "sentiment_score": 0.5,
     "type": "국내"
-  },
-  {
-    "title": "집단대출·빚투 재개에 한 달 새 5조 증가…은행 가계대출 1200조 넘었다 - 서울신문",
-    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9TX3JnUHRnbDRZeV96R09PejRBRHlxRFJRRlR5QXZnRl9HRzFRZXNTd2hnM01DY1Z1MnRSU0I3NV9NNDZ4YV9zX0Zrek1aVnMwTDR6Q1RjVjEydDcyckRBTVdLeVN3djdxejVPeU5VTlVnOWJtTWY5MVBn?oc=5",
-    "publisher": "서울신문",
-    "summary": [
-      "AI 요약 생성 중 오류 발생.",
-      "잠시 후 다시 시도해주세요.",
-      "원문을 확인하세요."
-    ],
-    "sentiment": "Neutral",
-    "sentiment_score": 0,
-    "type": "국내"
-  },
-  {
-    "title": "US stock bull market under pressure as 2027 kicks off - Reuters",
-    "original_title": "US stock bull market under pressure as 2027 kicks off - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSzROOUlubE9NVTNCRWVGUms0MldxNU9qNVl6amc2QTJkMUYyVHVYdkd6MlROUW0xOXZYS0RXLVo4NWdYOHZmcF9SdFhUWS0tdm9BN21jNkRtV1pmMF9WZHBaS2hyX2JRaW5xOTZWdXRZd0RYemMwS2ZScGxQZjFLUVNnUnBCSzh2WnBzaUdkN21OWXpPLWFBVDhZXzFVYXJTMzhWNE1R?oc=5",
-    "publisher": "Reuters",
-    "summary": [
-      "2027년 미 주식 시장 강세장 압박 직면",
-      "로이터 통신이 보도한 미 증시 동향",
-      "투자 심리와 경제 상황에 부담 가중"
-    ],
-    "sentiment": "NEGATIVE",
-    "sentiment_score": -0.7,
-    "type": "해외"
   },
   {
     "title": "Why predicting the economy and predicting the stock market are two different things - investingLive",
@@ -58,12 +44,26 @@
     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPWkpVelY5OGttc0FKN2preTVTd3BVaVhDM01DckpOeWw1TGVWV0wxZ0J3QWo5UERZMXRmenZ6bmQ5c05Gc3k0Tm1qWWY5c1Fqd2FmN2pXSHhmOVREZWlGeTM1QXdiM0pPWkYwNFFDaXdrNDAxM3B3UE1Cc1Y1YjhVbW05ejRjdzZlS29uVTI1ZGxOa2EydHpWX3k0dmFOcU5LMWEyZWl2OFdyMUI4OWwtVi0tSTFZXzNYV3VaRQ?oc=5",
     "publisher": "investingLive",
     "summary": [
-      "경제 예측과 주식시장 예측은 서로 다른 개념이다.",
-      "경제 상황과 주가의 움직임은 일치하지 않을 수 있다.",
-      "투자 시 경제와 시장을 구분해서 접근해야 한다."
+      "경제 예측과 주식시장 예측은 서로 다름",
+      "두 지표 간의 괴리가 발생할 수 있음",
+      "투자 시 경제와 시장을 구분해 접근 필요"
     ],
     "sentiment": "NEUTRAL",
     "sentiment_score": 0.5,
+    "type": "해외"
+  },
+  {
+    "title": "US markets dip amid geopolitical tensions and Cuba military strike - Al Jazeera",
+    "original_title": "US markets dip amid geopolitical tensions and Cuba military strike - Al Jazeera",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPT21OelZrVkJGOGRMRVRZMzVVSGFza0pGMGNIdDVSTnl4bDh6c3BEWUZqdDdneGlUd0t3TUU0cFpCczk3d1RlRGNlMzdyXzFmNWFQV1lGTHFOQXc5WS00R2hGbTZGZkM1LVpiWXYtSU1TS2FJV19YQTFhX0lfOEhGOWN3Qmd5MFdFVVNnMXRZYmdSWnNpb2t5eTE4SGVzSF9jNHVVVDhXd2wyamtFY3B0RdIBtgFBVV95cUxNLUtoSTBPMThRd2R3WTliaUlNZnQ5Tzh3dUdQdW5VNGpjN1FDUW1ta0FTNUJBcnBVUjB0c3dCbVhqdG9sVzd1azJEQlI4NlhrR0VrOVJfY1dmTHotbF9qVGUzVWpaeGpfQzBWZ0V0NjJmYm95V1M3SS03QzNMcnlORjhGYUV4c2kyd2pWNHVXVDVUUFRSem5ySDVkUTNXSUlmaXl1UUltZjlrUlpodEJ0dmxLamc0dw?oc=5",
+    "publisher": "Al Jazeera",
+    "summary": [
+      "지정학적 긴장감으로 인해 미국 시장이 하락세를 기록했습니다.",
+      "쿠바에서의 군사적 충돌 소식이 시장에 부담을 주었습니다.",
+      "글로벌 불안 요인으로 투자 심리가 위축되었습니다."
+    ],
+    "sentiment": "NEGATIVE",
+    "sentiment_score": -0.8,
     "type": "해외"
   },
   {
@@ -72,12 +72,12 @@
     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOTWVrMGNKaXN3RnBTY1IxMmZJdXlSMXJfVG5ISi1qVHFGSi0xRU9VbWhmeXhSeHNPV3JDMjN2bVNzSXp6eF9mVGVPQlZzcmFVUG9xenJpZzZJZGw3T1Y0dGZlZFZPcnVnUHpCWi1rcHBPQzFNTVZBNnVqZk56dkxyVHF4M2xIUnVOUURYRTdYUkRab2pPaUZWdDN5NGFSZ3ZIV2lhR2R6SlBOSm5Ca05yWnIyQVJnbmRKLUVrQTF0LVljY0RrMlEzVjVWWQ?oc=5",
     "publisher": "Yahoo Finance",
     "summary": [
-      "백악관이 쿠바에서 이란보다 단순한 경제 상황 직면",
-      "쿠바 경제 상황에 대한 분석 기사 제공",
-      "이란 경제와 쿠바 경제의 단순 비교 분석"
+      "AI 요약 생성 중 오류 발생.",
+      "잠시 후 다시 시도해주세요.",
+      "원문을 확인하세요."
     ],
-    "sentiment": "NEUTRAL",
-    "sentiment_score": 0.5,
+    "sentiment": "Neutral",
+    "sentiment_score": 0,
     "type": "해외"
   }
 ]
