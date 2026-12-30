@@ -1,18 +1,16 @@
 name: Weekly Economic Indicators Update
 
 on:
-  push:
-    branches:
-      - master
-  pull_request:
-    branches:
-      - master
   schedule:
     - cron: '0 6 * * 1'  # Every Monday at 06:00 UTC (15:00 KST)
   workflow_dispatch:  # Allow manual trigger
 
 permissions:
   contents: write
+
+concurrency:
+  group: master-push
+  cancel-in-progress: false
 
 jobs:
   update-indicators:
@@ -21,7 +19,7 @@ jobs:
       FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
     steps:
       - name: Diagnostic
-        run: echo "WORKFLOW_VERSION=2026-03-13-v2"
+        run: echo "WORKFLOW_VERSION=2026-12-30-v3"
 
       - name: Checkout code
         uses: actions/checkout@v6
@@ -61,4 +59,22 @@ jobs:
           git config --local user.email "action@github.com"
           git config --local user.name "GitHub Action"
           git add -f static/economic_indicators.csv static/predictions.json
-          git diff --staged --quiet || (git commit -m "Auto-update economic indicators [$(date -u '+%Y-%m-%d %H:%M UTC')]" && git pull --rebase && git push)
+
+          # Only commit and push if there are staged changes
+          if git diff --staged --quiet; then
+            echo "No changes to commit."
+            exit 0
+          fi
+
+          git commit -m "Auto-update economic indicators [$(date -u '+%Y-%m-%d %H:%M UTC')]"
+
+          # Retry push up to 3 times to handle concurrent run race conditions
+          for i in 1 2 3; do
+            echo "Push attempt $i..."
+            git pull --rebase origin master && git push && echo "Push succeeded." && exit 0
+            echo "Push attempt $i failed, retrying in 10s..."
+            sleep 10
+          done
+
+          echo "ERROR: All push attempts failed."
+          exit 1
